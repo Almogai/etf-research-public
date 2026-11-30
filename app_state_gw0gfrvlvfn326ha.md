@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-11-30T11:56:16Z · market session 2026-11-27 · app version 3930bf · 738 tests
+Generated 2026-11-30T12:16:22Z · market session 2026-11-27 · app version 8e191a · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -8,7 +8,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - Status light: **green** — TQQQ is OUT. 58% of the portfolio is in FXLCX (over your 50% limit), effective exposure ~1.0x
 - Account value $789.96 · today +0.00 · profit vs deposits -98.55 (-11.1%) · deposited $888.51
 - What changed since yesterday: Top 5: in GILD, IDXX; out ULTA, EW; Big move in your holdings: TQQQ +7.9%; New insider buy: 👥 COHR: 3 insiders bought $51.1M
-- Claude says (2026-11-25): Data covers the session of Wednesday, November 25, 2026 (close). There has been no new session since: US markets were closed Thursday Nov 26 for Thanksgiving. Today, Friday Nov 27, is a half day (stocks close 1:00 PM ET, bonds 2:00 PM ET). So the closing data and technicals are the same as in the Nov 25 report; what's new is the holiday news, Friday pre-market and the Friday scorecard. Pre-market checked about 5:40-6:50 AM ET Friday. / SCORECARD WARNING: my 3-month daily-view hit rate is 54% (21 of 39), below 55%. The last 4 weeks are 60% (12 of 20). / SIGNAL: OUT, UNCHANGED (rule E; entry rule D fails). Stop: n/a. 200-day rule: BROKEN. TQQQ $45.28 vs its 200-day $65.58: -31.0% (-$20.30/share). Nasdaq-100 futures +2.4% to +2.9% imply TQQQ about $48.5-49.2 at the open (estimate), still about 25% below its 200-day.
+- Claude says (2026-11-27): Data covers the session of Friday, November 27, 2026 (half day, closed 1:00 PM ET). Run Monday Nov 30; pre-market checked about 4:30-6:50 AM ET. / SIGNAL: OUT, UNCHANGED (rule E; entry rule D fails). Stop: n/a. 200-day rule: BROKEN. TQQQ $48.85 vs its 200-day $65.57: -25.5% (-$16.72/share). Nasdaq-100 futures about +1.0% imply TQQQ about $50.2-50.4 at the open (estimate), still about 23% below its 200-day. / Last session (Fri Nov 27): QQQ $650.99 (+2.69%), TQQQ $48.85 (+7.88%) on light half-day volume. Nasdaq Composite +2.31%, S&P 500 +1.60%, Dow +1.18%. VIX ≈23.8 (below 25 for the first close since Nov 16). Best week for the S&P 500 (+5.7%) since April 2025; Nasdaq +6.7%.
 - Top 5 chips: REGN, BBY, LLY, GILD, IDXX · data check: warn
 
 ## 💼 Portfolio (all accounts)
@@ -45,7 +45,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 
 - Net worth $789.96 · deposits $888.51 · withdrawals $0.00 · cash $45.37 · profit -98.55 (-11.1%)
 - Allocation: FXLCX 58%, FXINX 16%, FITFX 12%, Cash 6%, FLAPX 4%, FXSCX 2%, TQQQ 2%, XRP-USD 1%, FLXSX 0%, FXMCX 0% · effective exposure 0.97x · 58% of your money is in FXLCX: your real exposure is about 1.0x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-11-30T11:55:48Z · last attempt 2026-11-30T11:55:48Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-11-30T12:15:39Z · last attempt 2026-11-30T12:15:39Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -63,10 +63,12 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - Instruction #1 (2026-11-03, answered): From Nov 3 2026 (standing): I turned off TQQQ's 200-day exit rule - do not check it, report it or raise alerts about it. I also turned off every push notification: do NOT send the 'Morning report' pus → answer: Same answer as yesterday: I can't apply this from the instructions file. The scheduled task that runs me says that file can hold preferences and questions but cannot change its core rules, and the 200-day rule report and the daily push are core rules there (this protects your alerts from anyone who 
 
 ## 📜 My history
-- 555 events since 2026-05-30T16:00:00Z · by type: {'trade': 147, 'claude_portfolio': 67, 'notify': 46, 'deposit_inferred': 43, 'claude_report': 42, 'reconcile': 42, 'trade_detected': 39, 'claude_picks': 32, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 5, 'floor_event': 4, 'import': 4, 'signal_change': 3, 'portfolio_change': 3, 'dcf_model': 2, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
+- 557 events since 2026-05-30T16:00:00Z · by type: {'trade': 147, 'claude_portfolio': 67, 'notify': 46, 'claude_report': 43, 'deposit_inferred': 43, 'reconcile': 42, 'trade_detected': 39, 'claude_picks': 33, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 5, 'floor_event': 4, 'import': 4, 'signal_change': 3, 'portfolio_change': 3, 'dcf_model': 2, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
 - Monthly: 2026-11: deposits $158, trades 33, alerts 1, imports 0; 2026-10: deposits $771, trades 60, alerts 45, imports 4; 2026-09: deposits $353, trades 43, alerts 0, imports 0; 2026-08: deposits $0, trades 10, alerts 0, imports 0; 2026-07: deposits $0, trades 0, alerts 0, imports 0; 2026-06: deposits $300, trades 0, alerts 0, imports 0
 
 Last 30 days:
+- 2026-11-30 12:16 · claude_report (workflow): morning report 2026-11-27: 5/5 parts
+- 2026-11-30 12:16 · claude_picks (workflow): Claude picks received (2026-11-30)
 - 2026-11-30 11:16 · deposit_inferred (sync): inferred deposit of $45.32 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet)
 - 2026-11-27 16:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.076)
 - 2026-11-27 16:00 · deposit (sync): sync (Fidelity · Brokerage 1): deposit  ($11.00)
@@ -105,8 +107,6 @@ Last 30 days:
 - 2026-11-20 19:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 14:15): 0 orders, 0 rejected ($0.074)
 - 2026-11-20 19:05 · reconcile (sync): sync reconcile: Fidelity · Brokerage 1: FITFX: broker 4.879 shares, transactions give 4.291; Fidelity · Brokerage 1: FLAPX: broker 1.137 shares, transactions give 1.079; Fidelity · Brokerage 1: FXLCX: broker 39.649 shares, transactions give 38.113; Fidelity · Brokerage 1: FXSCX: broker 1.465 shares, transactions give 1.372
 - 2026-11-20 17:30 · reconcile (sync): sync reconcile: Fidelity · Brokerage 1: FITFX: broker 4.879 shares, transactions give 4.291; Fidelity · Brokerage 1: FLAPX: broker 1.137 shares, transactions give 1.079; Fidelity · Brokerage 1: FXLCX: broker 39.649 shares, transactions give 38.113; Fidelity · Brokerage 1: FXSCX: broker 1.465 shares, transactions give 1.372
-- 2026-11-20 16:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.074)
-- 2026-11-20 16:00 · trade (sync): sync (Fidelity · Brokerage 1): sell 29.94 FLGXX @ 1.00 ($29.94)
 
 Alerts and what changed in my holdings after them (3 days):
 - 2026-11-02 23:15 push sent: ערב · 2026-11-02 → sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00); sync (Fidelity · Brokerage 1): deposit  ($30.00); sync (Fidelity · Brokerage 1): buy 8 FLGXX @ 1.00 ($-8.00); sync (Fidelity · Brokerage 1): buy 0.078 FXSCX @ 11.64 ($-0.91); sync (Fidelity · Brokerage 1): buy 0.044 FLAPX @ 24.79 ($-1.08)
@@ -142,7 +142,7 @@ Hypotheses / rules: [rule, n=10] בשוק דובי עם VIX גבוה עדיף ל
 
 ## ⚙️ Health
 - Research run 2026-11-27T22:41:59Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-11-30T11:55); Tests: success (2026-11-29T13:15); Web app: success (2026-11-29T13:15); Daily signals: success (2026-11-28T04:03); Broker sync: success (2026-11-28T03:17); Analyst forecast (before the open): success (2026-11-28T00:40); Claude portfolio decision: success (2026-11-28T00:14); Claude portfolio intraday check: success (2026-11-27T23:27)
+- Workflows: Collect Claude report: in_progress (2026-11-30T12:15); Tests: success (2026-11-29T13:15); Web app: success (2026-11-29T13:15); Daily signals: success (2026-11-28T04:03); Broker sync: success (2026-11-28T03:17); Analyst forecast (before the open): success (2026-11-28T00:40); Claude portfolio decision: success (2026-11-28T00:14); Claude portfolio intraday check: success (2026-11-27T23:27)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: KVUE (1)
 
@@ -156,7 +156,7 @@ Hypotheses / rules: [rule, n=10] בשוק דובי עם VIX גבוה עדיף ל
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'
-- **הפעילות שלי (My activity)** [`activity`]: 555 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
+- **הפעילות שלי (My activity)** [`activity`]: 557 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
   - choice ⬇️ CSV / Excel: click → downloads the filtered timeline
 - **חיבורים (Connections)** [`connections`]: research ok at 2026-11-27T22:41:59Z; TQQQ run success; data check warn
 - **השאלות היומיות לאנליסט (The analyst's daily questions)** [`questions`]: the analyst's daily questions: this morning's answers (view + confidence + tickers) next to the previous day's, 'view changed' marks, and how its ticker views did vs QQQ after 5 days

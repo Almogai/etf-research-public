@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-01T17:31:24Z. Every event in the app, newest first (574 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-01T21:16:21Z. Every event in the app, newest first (575 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-01 20:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 15:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-01 17:31 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.07 FLAPX at about $24.85 | 1.137 → 1.205 |
 | 2026-12-01 17:31 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you bought about 0.98 FXINX at about $11.63 | 11.102 → 12.083 |
 | 2026-12-01 17:31 | trade_detected | sync | FXLCX | Fidelity · Brokerage 1: Detected: you bought about 2.31 FXLCX at about $11.43 | 40.3 → 42.611 |

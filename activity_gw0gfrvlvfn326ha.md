@@ -1,13 +1,25 @@
 # My activity
 
-Generated 2026-12-01T15:16:25Z. Every event in the app, newest first (562 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-01T17:31:24Z. Every event in the app, newest first (574 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-01 17:31 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.07 FLAPX at about $24.85 | 1.137 → 1.205 |
+| 2026-12-01 17:31 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you bought about 0.98 FXINX at about $11.63 | 11.102 → 12.083 |
+| 2026-12-01 17:31 | trade_detected | sync | FXLCX | Fidelity · Brokerage 1: Detected: you bought about 2.31 FXLCX at about $11.43 | 40.3 → 42.611 |
+| 2026-12-01 17:31 | trade_detected | sync | FXSCX | Fidelity · Brokerage 1: Detected: you bought about 0.10 FXSCX at about $11.86 | 1.465 → 1.562 |
+| 2026-12-01 17:31 | deposit_inferred | sync |  | inferred deposit of $86.07 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 45.32 → 86.07 |
+| 2026-12-01 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-01 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.088) |  |
 | 2026-12-01 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-01) |  |
 | 2026-12-01 12:16 | claude_report | workflow |  | morning report 2026-11-30: 5/5 parts |  |
 | 2026-11-30 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.078) |  |
+| 2026-11-30 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 0.08 FLGXX @ 1.00 ($-0.08) |  |
+| 2026-11-30 16:00 | trade | sync | FLAPX | sync (Fidelity · Brokerage 1): buy 0.068 FLAPX @ 24.91 ($-1.69) |  |
+| 2026-11-30 16:00 | trade | sync | FXSCX | sync (Fidelity · Brokerage 1): buy 0.097 FXSCX @ 11.80 ($-1.15) |  |
+| 2026-11-30 16:00 | trade | sync | FXINX | sync (Fidelity · Brokerage 1): buy 0.981 FXINX @ 11.63 ($-11.41) |  |
+| 2026-11-30 16:00 | trade | sync | FXLCX | sync (Fidelity · Brokerage 1): buy 2.311 FXLCX @ 11.43 ($-26.42) |  |
+| 2026-11-30 16:00 | dividend | sync | FLGXX | sync (Fidelity · Brokerage 1): dividend FLGXX ($0.08) |  |
 | 2026-11-30 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.089) |  |
 | 2026-11-30 12:16 | claude_picks | workflow |  | Claude picks received (2026-11-30) |  |
 | 2026-11-30 12:16 | claude_report | workflow |  | morning report 2026-11-27: 5/5 parts |  |

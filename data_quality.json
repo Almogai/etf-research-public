@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-30T22:33:44Z",
- "session_date": "2026-11-30",
+ "generated_utc": "2026-12-01T22:33:26Z",
+ "session_date": "2026-12-01",
  "status": "warn",
  "reasons": [
   "no data for 5+ sessions: KVUE (1)"
@@ -10,164 +10,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 658.15,
-   "theirs": 658.15,
+   "ours": 670.01,
+   "theirs": 670.01,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 732.92,
-   "theirs": 732.92,
+   "ours": 739.05,
+   "theirs": 739.05,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 50.37,
-   "theirs": 50.37,
+   "ours": 53.13,
+   "theirs": 53.13,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "DIS",
-   "ours": 128.59,
-   "theirs": 128.59,
+   "ticker": "DOC",
+   "ours": 20.31,
+   "theirs": 20.31,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BBY",
-   "ours": 102.75,
-   "theirs": 102.75,
+   "ticker": "IQV",
+   "ours": 252.39,
+   "theirs": 252.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NI",
-   "ours": 45.02,
-   "theirs": 45.02,
+   "ticker": "DVA",
+   "ours": 160.32,
+   "theirs": 160.32,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "OMC",
-   "ours": 90.5,
-   "theirs": 90.5,
+   "ticker": "HSY",
+   "ours": 175.68,
+   "theirs": 175.68,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MCO",
-   "ours": 482.68,
-   "theirs": 482.68,
+   "ticker": "FLEX",
+   "ours": 80.89,
+   "theirs": 80.89,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CHD",
-   "ours": 111.42,
-   "theirs": 111.42,
+   "ticker": "ERIE",
+   "ours": 272.45,
+   "theirs": 272.45,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ETR",
-   "ours": 107.9,
-   "theirs": 107.9,
+   "ticker": "BNY",
+   "ours": 150.94,
+   "theirs": 150.94,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MPC",
-   "ours": 371.64,
-   "theirs": 371.64,
+   "ticker": "CDNS",
+   "ours": 312.13,
+   "theirs": 312.13,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AAPL",
-   "ours": 354.0,
-   "theirs": 354.0,
+   "ticker": "HPQ",
+   "ours": 30.54,
+   "theirs": 30.54,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GIS",
-   "ours": 34.39,
-   "theirs": 34.39,
+   "ticker": "DLR",
+   "ours": 169.93,
+   "theirs": 169.93,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CME",
-   "ours": 317.17,
-   "theirs": 317.17,
+   "ticker": "MTB",
+   "ours": 209.81,
+   "theirs": 209.81,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HUBB",
-   "ours": 438.21,
-   "theirs": 438.21,
+   "ticker": "APH",
+   "ours": 83.81,
+   "theirs": 83.81,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NVR",
-   "ours": 5858.5298,
-   "theirs": 5858.53,
+   "ticker": "TXN",
+   "ours": 295.0,
+   "theirs": 295.0,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PPL",
-   "ours": 35.13,
-   "theirs": 35.13,
+   "ticker": "EXPE",
+   "ours": 248.655,
+   "theirs": 248.655,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KEYS",
-   "ours": 287.3,
-   "theirs": 287.3,
+   "ticker": "CLX",
+   "ours": 108.91,
+   "theirs": 108.91,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BXP",
-   "ours": 62.93,
-   "theirs": 62.93,
+   "ticker": "META",
+   "ours": 647.97,
+   "theirs": 647.97,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AMAT",
-   "ours": 331.63,
-   "theirs": 331.63,
+   "ticker": "EQT",
+   "ours": 52.48,
+   "theirs": 52.48,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BX",
-   "ours": 121.71,
-   "theirs": 121.71,
+   "ticker": "NEE",
+   "ours": 85.73,
+   "theirs": 85.73,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GDDY",
-   "ours": 103.29,
-   "theirs": 103.29,
+   "ticker": "ISRG",
+   "ours": 416.49,
+   "theirs": 416.49,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ROL",
-   "ours": 37.49,
-   "theirs": 37.49,
+   "ticker": "ROK",
+   "ours": 407.74,
+   "theirs": 407.74,
    "diff": 0.0,
    "status": "ok"
   }

@@ -64,7 +64,8 @@ Final-score mix stays {'price': 0.8, 'news': 0.2, 'insider': 0.05, 'history': 0.
 
 Monthly, walk-forward (learn on older picks, test on the newest month), applied only if better, each weight moves at most 20% a month, auto-revert if the next month is worse.
 
-- Weights in use: config.yaml baseline (no automatic change yet)
+- Weights in use since 2026-12-01: price parts {'trend': 0.25, 'momentum': 0.24, 'relative_strength': 0.2098, 'volatility': 0.12, 'liquidity': 0.18}, final mix {'price': 0.96, 'news': 0.16, 'insider': 0.05, 'history': 0.036, 'quality': 0.0437}
+- 2026-12-01: **applied** (rank IC new -0.15 vs old -0.17) — beat the current weights on the newest picks
 - 2026-11-02: **waiting** — 50 scored picks, need 60
 - 2026-10-09: **waiting** — 0 scored picks, need 60
 
@@ -74,7 +75,7 @@ Does a stock's headline rating predict its return vs QQQ? Spearman rank correlat
 
 | Horizon | Rater | Cases | IC |
 |---|---|---|---|
-| 5 days | Claude | 375 | +0.05 |
-| 5 days | App (VADER) | 375 | -0.06 |
-| 20 days | Claude | 195 | +0.12 |
-| 20 days | App (VADER) | 195 | -0.20 |
+| 5 days | Claude | 390 | +0.04 |
+| 5 days | App (VADER) | 390 | -0.05 |
+| 20 days | Claude | 210 | +0.14 |
+| 20 days | App (VADER) | 210 | -0.19 |

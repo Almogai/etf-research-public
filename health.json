@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-11-30T22:41:10Z",
-  "session_date": "2026-11-30",
+  "generated_utc": "2026-12-01T22:42:09Z",
+  "session_date": "2026-12-01",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 513,
-  "headlines_collected": 539,
-  "started_utc": "2026-11-30T22:32:10Z",
-  "duration_secs": 540.8,
+  "headlines_collected": 730,
+  "started_utc": "2026-12-01T22:32:28Z",
+  "duration_secs": 581.3,
   "status": "ok",
-  "last_success_utc": "2026-11-30T22:41:10Z",
+  "last_success_utc": "2026-12-01T22:42:09Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 87.8
+      "secs": 52.7
     },
     "data_quality": {
       "status": "ok",
-      "secs": 6.6
+      "secs": 5.6
     },
     "screener": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 1.3
     },
     "events": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "sectors": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 4.7
+      "secs": 2.3
     },
     "news": {
       "status": "ok",
-      "secs": 66.7
+      "secs": 60.5
     },
     "sec": {
       "status": "ok",
-      "secs": 16.0
+      "secs": 15.3
     },
     "smart_money": {
       "status": "ok",
-      "secs": 42.2
+      "secs": 49.9
     },
     "history": {
       "status": "ok",
-      "secs": 8.7
+      "secs": 13.3
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 169.5
+      "secs": 244.3
     },
     "news_score": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.7
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.4
     },
     "scorecard": {
       "status": "ok",
@@ -79,7 +79,7 @@
     },
     "track": {
       "status": "ok",
-      "secs": 0.8
+      "secs": 1.3
     },
     "learning": {
       "status": "skipped",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "feed": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 98.1
+      "secs": 94.4
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 5.9
+      "secs": 6.0
     },
     "options": {
       "status": "ok",
-      "secs": 10.0
+      "secs": 8.0
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.5
     },
     "macro": {
       "status": "ok",
-      "secs": 15.5
+      "secs": 19.4
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 2.6
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,23 +127,23 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 2.3
+      "secs": 1.0
     },
     "pro_review": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.7
+      "secs": 0.5
     },
     "market": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "summary": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.3
     },
     "changes": {
       "status": "ok",
@@ -151,27 +151,27 @@
     },
     "notify": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     }
   },
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1062,
-      "google_rss": 1729,
+      "yahoo_rss": 1050,
+      "google_rss": 2132,
       "stocks": 55,
-      "headlines": 539
+      "headlines": 730
     },
     "sec": {
       "ok": 55,
-      "requests": 118,
+      "requests": 119,
       "missing": 0
     },
     "smart_money": {
-      "requests": 75,
+      "requests": 121,
       "errors": {},
-      "filings_in_window": 2309,
-      "downloaded": 39,
+      "filings_in_window": 2401,
+      "downloaded": 92,
       "backlog": 0,
       "index_days_missing": 2
     }
@@ -179,8 +179,8 @@
   "hot_top5": [
     "REGN",
     "LLY",
-    "MCK",
-    "CAH",
+    "MRNA",
+    "WMT",
     "BDX"
   ]
 }

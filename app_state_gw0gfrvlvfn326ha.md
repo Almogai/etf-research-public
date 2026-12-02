@@ -1,12 +1,12 @@
 # My app — current state
 
-Generated 2026-12-02T11:16:20Z · market session 2026-12-01 · app version a6a0d8 · 738 tests
+Generated 2026-12-02T11:56:18Z · market session 2026-12-01 · app version 0bed58 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
 ## 🏠 Today (what the cards show)
-- Status light: **green** — TQQQ is OUT. 58% of the portfolio is in FXLCX (over your 50% limit), effective exposure ~1.0x
-- Account value $844.98 · today +0.00 · profit vs deposits -84.28 (-9.1%) · deposited $929.26
+- Status light: **green** — TQQQ is OUT. 75% of the portfolio is in Cash (over your 50% limit), effective exposure ~0.3x
+- Account value $804.33 · today +0.00 · profit vs deposits -38.86 (-4.6%) · deposited $843.19
 - What changed since yesterday: Top 5: in MRNA, WMT; out MCK, CAH; Big move in your holdings: TQQQ +5.5%; New insider buy: 👥 COHR: 3 insiders bought $53.3M
 - Claude says (2026-11-30): Data covers the session of Monday, November 30, 2026. Run Tuesday Dec 1, about 6:50-7:00 AM ET; pre-market checked 4:51-6:00 AM ET. / SIGNAL: OUT, UNCHANGED (rule E; entry rule D fails). Stop: n/a. 200-day rule: BROKEN. TQQQ $50.37 vs its 200-day $65.58: -23.2% (-$15.21/share). Nasdaq-100 futures about +0.2% imply TQQQ about $50.6-50.8 at the open (estimate), still about 23% below its 200-day. / Last session (Mon Nov 30): QQQ $658.15 (+1.10%), TQQQ $50.37 (+3.11%). S&P 500 about +0.6%, Nasdaq Composite about +1.3-1.45%, Dow about +0.0-0.3% (sources differ). VIX ≈22.0. November still ended down (S&P -2.6%, Nasdaq -3.3%, XLK nearly -10%).
 - Top 5 chips: REGN, LLY, MRNA, WMT, BDX · data check: warn
@@ -15,37 +15,37 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 
 | Account | Value | Cash | Positions | Deposits |
 |---|---|---|---|---|
-| Fidelity · Brokerage 1 | $825.90 | $45.40 | 7 | $892.07 |
+| Fidelity · Brokerage 1 | $785.24 | $606.32 | 7 | $806.00 |
 | Fidelity · Brokerage 4 | $12.96 | $0.05 | 1 | $20.00 |
-| Robinhood · Crypto | $6.12 | $0.00 | 1 | $0.00 |
+| Robinhood · Crypto | $6.13 | $0.00 | 1 | $0.00 |
 | Fidelity · Brokerage 3 | $0.00 | $0.00 | 0 | $0.00 |
 | Fidelity · Brokerage 2 | $0.00 | $0.00 | 0 | $0.00 |
 | Robinhood · Brokerage (main: TQQQ 200-day rule) | $0.00 | $0.00 | 0 | $17.19 |
 | Robinhood · IRA | $0.00 | $0.00 | 0 | $0.00 |
-| **All accounts** | **$844.98** | $45.45 | 9 | $929.26 |
+| **All accounts** | **$804.33** | $606.37 | 9 | $843.19 |
 
 | Account | Ticker | Shares | Avg cost | Price | Value | P&L | Source |
 |---|---|---|---|---|---|---|---|
-| Fidelity · Brokerage 1 | FITFX | 5.058 | 18.87 | 18.28 | $92.46 | -2.96 | sync |
-| Fidelity · Brokerage 1 | FLAPX | 1.205 | 24.81 | 25.06 | $30.20 | +0.30 | sync |
+| Fidelity · Brokerage 1 | FITFX | 2.924 | 19.03 | 18.28 | $53.45 | -2.20 | sync |
+| Fidelity · Brokerage 1 | FLAPX | 0.258 | 24.61 | 25.06 | $6.47 | +0.12 | sync |
 | Fidelity · Brokerage 1 | FLXSX | 0.172 | 20.06 | 20.00 | $3.44 | -0.01 | sync |
-| Fidelity · Brokerage 1 | FXINX | 12.083 | 12.27 | 11.72 | $141.61 | -6.61 | sync |
-| Fidelity · Brokerage 1 | FXLCX | 42.611 | 11.83 | 11.55 | $492.16 | -11.93 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.175 | 11.43 | 11.70 | $2.05 | +0.05 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 1.562 | 12.11 | 11.90 | $18.59 | -0.33 | sync |
-| Fidelity · Brokerage 1 | CASH |  |  |  | $45.40 |  | sync |
+| Fidelity · Brokerage 1 | FXINX | 0.01 | 12.00 | 11.72 | $0.12 | -0.00 | sync |
+| Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 11.55 | $112.81 | -1.77 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.70 | $1.01 | +0.03 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.90 | $1.63 | +0.03 | sync |
+| Fidelity · Brokerage 1 | CASH |  |  |  | $606.32 |  | sync |
 | Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 53.13 | $12.91 | -7.04 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.94 | $6.12 | -3.25 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.94 | $6.13 | -3.23 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
-- Net worth $844.98 · deposits $929.26 · withdrawals $0.00 · cash $45.45 · profit -84.28 (-9.1%)
-- Allocation: FXLCX 58%, FXINX 17%, FITFX 11%, Cash 5%, FLAPX 4%, FXSCX 2%, TQQQ 2%, XRP-USD 1%, FLXSX 0%, FXMCX 0% · effective exposure 0.98x · 58% of your money is in FXLCX: your real exposure is about 1.0x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-02T11:15:47Z · last attempt 2026-12-02T11:15:47Z
+- Net worth $804.33 · deposits $843.19 · withdrawals $0.00 · cash $606.37 · profit -38.86 (-4.6%)
+- Allocation: Cash 75%, FXLCX 14%, FITFX 7%, TQQQ 2%, FLAPX 1%, XRP-USD 1%, FLXSX 0%, FXSCX 0%, FXMCX 0%, FXINX 0% · effective exposure 0.28x · 75% of your money is in Cash: your real exposure is about 0.3x the market.
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-02T11:55:50Z · last attempt 2026-12-02T11:55:50Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -63,10 +63,18 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - Instruction #1 (2026-11-03, answered): From Nov 3 2026 (standing): I turned off TQQQ's 200-day exit rule - do not check it, report it or raise alerts about it. I also turned off every push notification: do NOT send the 'Morning report' pus → answer: Same answer as yesterday: I can't apply this from the instructions file. The scheduled task that runs me says that file can hold preferences and questions but cannot change its core rules, and the 200-day rule report and the daily push are core rules there (this protects your alerts from anyone who 
 
 ## 📜 My history
-- 575 events since 2026-05-30T16:00:00Z · by type: {'trade': 152, 'claude_portfolio': 72, 'notify': 46, 'deposit_inferred': 44, 'claude_report': 44, 'trade_detected': 43, 'reconcile': 42, 'claude_picks': 34, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'signal_change': 3, 'portfolio_change': 3, 'dcf_model': 2, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
+- 583 events since 2026-05-30T16:00:00Z · by type: {'trade': 152, 'claude_portfolio': 72, 'trade_detected': 49, 'notify': 46, 'deposit_inferred': 45, 'claude_report': 44, 'reconcile': 43, 'claude_picks': 34, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'signal_change': 3, 'portfolio_change': 3, 'dcf_model': 2, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
 - Monthly: 2026-12: deposits $0, trades 0, alerts 0, imports 0; 2026-11: deposits $158, trades 38, alerts 1, imports 0; 2026-10: deposits $771, trades 60, alerts 45, imports 4; 2026-09: deposits $353, trades 43, alerts 0, imports 0; 2026-08: deposits $0, trades 10, alerts 0, imports 0; 2026-07: deposits $0, trades 0, alerts 0, imports 0
 
 Last 30 days:
+- 2026-12-02 11:56 · reconcile (sync): sync reconcile: Fidelity · Brokerage 1: FITFX: broker 2.924 shares, transactions give 5.058; Fidelity · Brokerage 1: FLAPX: broker 0.258 shares, transactions give 1.205; Fidelity · Brokerage 1: FXINX: broker 0.01 shares, transactions give 12.083; Fidelity · Brokerage 1: FXLCX: broker 9.767 shares, transactions give 42.611; Fidelity · Brokerage 1: FXMCX: broker 0.086 shares, transactions give 0.175; Fidelity · Brokerage 1: FXSCX: broker 0.137 shares, transactions give 1.562
+- 2026-12-02 11:56 · deposit_inferred (sync): the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 1.43 FXSCX at about $11.90
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 0.09 FXMCX at about $11.70
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 32.84 FXLCX at about $11.55
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 12.07 FXINX at about $11.72
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 0.95 FLAPX at about $25.06
+- 2026-12-02 11:56 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you sold about 2.13 FITFX at about $18.28
 - 2026-12-01 20:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 15:15): 0 orders, 0 rejected ($0.077)
 - 2026-12-01 17:31 · deposit_inferred (sync): inferred deposit of $86.07 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet)
 - 2026-12-01 17:31 · trade_detected (sync): Fidelity · Brokerage 1: Detected: you bought about 0.10 FXSCX at about $11.86
@@ -99,23 +107,17 @@ Last 30 days:
 - 2026-11-25 18:16 · claude_portfolio (workflow): Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.076)
 - 2026-11-25 17:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 12:15): 0 orders, 0 rejected ($0.075)
 - 2026-11-25 16:00 · deposit (sync): sync (Fidelity · Brokerage 1): deposit  ($30.00)
-- 2026-11-25 16:00 · trade (sync): sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00)
-- 2026-11-25 15:16 · claude_portfolio (workflow): Claude portfolio decision: 0 orders, 0 rejected ($0.081)
-- 2026-11-25 12:16 · claude_report (workflow): morning report 2026-11-24: 5/6 parts
-- 2026-11-25 12:16 · claude_picks (workflow): Claude picks received (2026-11-25)
-- 2026-11-24 20:16 · claude_portfolio (workflow): Claude portfolio decision (intraday 15:15): 0 orders, 0 rejected ($0.073)
-- 2026-11-24 19:16 · claude_portfolio (workflow): Claude portfolio decision (intraday 14:15): 0 orders, 0 rejected ($0.076)
-- 2026-11-24 17:30 · deposit_inferred (sync): the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed
-- 2026-11-24 16:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.073)
 
 Alerts and what changed in my holdings after them (3 days):
 - 2026-11-02 23:15 push sent: ערב · 2026-11-02 → sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00); sync (Fidelity · Brokerage 1): deposit  ($30.00); sync (Fidelity · Brokerage 1): buy 8 FLGXX @ 1.00 ($-8.00); sync (Fidelity · Brokerage 1): buy 0.078 FXSCX @ 11.64 ($-0.91); sync (Fidelity · Brokerage 1): buy 0.044 FLAPX @ 24.79 ($-1.08)
 
 ## ⚠️ Issues to notice
 - [info] Robinhood · Crypto: cash in the synced history dips by $297.05 around 2026-05-30 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
+- [info] Fidelity · Brokerage 1: cash in the synced history dips by $248.50 around 2026-09-16 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
 - [info] Fidelity · Brokerage 4: cash in the synced history dips by $19.95 around 2026-10-05 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
-- [warn] Concentration: 58% of the portfolio is in FXLCX (over your 50% limit), effective exposure ~1.0x — fix: 💼 התיק שלי → 📊 חלוקה וחשיפה (the limit slider is there); spread the money or accept the risk knowingly (screen: portfolio)
+- [warn] Concentration: 75% of the portfolio is in Cash (over your 50% limit), effective exposure ~0.3x — fix: 💼 התיק שלי → 📊 חלוקה וחשיפה (the limit slider is there); spread the money or accept the risk knowingly (screen: portfolio)
 - [info] Data check warn: no data for 5+ sessions: KVUE (1) — fix: ⋯ עוד → 🔌 חיבורים (fail = don't act on the TQQQ signal until the next check) (screen: connections)
+- [info] Sync differences (the broker's share counts were used): Fidelity · Brokerage 1: FITFX: broker 2.924 shares, transactions give 5.058; Fidelity · Brokerage 1: FLAPX: broker 0.258 shares, transactions give 1.205; Fidelity · Brokerage 1: FXINX: broker 0.01 shares, transactions give 12.083; Fidelity · Brokerage 1: FXLCX: broker 9.767 shares, transactions give 42.611 — fix: 💼 התיק שלי: review; a manual holding the broker doesn't have was kept (screen: portfolio)
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
@@ -142,21 +144,21 @@ Hypotheses / rules: [rule, n=14] בשוק עם VIX הפוך ו-QQQ מתחת למ
 
 ## ⚙️ Health
 - Research run 2026-12-01T22:42:09Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-02T11:15); Analyst forecast (before the open): success (2026-12-02T10:58); Daily signals: success (2026-12-01T22:30); Broker sync: success (2026-12-01T21:15); Claude portfolio intraday check: success (2026-12-01T20:15); Claude portfolio decision: success (2026-12-01T16:45)
+- Workflows: Collect Claude report: in_progress (2026-12-02T11:55); Analyst forecast (before the open): success (2026-12-02T11:43); Daily signals: success (2026-12-01T22:30); Broker sync: success (2026-12-01T21:15); Claude portfolio intraday check: success (2026-12-01T20:15); Claude portfolio decision: success (2026-12-01T16:45)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: KVUE (1)
 
 ## 🗺️ Screens: what each shows and the open choices
-- **היום (Today)** [`today`]: 💰 my money in ALL accounts: $844.98, today +0.00; one line per broker (Robinhood, Fidelity), up to 2 📌 lines of what touches my holdings · 🔮 the analyst's forecast for SPY / QQQ (today / this week), the last scored day, the record · 🤖 Claude's virtual portfolio: value, return, today's orders or 'no orders today'
+- **היום (Today)** [`today`]: 💰 my money in ALL accounts: $804.33, today +0.00; one line per broker (Robinhood, Fidelity), up to 2 📌 lines of what touches my holdings · 🔮 the analyst's forecast for SPY / QQQ (today / this week), the last scored day, the record · 🤖 Claude's virtual portfolio: value, return, today's orders or 'no orders today'
 - **התיק של Claude (Claude's portfolio)** [`claude_portfolio`]: the VIRTUAL $10,000 portfolio Claude trades once a day on its own judgment: value vs benchmark and QQQ, open positions with stop/target/thesis/source, closed trades with lessons, results by idea source, journal; your controls (close, block, pause, idea)
 - **מניה (A stock)** [`stock`]: any stock: score + plain sentence, fundamentals, chart, factor bars, news vs Claude, insiders, headlines; 💰 what it is worth: the nightly model (or build one now) with its A/B/C grade, what the price implies, the football field and the Excel file
 - **Claude (Claude)** [`chat`]: the in-app Claude analyst (a bottom tab; opens with a 3-line 'what is happening now' from the live context): explains screens, numbers and choices, opens screens, proposes changes you approve; can read the app's code and propose a code fix (a diff card; 'אשר ופתח PR' opens a GitHub Pull Request you merge yourself)
 - **מתקדם (Advanced)** [`more`]: ⚙️ Advanced (from 🏠's ⚙️): my portfolio (edit · log · connections, a button row on top of each) + language + reload + download my data + copy for Claude
-- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $844.98; money in $929.26; profit -84.28 · FITFX: 5.058 @ avg 18.8652 = $92.46 (sync) · FLAPX: 1.205 @ avg 24.8133 = $30.20 (sync) · FLXSX: 0.172 @ avg 20.0581 = $3.44 (sync) · FXINX: 12.083 @ avg 12.2668 = $141.61 (sync) · FXLCX: 42.611 @ avg 11.83 = $492.16 (sync) · FXMCX: 0.175 @ avg 11.4286 = $2.05 (sync) · FXSCX: 1.562 @ avg 12.1127 = $18.59 (sync) · CASH:  @ avg None = $45.40 (sync) · TQQQ: 0.243 @ avg 82.0988 = $12.91 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $6.12 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
+- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $804.33; money in $843.19; profit -38.86 · FITFX: 2.924 @ avg 19.0321 = $53.45 (sync) · FLAPX: 0.258 @ avg 24.6124 = $6.47 (sync) · FLXSX: 0.172 @ avg 20.0581 = $3.44 (sync) · FXINX: 0.01 @ avg 12.0 = $0.12 (sync) · FXLCX: 9.767 @ avg 11.7313 = $112.81 (sync) · FXMCX: 0.086 @ avg 11.3953 = $1.01 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.63 (sync) · CASH:  @ avg None = $606.32 (sync) · TQQQ: 0.243 @ avg 82.0988 = $12.91 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $6.13 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'
-- **הפעילות שלי (My activity)** [`activity`]: 575 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
+- **הפעילות שלי (My activity)** [`activity`]: 583 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
   - choice ⬇️ CSV / Excel: click → downloads the filtered timeline
 - **חיבורים (Connections)** [`connections`]: research ok at 2026-12-01T22:42:09Z; TQQQ run success; data check warn
 - **השאלות היומיות לאנליסט (The analyst's daily questions)** [`questions`]: the analyst's daily questions: this morning's answers (view + confidence + tickers) next to the previous day's, 'view changed' marks, and how its ticker views did vs QQQ after 5 days

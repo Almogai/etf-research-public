@@ -1,9 +1,17 @@
 # My activity
 
-Generated 2026-12-02T11:16:20Z. Every event in the app, newest first (575 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-02T11:56:18Z. Every event in the app, newest first (583 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-02 11:56 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you sold about 2.13 FITFX at about $18.28 | 5.058 → 2.924 |
+| 2026-12-02 11:56 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you sold about 0.95 FLAPX at about $25.06 | 1.205 → 0.258 |
+| 2026-12-02 11:56 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you sold about 12.07 FXINX at about $11.72 | 12.083 → 0.01 |
+| 2026-12-02 11:56 | trade_detected | sync | FXLCX | Fidelity · Brokerage 1: Detected: you sold about 32.84 FXLCX at about $11.55 | 42.611 → 9.767 |
+| 2026-12-02 11:56 | trade_detected | sync | FXMCX | Fidelity · Brokerage 1: Detected: you sold about 0.09 FXMCX at about $11.70 | 0.175 → 0.086 |
+| 2026-12-02 11:56 | trade_detected | sync | FXSCX | Fidelity · Brokerage 1: Detected: you sold about 1.43 FXSCX at about $11.90 | 1.562 → 0.137 |
+| 2026-12-02 11:56 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 86.07 → 0.0 |
+| 2026-12-02 11:56 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FITFX: broker 2.924 shares, transactions give 5.058; Fidelity · Brokerage 1: FLAPX: broker 0.258 shares, transactions give 1.205; Fidelity · Brokerage 1: FXINX: broker 0.01 shares, transactions give 12.083; Fidelity · Brokerage 1: FXLCX: broker 9.767 shares, transactions give 42.611; Fidelity · Brokerage 1: FXMCX: broker 0.086 shares, transactions give 0.175; Fidelity · Brokerage 1: FXSCX: broker 0.137 shares, transactions give 1.562 | {'fidelity_brokerage': {'FITFX': 5.058, 'FLAPX': 1.205, 'FLXSX': 0.172, 'FXINX': 12.083, 'FXLCX': 42.611, 'FXMCX': 0.175, 'FXSCX': 1.562}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FITFX': 2.924, 'FLAPX': 0.258, 'FLXSX': 0.172, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-01 20:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 15:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-01 17:31 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.07 FLAPX at about $24.85 | 1.137 → 1.205 |
 | 2026-12-01 17:31 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you bought about 0.98 FXINX at about $11.63 | 11.102 → 12.083 |

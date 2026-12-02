@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-02T14:46:21Z · market session 2026-12-01 · app version 8455c5 · 738 tests
+Generated 2026-12-02T15:16:30Z · market session 2026-12-01 · app version d4aeb5 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -63,10 +63,11 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - Instruction #1 (2026-11-03, answered): From Nov 3 2026 (standing): I turned off TQQQ's 200-day exit rule - do not check it, report it or raise alerts about it. I also turned off every push notification: do NOT send the 'Morning report' pus → answer: Same answer as yesterday: I can't apply this from the instructions file. The scheduled task that runs me says that file can hold preferences and questions but cannot change its core rules, and the 200-day rule report and the daily push are core rules there (this protects your alerts from anyone who 
 
 ## 📜 My history
-- 594 events since 2026-05-30T16:00:00Z · by type: {'trade': 159, 'claude_portfolio': 72, 'trade_detected': 49, 'notify': 46, 'claude_report': 45, 'deposit_inferred': 45, 'reconcile': 44, 'claude_picks': 35, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'dcf_model': 3, 'signal_change': 3, 'portfolio_change': 3, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
+- 595 events since 2026-05-30T16:00:00Z · by type: {'trade': 159, 'claude_portfolio': 73, 'trade_detected': 49, 'notify': 46, 'claude_report': 45, 'deposit_inferred': 45, 'reconcile': 44, 'claude_picks': 35, 'deposit': 28, 'doctor': 14, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'dcf_model': 3, 'signal_change': 3, 'portfolio_change': 3, 'instruction_answer': 1, 'withdrawal': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
 - Monthly: 2026-12: deposits $0, trades 7, alerts 0, imports 0; 2026-11: deposits $158, trades 38, alerts 1, imports 0; 2026-10: deposits $771, trades 60, alerts 45, imports 4; 2026-09: deposits $353, trades 43, alerts 0, imports 0; 2026-08: deposits $0, trades 10, alerts 0, imports 0; 2026-07: deposits $0, trades 0, alerts 0, imports 0
 
 Last 30 days:
+- 2026-12-02 15:16 · claude_portfolio (workflow): Claude portfolio decision: 1 orders, 0 rejected ($0.103)
 - 2026-12-02 14:10 · dcf_model (app): valuation model for MCK from the new app: $1,400.21 (+34% vs the price), grade B
 - 2026-12-02 12:16 · claude_report (workflow): morning report 2026-12-01: 6/6 parts
 - 2026-12-02 12:16 · claude_picks (workflow): Claude picks received (2026-12-02)
@@ -106,7 +107,6 @@ Last 30 days:
 - 2026-11-30 15:16 · claude_portfolio (workflow): Claude portfolio decision: 0 orders, 0 rejected ($0.089)
 - 2026-11-30 12:16 · claude_report (workflow): morning report 2026-11-27: 5/5 parts
 - 2026-11-30 12:16 · claude_picks (workflow): Claude picks received (2026-11-30)
-- 2026-11-30 11:16 · deposit_inferred (sync): inferred deposit of $45.32 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet)
 
 Alerts and what changed in my holdings after them (3 days):
 - 2026-11-02 23:15 push sent: ערב · 2026-11-02 → sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00); sync (Fidelity · Brokerage 1): deposit  ($30.00); sync (Fidelity · Brokerage 1): buy 8 FLGXX @ 1.00 ($-8.00); sync (Fidelity · Brokerage 1): buy 0.078 FXSCX @ 11.64 ($-0.91); sync (Fidelity · Brokerage 1): buy 0.044 FLAPX @ 24.79 ($-1.08)
@@ -120,14 +120,16 @@ Alerts and what changed in my holdings after them (3 days):
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.1% vs QQQ -11.5% after 38 trading days · 14 closed trades, 5 winners · 2 open
-- Started 2026-10-12 with $10,000 · value $9,790.23 · cash $8,520.87 · vs SPY -5.1% · QQQ -11.5% · max drawdown -2.8% · paused: False · blocked: -
+- -2.0% vs QQQ -11.3% after 38 trading days · 14 closed trades, 5 winners · 2 open
+- Started 2026-10-12 with $10,000 · value $9,800.88 · cash $8,520.87 · vs SPY -5.0% · QQQ -11.3% · max drawdown -2.8% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| DHR | 2.95729 | $236.70 | $226.66 | -4.2% | 222.4 | 248.0 | 2026-10-28 | morning_claude, app_top5 | דנהר: העלאת תחזית ושדרוג, בחירה של Claude הבוקר, מגמה חיובית; גודל קטן כי הביטחו |
-| MCK | 0.566926 | $1,058.34 | $1,056.68 | -0.2% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| DHR | 2.95729 | $236.70 | $230.70 | -2.5% | 222.4 | 248.0 | 2026-10-28 | morning_claude, app_top5 | דנהר: העלאת תחזית ושדרוג, בחירה של Claude הבוקר, מגמה חיובית; גודל קטן כי הביטחו |
+| MCK | 0.566926 | $1,058.34 | $1,054.42 | -0.4% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+
+Pending orders (fill at the next price): buy PG $500
 
 Closed: 14 · hit rate 36% · avg -1.7% · beat benchmark 43%
 By source: app_top5 n=14 hit 36% avg -1.7%; morning_claude n=10 hit 30% avg -1.7%
@@ -137,13 +139,13 @@ By source: app_top5 n=14 hit 36% avg -1.7%; morning_claude n=10 hit 30% avg -1.7
 - 2026-11-20 MSFT -8.6% (stop): MSFT נסגרה בסטופ ב-8.6%- אחרי 39 יום, כמעט כמו QQQ (-8.3%), כלומר זו ירידת שוק ולא בעיה במניה. החזקה ארוכה של עסקה בלי יעד קרוב בשוק יורד לא הגנה, והסטופ הרחב הגביל את ההפסד. מקרה בודד (n=1), לא מסקנה.
 - 2026-11-27 ABBV +1.1% (stop): ABBV נסגרה בסטופ ברווח קטן של +1.1% אחרי 24 יום, בעוד QQQ ירד 4.2%, כלומר הסטופ שהוצמד מעל הכניסה הגן על הרווח ועקף את השוק בהרבה. עסקה דפנסיבית בגודל קטן בשוק יורד עבדה כאן, אבל זה מקרה בודד (n=1) והחזקה ארוכה בלי יעד קרוב עדיין לא מוכחת.
 
-Latest decision (2026-12-01, claude-sonnet-5-5, $0.077): No action at the intraday check. DHR is near its stop (225.68 vs 222.40), but the stop is there to handle that, and selling early adds a discretionary call with no edge. MCK is well above its stop. No new buys because the market is still stressed, so cash stays around 87%.
+Latest decision (2026-12-02, claude-sonnet-5-5, $0.103): One small buy: PG at about 5% of the portfolio to diversify away from 100% Health Care, with a stop wider than the morning pick to avoid noise. Staying about 82% cash because there is no proven edge and the market is choppy. DHR and MCK keep their stops and targets.
 
 Hypotheses / rules: [rule, n=14] בשוק עם VIX הפוך ו-QQQ מתחת לממוצע 200 עדיף להישאר ברובו במזומן
 
 ## ⚙️ Health
 - Research run 2026-12-01T22:42:09Z (ok), TQQQ run success, data check warn
-- Workflows: Claude portfolio decision: in_progress (2026-12-02T14:45); Analyst forecast (before the open): success (2026-12-02T14:38); Broker sync: success (2026-12-02T14:35); App model: success (2026-12-02T14:10); Claude portfolio intraday check: success (2026-12-02T13:06); Collect Claude report: success (2026-12-02T12:15); Daily signals: success (2026-12-01T22:30)
+- Workflows: Claude portfolio decision: in_progress (2026-12-02T15:15); Analyst forecast (before the open): success (2026-12-02T14:38); Broker sync: success (2026-12-02T14:35); App model: success (2026-12-02T14:10); Claude portfolio intraday check: success (2026-12-02T13:06); Collect Claude report: success (2026-12-02T12:15); Daily signals: success (2026-12-01T22:30)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: KVUE (1)
 
@@ -157,7 +159,7 @@ Hypotheses / rules: [rule, n=14] בשוק עם VIX הפוך ו-QQQ מתחת למ
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'
-- **הפעילות שלי (My activity)** [`activity`]: 594 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
+- **הפעילות שלי (My activity)** [`activity`]: 595 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
   - choice ⬇️ CSV / Excel: click → downloads the filtered timeline
 - **חיבורים (Connections)** [`connections`]: research ok at 2026-12-01T22:42:09Z; TQQQ run success; data check warn
 - **השאלות היומיות לאנליסט (The analyst's daily questions)** [`questions`]: the analyst's daily questions: this morning's answers (view + confidence + tickers) next to the previous day's, 'view changed' marks, and how its ticker views did vs QQQ after 5 days

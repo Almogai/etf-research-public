@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-02T15:16:30Z. Every event in the app, newest first (595 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-02T16:48:18Z. Every event in the app, newest first (596 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-02 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-02 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 1 orders, 0 rejected ($0.103) |  |
 | 2026-12-02 14:10 | dcf_model | app | MCK | valuation model for MCK from the new app: $1,400.21 (+34% vs the price), grade B |  |
 | 2026-12-02 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-02) |  |

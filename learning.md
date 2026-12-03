@@ -75,7 +75,7 @@ Does a stock's headline rating predict its return vs QQQ? Spearman rank correlat
 
 | Horizon | Rater | Cases | IC |
 |---|---|---|---|
-| 5 days | Claude | 405 | +0.03 |
-| 5 days | App (VADER) | 405 | -0.04 |
+| 5 days | Claude | 420 | +0.03 |
+| 5 days | App (VADER) | 420 | -0.04 |
 | 20 days | Claude | 225 | +0.16 |
 | 20 days | App (VADER) | 225 | -0.18 |

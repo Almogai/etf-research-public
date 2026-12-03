@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-03T14:46:19Z. Every event in the app, newest first (617 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-03T15:01:23Z. Every event in the app, newest first (618 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-03 15:01 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-03 13:54 | doctor | workflow |  | doctor fixed: The value moved -70% on 2026-12-02 without a deposit or withdrawal to explain it |  |
 | 2026-12-03 13:54 | deposit_inferred | sync |  | inferred deposit of $41.49 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 41.49 |
 | 2026-12-03 13:20 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 0.1 shares, transactions give 0; Fidelity · Brokerage 1: FITFX: broker 3.011 shares, transactions give 2.924; Fidelity · Brokerage 1: FLAPX: broker 0.267 shares, transactions give 0.258; Fidelity · Brokerage 1: FLXSX: broker 0.183 shares, transactions give 0.172 | {'fidelity_brokerage': {'FDFIX': 0.1, 'FITFX': 3.011, 'FLAPX': 0.267, 'FLXSX': 0.183, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 0.1, 'FITFX': 3.011, 'FLAPX': 0.267, 'FLXSX': 0.183, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |

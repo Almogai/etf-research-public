@@ -1,9 +1,14 @@
 # My activity
 
-Generated 2026-12-02T22:45:13Z. Every event in the app, newest first (596 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-03T11:16:14Z. Every event in the app, newest first (601 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-03 11:16 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.10 FDFIX at about $31.40 | 0.0 → 0.1 |
+| 2026-12-03 11:16 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you bought about 0.09 FITFX at about $19.43 | 2.924 → 3.011 |
+| 2026-12-03 11:16 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.009 FLAPX at about $24.44 | 0.258 → 0.267 |
+| 2026-12-03 11:16 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.01 FLXSX at about $20.00 | 0.172 → 0.183 |
+| 2026-12-03 11:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 0.1 shares, transactions give 0; Fidelity · Brokerage 1: FITFX: broker 3.011 shares, transactions give 2.924; Fidelity · Brokerage 1: FLAPX: broker 0.267 shares, transactions give 0.258; Fidelity · Brokerage 1: FLXSX: broker 0.183 shares, transactions give 0.172 | {'fidelity_brokerage': {'FITFX': 2.924, 'FLAPX': 0.258, 'FLXSX': 0.172, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 0.1, 'FITFX': 3.011, 'FLAPX': 0.267, 'FLXSX': 0.183, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-02 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-02 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 1 orders, 0 rejected ($0.103) |  |
 | 2026-12-02 14:10 | dcf_model | app | MCK | valuation model for MCK from the new app: $1,400.21 (+34% vs the price), grade B |  |

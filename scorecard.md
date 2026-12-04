@@ -1,4 +1,4 @@
-# Research desk track record — as of 2026-12-03
+# Research desk track record — as of 2026-12-04
 
 Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 trading days. Returns include dividends. Hit rate = share of ideas that went up. Excess = idea return minus QQQ over the same days. Ideas newer than a horizon are not counted for it yet.
 
@@ -6,8 +6,8 @@ Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 t
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 95 | 90 | 41% | -0.4% | -0.7% | 38% | 2% |
-| 5 days | 95 | 70 | 53% | -1.1% | -1.0% | 44% | 20% |
+| 1 days | 95 | 90 | 46% | -0.3% | -0.4% | 43% | 2% |
+| 5 days | 95 | 70 | 54% | -1.0% | -0.5% | 49% | 20% |
 | 20 days | 95 | 0 | – | – | – | – | – |
 | 60 days | 95 | 0 | – | – | – | – | – |
 
@@ -15,19 +15,19 @@ Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 t
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 175 | 170 | 39% | -0.8% | -0.7% | 40% | 8% |
-| 5 days | 175 | 150 | 39% | -2.6% | -0.9% | 43% | 40% |
-| 20 days | 175 | 80 | 8% | -13.7% | -5.5% | 22% | 94% |
-| 60 days | 175 | 0 | – | – | – | – | – |
+| 1 days | 180 | 175 | 41% | -0.8% | -0.6% | 42% | 7% |
+| 5 days | 180 | 155 | 41% | -2.5% | -0.9% | 44% | 39% |
+| 20 days | 180 | 85 | 12% | -12.8% | -5.2% | 25% | 92% |
+| 60 days | 180 | 0 | – | – | – | – | – |
 
 ## All time
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 175 | 170 | 39% | -0.8% | -0.7% | 40% | 8% |
-| 5 days | 175 | 150 | 39% | -2.6% | -0.9% | 43% | 40% |
-| 20 days | 175 | 80 | 8% | -13.7% | -5.5% | 22% | 94% |
-| 60 days | 175 | 0 | – | – | – | – | – |
+| 1 days | 180 | 175 | 41% | -0.8% | -0.6% | 42% | 7% |
+| 5 days | 180 | 155 | 41% | -2.5% | -0.9% | 44% | 39% |
+| 20 days | 180 | 85 | 12% | -12.8% | -5.2% | 25% | 92% |
+| 60 days | 180 | 0 | – | – | – | – | – |
 
 ## Backtest (history, not live results)
 
@@ -35,8 +35,8 @@ Buy the top 5 every 20 trading days, equal weight, 0.10% cost per buy and per se
 
 | | Strategy | QQQ |
 |---|---|---|
-| Total return | +765.0% | +524.6% |
-| CAGR | +21.9% | +18.3% |
+| Total return | +771.6% | +524.6% |
+| CAGR | +22.0% | +18.3% |
 | Max drawdown | -49.9% | -35.1% |
 | Sharpe | 0.78 | 0.86 |
 

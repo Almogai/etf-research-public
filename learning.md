@@ -1,4 +1,4 @@
-# Weekly learning — 2026-11-27
+# Weekly learning — 2026-12-04
 
 Which factors predicted returns vs QQQ over the following 5 and 20 trading days? **IC** = rank correlation between a factor and the later excess return (+0.05 is useful, 0 is nothing, negative is the wrong way). **Spread** = how much the top 20% of stocks on the factor beat the bottom 20% on average. **t** above 2 means the result was consistent.
 
@@ -6,41 +6,41 @@ Which factors predicted returns vs QQQ over the following 5 and 20 trading days?
 
 | Factor | Horizon | Samples | IC | t | IC > 0 | Top–bottom spread |
 |---|---|---|---|---|---|---|
-| trend | 5 days | 51 | -0.004 | -0.2 | 51% | -0.04% |
-| momentum | 5 days | 51 | -0.003 | -0.1 | 47% | +0.04% |
-| relative_strength | 5 days | 51 | -0.019 | -0.7 | 51% | -0.24% |
-| volatility | 5 days | 51 | -0.008 | -0.4 | 37% | -0.19% |
-| liquidity | 5 days | 51 | -0.006 | -0.3 | 53% | +0.01% |
-| price score (combined) | 5 days | 51 | -0.009 | -0.3 | 49% | -0.03% |
-| trend | 20 days | 13 | -0.032 | -0.8 | 38% | -0.07% |
-| momentum | 20 days | 13 | -0.000 | -0.0 | 69% | +0.88% |
-| relative_strength | 20 days | 13 | -0.058 | -1.5 | 31% | -0.93% |
-| volatility | 20 days | 13 | +0.015 | 0.3 | 46% | -0.62% |
-| liquidity | 20 days | 13 | -0.030 | -0.7 | 62% | -0.16% |
-| price score (combined) | 20 days | 13 | -0.032 | -0.8 | 38% | +0.22% |
+| trend | 5 days | 51 | -0.008 | -0.3 | 49% | -0.10% |
+| momentum | 5 days | 51 | -0.008 | -0.3 | 45% | -0.02% |
+| relative_strength | 5 days | 51 | -0.022 | -0.8 | 49% | -0.30% |
+| volatility | 5 days | 51 | -0.010 | -0.5 | 41% | -0.19% |
+| liquidity | 5 days | 51 | -0.003 | -0.2 | 51% | +0.02% |
+| price score (combined) | 5 days | 51 | -0.013 | -0.5 | 47% | -0.15% |
+| trend | 20 days | 13 | -0.039 | -0.8 | 31% | -0.94% |
+| momentum | 20 days | 13 | -0.049 | -0.9 | 38% | -1.07% |
+| relative_strength | 20 days | 13 | -0.043 | -0.9 | 31% | +0.06% |
+| volatility | 20 days | 13 | -0.007 | -0.2 | 31% | -0.98% |
+| liquidity | 20 days | 13 | +0.005 | 0.1 | 62% | +0.37% |
+| price score (combined) | 20 days | 13 | -0.044 | -0.8 | 31% | -0.59% |
 
-## Live ideas log (155 ideas logged)
+## Live ideas log (180 ideas logged)
 
 | Factor | Horizon | Ideas | IC |
 |---|---|---|---|
-| score | 5 days | 130 | -0.284 |
-| price_score | 5 days | 130 | -0.031 |
-| news_score | 5 days | 130 | -0.326 |
-| s_trend | 5 days | 130 | +0.020 |
-| s_momentum | 5 days | 130 | -0.067 |
-| s_relative_strength | 5 days | 130 | -0.155 |
-| s_volatility | 5 days | 130 | +0.169 |
-| s_liquidity | 5 days | 130 | -0.085 |
-| sentiment | 5 days | 130 | -0.086 |
-| score | 20 days | 65 | -0.263 |
-| price_score | 20 days | 65 | -0.042 |
-| news_score | 20 days | 65 | -0.307 |
-| s_trend | 20 days | 65 | -0.073 |
-| s_momentum | 20 days | 65 | -0.145 |
-| s_relative_strength | 20 days | 65 | -0.084 |
-| s_volatility | 20 days | 65 | +0.178 |
-| s_liquidity | 20 days | 65 | +0.111 |
-| sentiment | 20 days | 65 | -0.318 |
+| score | 5 days | 155 | -0.178 |
+| price_score | 5 days | 155 | +0.036 |
+| news_score | 5 days | 155 | -0.271 |
+| s_trend | 5 days | 155 | +0.004 |
+| s_momentum | 5 days | 155 | +0.005 |
+| s_relative_strength | 5 days | 155 | -0.124 |
+| s_volatility | 5 days | 155 | +0.076 |
+| s_liquidity | 5 days | 155 | -0.015 |
+| sentiment | 5 days | 155 | -0.112 |
+| score | 20 days | 85 | -0.272 |
+| price_score | 20 days | 85 | -0.151 |
+| news_score | 20 days | 85 | -0.140 |
+| s_trend | 20 days | 85 | -0.049 |
+| s_momentum | 20 days | 85 | -0.270 |
+| s_relative_strength | 20 days | 85 | -0.225 |
+| s_volatility | 20 days | 85 | +0.180 |
+| s_liquidity | 20 days | 85 | +0.160 |
+| sentiment | 20 days | 85 | -0.281 |
 
 ## Suggested price-score weights (NOT applied)
 
@@ -48,15 +48,15 @@ Rule: t ≥ 2 → ×1.25, t ≤ −1 → ×0.5, else unchanged; then scaled to t
 
 | Factor | Current | Suggested | Why |
 |---|---|---|---|
-| trend | 0.243 | 0.269 | no clear evidence either way |
-| momentum | 0.379 | 0.419 | no clear evidence either way |
-| relative_strength | 0.194 | 0.108 | pointed the wrong way over the last year (t = -1.5) |
-| volatility | 0.039 | 0.043 | no clear evidence either way |
-| liquidity | 0.146 | 0.161 | no clear evidence either way |
+| trend | 0.250 | 0.250 | no clear evidence either way |
+| momentum | 0.312 | 0.312 | no clear evidence either way |
+| relative_strength | 0.210 | 0.210 | no clear evidence either way |
+| volatility | 0.048 | 0.048 | no clear evidence either way |
+| liquidity | 0.180 | 0.180 | no clear evidence either way |
 
-To use them, copy the Suggested column into `config.yaml` → `research.weights`.
+No change suggested this week.
 
-Final-score mix stays {'price': 0.8, 'news': 0.2, 'insider': 0.05, 'history': 0.03, 'quality': 0.04} until the live log has at least 30 scored ideas to judge the news score.
+Final-score mix stays {'price': 0.96, 'news': 0.16, 'insider': 0.05, 'history': 0.036, 'quality': 0.0437} until the live log has at least 30 scored ideas to judge the news score.
 
 *One year of history is a small sample and markets change; treat these as hints, not proof. Rule-based analysis, not financial advice.*
 
@@ -75,7 +75,7 @@ Does a stock's headline rating predict its return vs QQQ? Spearman rank correlat
 
 | Horizon | Rater | Cases | IC |
 |---|---|---|---|
-| 5 days | Claude | 420 | +0.03 |
-| 5 days | App (VADER) | 420 | -0.04 |
+| 5 days | Claude | 435 | +0.02 |
+| 5 days | App (VADER) | 435 | -0.04 |
 | 20 days | Claude | 225 | +0.16 |
 | 20 days | App (VADER) | 225 | -0.18 |

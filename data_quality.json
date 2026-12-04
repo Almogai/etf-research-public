@@ -1,174 +1,173 @@
 {
- "generated_utc": "2026-12-03T22:33:48Z",
- "session_date": "2026-12-03",
+ "generated_utc": "2026-12-04T22:34:12Z",
+ "session_date": "2026-12-04",
  "status": "warn",
  "reasons": [
-  "no data for 5+ sessions: KVUE (1)",
-  "missing days in the last 60 sessions: 1 tickers"
+  "no data for 5+ sessions: KVUE (1)"
  ],
  "second_source": "Nasdaq (api.nasdaq.com), else Finnhub",
  "tolerance": 0.005,
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 672.16,
-   "theirs": 672.16,
+   "ours": 654.41,
+   "theirs": 654.41,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 739.18,
-   "theirs": 739.18,
+   "ours": 728.08,
+   "theirs": 728.08,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 53.67,
-   "theirs": 53.67,
+   "ours": 49.39,
+   "theirs": 49.39,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "CVS",
-   "ours": 85.31,
-   "theirs": 85.31,
+   "ticker": "WMB",
+   "ours": 73.1,
+   "theirs": 73.1,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ARM",
-   "ours": 179.63,
-   "theirs": 179.63,
+   "ticker": "ADI",
+   "ours": 350.09,
+   "theirs": 350.09,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EXPE",
-   "ours": 252.96,
-   "theirs": 252.96,
+   "ticker": "OTIS",
+   "ours": 79.24,
+   "theirs": 79.24,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MO",
-   "ours": 77.13,
-   "theirs": 77.13,
+   "ticker": "CCEP",
+   "ours": 121.01,
+   "theirs": 121.01,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KMI",
-   "ours": 33.11,
-   "theirs": 33.11,
+   "ticker": "GEV",
+   "ours": 785.17,
+   "theirs": 785.17,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MNST",
-   "ours": 43.76,
-   "theirs": 43.76,
+   "ticker": "EXC",
+   "ours": 45.96,
+   "theirs": 45.96,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CDNS",
-   "ours": 306.2,
-   "theirs": 306.2,
+   "ticker": "CMG",
+   "ours": 38.65,
+   "theirs": 38.65,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PFG",
-   "ours": 109.45,
-   "theirs": 109.45,
+   "ticker": "GEN",
+   "ours": 32.27,
+   "theirs": 32.27,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DD",
-   "ours": 160.27,
-   "theirs": 160.27,
+   "ticker": "PM",
+   "ours": 190.62,
+   "theirs": 190.62,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CI",
-   "ours": 269.22,
-   "theirs": 269.22,
+   "ticker": "EXR",
+   "ours": 161.63,
+   "theirs": 161.63,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "SWK",
-   "ours": 109.36,
-   "theirs": 109.36,
+   "ticker": "NOW",
+   "ours": 84.46,
+   "theirs": 84.46,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TMUS",
-   "ours": 168.72,
-   "theirs": 168.72,
+   "ticker": "ALB",
+   "ours": 84.76,
+   "theirs": 84.76,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DXCM",
-   "ours": 71.54,
-   "theirs": 71.54,
+   "ticker": "CAH",
+   "ours": 270.11,
+   "theirs": 270.11,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "STZ",
-   "ours": 144.61,
-   "theirs": 144.61,
+   "ticker": "FDS",
+   "ours": 332.06,
+   "theirs": 332.06,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MLM",
-   "ours": 561.14,
-   "theirs": 561.14,
+   "ticker": "PPL",
+   "ours": 35.82,
+   "theirs": 35.82,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KLAC",
-   "ours": 154.29,
-   "theirs": 154.29,
+   "ticker": "V",
+   "ours": 430.97,
+   "theirs": 430.97,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DDOG",
-   "ours": 190.53,
-   "theirs": 190.53,
+   "ticker": "XYL",
+   "ours": 100.37,
+   "theirs": 100.37,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "RMD",
-   "ours": 235.0,
-   "theirs": 235.0,
+   "ticker": "RSG",
+   "ours": 251.3,
+   "theirs": 251.3,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AOS",
-   "ours": 66.37,
-   "theirs": 66.37,
+   "ticker": "FRT",
+   "ours": 113.18,
+   "theirs": 113.18,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ULTA",
-   "ours": 636.45,
-   "theirs": 636.45,
+   "ticker": "ABBV",
+   "ours": 289.55,
+   "theirs": 289.55,
    "diff": 0.0,
    "status": "ok"
   }
@@ -179,9 +178,7 @@
   "stopped": [
    "KVUE"
   ],
-  "missing_days": {
-   "SNDK": 3
-  },
+  "missing_days": {},
   "big_jumps": [],
   "zero_volume": []
  }

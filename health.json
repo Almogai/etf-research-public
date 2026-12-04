@@ -1,29 +1,29 @@
 {
-  "generated_utc": "2026-12-03T22:41:54Z",
-  "session_date": "2026-12-03",
+  "generated_utc": "2026-12-04T22:42:38Z",
+  "session_date": "2026-12-04",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 872,
-  "started_utc": "2026-12-03T22:32:31Z",
-  "duration_secs": 562.9,
+  "headlines_collected": 948,
+  "started_utc": "2026-12-04T22:32:23Z",
+  "duration_secs": 614.9,
   "status": "ok",
-  "last_success_utc": "2026-12-03T22:41:54Z",
+  "last_success_utc": "2026-12-04T22:42:38Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 70.0
+      "secs": 102.1
     },
     "data_quality": {
       "status": "ok",
-      "secs": 7.2
+      "secs": 6.3
     },
     "screener": {
       "status": "ok",
-      "secs": 1.2
+      "secs": 1.6
     },
     "events": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 3.7
+      "secs": 6.0
     },
     "news": {
       "status": "ok",
-      "secs": 64.0
+      "secs": 65.4
     },
     "sec": {
       "status": "ok",
-      "secs": 16.9
+      "secs": 19.0
     },
     "smart_money": {
       "status": "ok",
-      "secs": 53.1
+      "secs": 60.0
     },
     "history": {
       "status": "ok",
-      "secs": 11.4
+      "secs": 10.5
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 222.3
+      "secs": 202.1
     },
     "news_score": {
       "status": "ok",
@@ -67,7 +67,7 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.7
+      "secs": 0.6
     },
     "backtest": {
       "status": "ok",
@@ -79,11 +79,11 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.4
+      "secs": 1.2
     },
     "learning": {
-      "status": "skipped",
-      "why": "weekly (Fridays)"
+      "status": "ok",
+      "secs": 1.4
     },
     "self_learning": {
       "status": "ok",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.1
     },
     "feed": {
       "status": "ok",
@@ -99,15 +99,15 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 81.0
+      "secs": 95.6
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 3.8
+      "secs": 4.1
     },
     "options": {
       "status": "ok",
-      "secs": 9.2
+      "secs": 12.4
     },
     "lookthrough": {
       "status": "ok",
@@ -115,11 +115,11 @@
     },
     "macro": {
       "status": "ok",
-      "secs": 10.6
+      "secs": 17.0
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.2
+      "secs": 2.8
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,15 +127,15 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 1.6
+      "secs": 2.9
     },
     "pro_review": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 1.0
     },
     "market": {
       "status": "ok",
@@ -151,36 +151,44 @@
     },
     "notify": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
+    },
+    "weekly_digest": {
+      "status": "ok",
+      "secs": 0.6
+    },
+    "weekly_review": {
+      "status": "ok",
+      "secs": 0.3
     }
   },
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1034,
-      "google_rss": 2267,
+      "yahoo_rss": 1022,
+      "google_rss": 2959,
       "stocks": 55,
-      "headlines": 872
+      "headlines": 948
     },
     "sec": {
       "ok": 55,
-      "requests": 135,
+      "requests": 152,
       "missing": 0
     },
     "smart_money": {
-      "requests": 266,
+      "requests": 303,
       "errors": {},
-      "filings_in_window": 2598,
-      "downloaded": 237,
+      "filings_in_window": 2635,
+      "downloaded": 278,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "hot_top5": [
     "REGN",
-    "MA",
-    "LLY",
     "DIS",
+    "LLY",
+    "MA",
     "WMT"
   ]
 }

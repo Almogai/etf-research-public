@@ -1,9 +1,15 @@
 # My activity
 
-Generated 2026-12-04T10:39:49Z. Every event in the app, newest first (622 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-04T11:16:17Z. Every event in the app, newest first (628 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-04 11:16 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.60 FDFIX at about $31.53 | 0.1 → 0.703 |
+| 2026-12-04 11:16 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you bought about 0.49 FITFX at about $19.55 | 3.011 → 3.497 |
+| 2026-12-04 11:16 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.05 FLAPX at about $25.11 | 0.267 → 0.314 |
+| 2026-12-04 11:16 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.03 FLXSX at about $20.00 | 0.183 → 0.217 |
+| 2026-12-04 11:16 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 41.49 → 0.0 |
+| 2026-12-04 11:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 0.703 shares, transactions give 0.1; Fidelity · Brokerage 1: FITFX: broker 3.497 shares, transactions give 3.011; Fidelity · Brokerage 1: FLAPX: broker 0.314 shares, transactions give 0.267; Fidelity · Brokerage 1: FLXSX: broker 0.217 shares, transactions give 0.183 | {'fidelity_brokerage': {'FDFIX': 0.1, 'FITFX': 3.011, 'FLAPX': 0.267, 'FLXSX': 0.183, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 0.703, 'FITFX': 3.497, 'FLAPX': 0.314, 'FLXSX': 0.217, 'FXINX': 0.01, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-04 10:39 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
 | 2026-12-03 18:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.076) |  |
 | 2026-12-03 16:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.078) |  |

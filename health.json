@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-04T22:42:38Z",
-  "session_date": "2026-12-04",
+  "generated_utc": "2026-12-07T22:40:20Z",
+  "session_date": "2026-12-07",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 948,
-  "started_utc": "2026-12-04T22:32:23Z",
-  "duration_secs": 614.9,
+  "headlines_collected": 550,
+  "started_utc": "2026-12-07T22:32:18Z",
+  "duration_secs": 481.9,
   "status": "ok",
-  "last_success_utc": "2026-12-04T22:42:38Z",
+  "last_success_utc": "2026-12-07T22:40:20Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 102.1
+      "secs": 70.2
     },
     "data_quality": {
       "status": "ok",
-      "secs": 6.3
+      "secs": 8.6
     },
     "screener": {
       "status": "ok",
-      "secs": 1.6
+      "secs": 1.1
     },
     "events": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.1
     },
     "sectors": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 6.0
+      "secs": 3.3
     },
     "news": {
       "status": "ok",
-      "secs": 65.4
+      "secs": 62.9
     },
     "sec": {
       "status": "ok",
-      "secs": 19.0
+      "secs": 20.9
     },
     "smart_money": {
       "status": "ok",
-      "secs": 60.0
+      "secs": 34.4
     },
     "history": {
       "status": "ok",
-      "secs": 10.5
+      "secs": 7.9
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 202.1
+      "secs": 148.1
     },
     "news_score": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.6
+      "secs": 0.5
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.3
     },
     "scorecard": {
       "status": "ok",
@@ -79,11 +79,11 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.2
+      "secs": 1.0
     },
     "learning": {
-      "status": "ok",
-      "secs": 1.4
+      "status": "skipped",
+      "why": "weekly (Fridays)"
     },
     "self_learning": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 95.6
+      "secs": 78.4
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 4.1
+      "secs": 4.3
     },
     "options": {
       "status": "ok",
-      "secs": 12.4
+      "secs": 9.0
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.3
     },
     "macro": {
       "status": "ok",
-      "secs": 17.0
+      "secs": 25.7
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.8
+      "secs": 1.9
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,15 +127,15 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 2.9
+      "secs": 1.6
     },
     "pro_review": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 1.0
+      "secs": 0.6
     },
     "market": {
       "status": "ok",
@@ -143,7 +143,7 @@
     },
     "summary": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.2
     },
     "changes": {
       "status": "ok",
@@ -152,43 +152,35 @@
     "notify": {
       "status": "ok",
       "secs": 0.0
-    },
-    "weekly_digest": {
-      "status": "ok",
-      "secs": 0.6
-    },
-    "weekly_review": {
-      "status": "ok",
-      "secs": 0.3
     }
   },
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1022,
-      "google_rss": 2959,
+      "yahoo_rss": 1020,
+      "google_rss": 2212,
       "stocks": 55,
-      "headlines": 948
+      "headlines": 550
     },
     "sec": {
       "ok": 55,
-      "requests": 152,
+      "requests": 166,
       "missing": 0
     },
     "smart_money": {
-      "requests": 303,
+      "requests": 144,
       "errors": {},
-      "filings_in_window": 2635,
-      "downloaded": 278,
+      "filings_in_window": 2407,
+      "downloaded": 113,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "hot_top5": [
-    "REGN",
     "DIS",
+    "REGN",
     "LLY",
     "MA",
-    "WMT"
+    "MCK"
   ]
 }

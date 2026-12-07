@@ -1,9 +1,11 @@
 # My activity
 
-Generated 2026-12-07T11:56:10Z. Every event in the app, newest first (655 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-07T12:16:41Z. Every event in the app, newest first (657 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-07 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-07) |  |
+| 2026-12-07 12:16 | claude_report | workflow |  | morning report 2026-12-04: 7/7 parts |  |
 | 2026-12-07 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
 | 2026-12-07 11:16 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.24 FDFIX at about $31.11 | 0.703 → 0.947 |
 | 2026-12-07 11:16 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you bought about 0.19 FITFX at about $18.79 | 3.497 → 3.687 |

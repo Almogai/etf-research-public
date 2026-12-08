@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-08T21:16:18Z · market session 2026-12-07 · app version d480a8 · 738 tests
+Generated 2026-12-08T22:22:36Z · market session 2026-12-07 · app version 34bd3a · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -46,7 +46,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 
 - Net worth $240.16 · deposits $285.19 · withdrawals $0.00 · cash $1.45 · profit -45.03 (-15.8%)
 - Allocation: FXLCX 46%, FITFX 28%, FDFIX 12%, TQQQ 5%, FLAPX 3%, XRP-USD 2%, FLXSX 2%, FXSCX 1%, Cash 1%, FXMCX 0%, FXINX 0% · effective exposure 1.09x · 46% of your money is in FXLCX: your real exposure is about 1.1x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-08T21:15:52Z · last attempt 2026-12-08T21:15:52Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-08T22:22:06Z · last attempt 2026-12-08T22:22:06Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -141,7 +141,7 @@ Hypotheses / rules: [rule, n=14] Entering only low-volatility names before macro
 
 ## ⚙️ Health
 - Research run 2026-12-07T22:40:20Z (ok), TQQQ run success, data check warn
-- Workflows: Broker sync: in_progress (2026-12-08T21:15); Claude portfolio intraday check: success (2026-12-08T20:15); Analyst forecast (before the open): success (2026-12-08T17:45); Claude portfolio decision: success (2026-12-08T16:45); Collect Claude report: success (2026-12-08T12:15); Daily signals: success (2026-12-08T07:47)
+- Workflows: Collect Claude report: in_progress (2026-12-08T22:21); Broker sync: success (2026-12-08T21:15); Claude portfolio intraday check: success (2026-12-08T20:15); Analyst forecast (before the open): success (2026-12-08T17:45); Claude portfolio decision: success (2026-12-08T16:45); Daily signals: success (2026-12-08T07:47)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: KVUE (1)
 

@@ -1,9 +1,11 @@
 # My activity
 
-Generated 2026-12-08T15:16:23Z. Every event in the app, newest first (667 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-08T17:31:12Z. Every event in the app, newest first (670 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-08 17:30 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 13.33 → 0.0 |
+| 2026-12-08 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.075) |  |
 | 2026-12-08 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-08 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.090) |  |
 | 2026-12-08 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-08) |  |
@@ -12,6 +14,7 @@ Generated 2026-12-08T15:16:23Z. Every event in the app, newest first (667 events
 | 2026-12-08 05:46 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
 | 2026-12-07 17:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 12:15): 0 orders, 0 rejected ($0.078) |  |
 | 2026-12-07 16:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.081) |  |
+| 2026-12-07 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): sell 11.93 FLGXX @ 1.00 ($11.93) |  |
 | 2026-12-07 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-07 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.091) |  |
 | 2026-12-07 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-07) |  |

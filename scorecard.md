@@ -1,4 +1,4 @@
-# Research desk track record — as of 2026-12-07
+# Research desk track record — as of 2026-12-08
 
 Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 trading days. Returns include dividends. Hit rate = share of ideas that went up. Excess = idea return minus QQQ over the same days. Ideas newer than a horizon are not counted for it yet.
 
@@ -6,8 +6,8 @@ Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 t
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 95 | 90 | 46% | -0.3% | -0.1% | 48% | 2% |
-| 5 days | 95 | 70 | 54% | -1.0% | -0.1% | 53% | 23% |
+| 1 days | 95 | 90 | 47% | -0.2% | -0.1% | 44% | 2% |
+| 5 days | 95 | 70 | 56% | -0.5% | +0.4% | 56% | 21% |
 | 20 days | 95 | 0 | – | – | – | – | – |
 | 60 days | 95 | 0 | – | – | – | – | – |
 
@@ -15,19 +15,19 @@ Each day's top 5 HOT picks (ranked by final score), checked after 5, 20 and 60 t
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 185 | 180 | 42% | -0.7% | -0.5% | 43% | 7% |
-| 5 days | 185 | 160 | 42% | -2.3% | -0.8% | 45% | 39% |
-| 20 days | 185 | 90 | 14% | -12.0% | -4.7% | 28% | 89% |
-| 60 days | 185 | 0 | – | – | – | – | – |
+| 1 days | 190 | 185 | 43% | -0.7% | -0.5% | 43% | 7% |
+| 5 days | 190 | 165 | 43% | -2.1% | -0.5% | 47% | 38% |
+| 20 days | 190 | 95 | 17% | -11.2% | -4.1% | 31% | 87% |
+| 60 days | 190 | 0 | – | – | – | – | – |
 
 ## All time
 
 | Horizon | Ideas | Scored | Hit rate | Avg return | Avg vs QQQ | Beat QQQ | Hit stop |
 |---|---|---|---|---|---|---|---|
-| 1 days | 185 | 180 | 42% | -0.7% | -0.5% | 43% | 7% |
-| 5 days | 185 | 160 | 42% | -2.3% | -0.8% | 45% | 39% |
-| 20 days | 185 | 90 | 14% | -12.0% | -4.7% | 28% | 89% |
-| 60 days | 185 | 0 | – | – | – | – | – |
+| 1 days | 190 | 185 | 43% | -0.7% | -0.5% | 43% | 7% |
+| 5 days | 190 | 165 | 43% | -2.1% | -0.5% | 47% | 38% |
+| 20 days | 190 | 95 | 17% | -11.2% | -4.1% | 31% | 87% |
+| 60 days | 190 | 0 | – | – | – | – | – |
 
 ## Backtest (history, not live results)
 

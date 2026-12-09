@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "session_date": "2026-12-08",
-  "generated_utc": "2026-12-08 22:32 UTC",
+  "generated_utc": "2026-12-09 06:56 UTC",
   "benchmark": "QQQ",
   "universe_size": 518,
   "eligible": 511,
@@ -40,7 +40,7 @@
     {
       "sector": "Health Care",
       "stocks": 61,
-      "avg_score": 65.971,
+      "avg_score": 65.9703,
       "pct_above_200d": 0.7869,
       "ret_1w": 0.0201,
       "ret_1m": -0.0009,
@@ -50,7 +50,7 @@
     {
       "sector": "Consumer Staples",
       "stocks": 35,
-      "avg_score": 64.5059,
+      "avg_score": 64.5016,
       "pct_above_200d": 0.7143,
       "ret_1w": 0.0216,
       "ret_1m": 0.0273,
@@ -60,7 +60,7 @@
     {
       "sector": "Consumer Discretionary",
       "stocks": 48,
-      "avg_score": 55.4554,
+      "avg_score": 55.4515,
       "pct_above_200d": 0.5208,
       "ret_1w": -0.0181,
       "ret_1m": -0.0045,
@@ -70,7 +70,7 @@
     {
       "sector": "Communication Services",
       "stocks": 23,
-      "avg_score": 54.8427,
+      "avg_score": 54.8347,
       "pct_above_200d": 0.5217,
       "ret_1w": 0.016,
       "ret_1m": 0.0659,
@@ -80,7 +80,7 @@
     {
       "sector": "Industrials",
       "stocks": 85,
-      "avg_score": 54.718,
+      "avg_score": 54.7242,
       "pct_above_200d": 0.5294,
       "ret_1w": -0.0112,
       "ret_1m": 0.028,
@@ -90,7 +90,7 @@
     {
       "sector": "Financials",
       "stocks": 76,
-      "avg_score": 52.3614,
+      "avg_score": 52.3643,
       "pct_above_200d": 0.5789,
       "ret_1w": -0.0159,
       "ret_1m": -0.005,
@@ -100,7 +100,7 @@
     {
       "sector": "Utilities",
       "stocks": 31,
-      "avg_score": 47.3299,
+      "avg_score": 47.3373,
       "pct_above_200d": 0.3548,
       "ret_1w": -0.0035,
       "ret_1m": 0.0119,
@@ -110,7 +110,7 @@
     {
       "sector": "Materials",
       "stocks": 24,
-      "avg_score": 46.8083,
+      "avg_score": 46.8051,
       "pct_above_200d": 0.5417,
       "ret_1w": -0.0169,
       "ret_1m": -0.0111,
@@ -120,7 +120,7 @@
     {
       "sector": "Real Estate",
       "stocks": 30,
-      "avg_score": 45.2446,
+      "avg_score": 45.248,
       "pct_above_200d": 0.5,
       "ret_1w": 0.0068,
       "ret_1m": 0.0008,
@@ -130,7 +130,7 @@
     {
       "sector": "Information Technology",
       "stocks": 84,
-      "avg_score": 44.134,
+      "avg_score": 44.1292,
       "pct_above_200d": 0.4405,
       "ret_1w": -0.0376,
       "ret_1m": 0.0093,
@@ -140,7 +140,7 @@
     {
       "sector": "Energy",
       "stocks": 21,
-      "avg_score": 43.623,
+      "avg_score": 43.6214,
       "pct_above_200d": 0.5714,
       "ret_1w": -0.0236,
       "ret_1m": 0.0101,
@@ -155,9 +155,9 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "price": 133.07,
-      "final_score": 86.45,
-      "price_score": 95.6965,
-      "news_score": 59.5892,
+      "final_score": 86.7526,
+      "price_score": 95.6612,
+      "news_score": 62.1639,
       "history_score": 46.9673,
       "insider_score": 50.0,
       "quality_score": 55.9,
@@ -166,18 +166,18 @@
         "momentum": 0.9511,
         "relative_strength": 0.9667,
         "volatility": 1.0,
-        "liquidity": 0.8845
+        "liquidity": 0.8826
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +18.1%, 3m +23.3%, 6m +30.1% (beats 95% of stocks)",
         "3-month return vs QQQ: +40.7%",
         "Volatility 24%/yr (normal)",
-        "Trades $1,529M/day"
+        "Trades $1,533M/day"
       ],
-      "headline_count_3d": 14,
-      "sentiment": 0.0826,
-      "attention_vs_normal": 0.8434,
+      "headline_count_3d": 19,
+      "sentiment": 0.1358,
+      "attention_vs_normal": 1.1446,
       "news_flags": [
         "acquisition",
         "beat",
@@ -185,22 +185,22 @@
       ],
       "top_headlines": [
         {
+          "title": "Disney (DIS) Stock May Look Fully Valued As Streaming App Merger Lands",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzZNWU5pVlFxUlVPVGpZVHRpNzFaSTNWUHczZzlwaXFBZm4zNWxzMk5tdkg0VUtlUndiYmliSFAwWmRibWIyLW1PazIxYjdyYU1fTFdZZU5oMHk3UHF2U2VTQlhEQlJBbzVieXdPclY1RXhqZjhsYUs1SS1Cb1I2YVk1Zkg5MVdsaWRhSldZZlpEay1OSG5sSUdIR002ZjJYUUdMeHhwSHBTS1ZBYnlHYnZXd2pITmN0Uzdkb1RsWVIxd9IBxwFBVV95cUxQQmNabXZkOGFKcndscHFJbEkwaHJvX08xVW1jb2FGaURHX20yMENvSWY5dGRxQzRBbzk2a05jNFN6dWg1Wm9NV1UwVkktbFRWLVlzR0tsdUxCbnp3OVhSVldCQThHdURNTGpmQlhYbG9DM05INzVscHROVXpIa0l4SHpjR1Y3aTV0Unh2ZHBYamNHYmxyNDk4RlBLaHkzUTdHSkNhWVg0TmlwcFdRTlZnUTl2YW96R2JHWDlOM1JRLVJLTlE3M2hB?oc=5",
+          "date": "2026-12-09 02:11 UTC"
+        },
+        {
+          "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html",
+          "date": "2026-12-09 02:07 UTC"
+        },
+        {
           "title": "Walt Disney (DIS) Looks Fully Valued Following Earnings Upgrades",
           "source": "Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkswZ0tmYXI5VlR2b2g3NFZtRDQ0Tlpha3M1M1JhaElIa2taNW8wNjNVWkZfcEtwRDVSSkJDOEdaSXQ3dUdFOEtkVjJSdkprLU5ST3h5LWtveFNOa2RGbzMtZU52aDlrUjB4NHY2Tm04cFZNdVZrZXMwenMxblF1cnlZNnE2LVR0ZTIzTGhEOGNXT2hyakNmWEMzS1JJbmtzeERrUENDcnVCNHZJQ1prMzNrTlFJT2NVa1JvQ1Vha3pld9IBxwFBVV95cUxPUDNQZ2lnbXQ1OWdRU1BMQ1AyNWhtamkzN2tfLUgtVGQzeFp3cVNULWt2ZEQzNUJJUi1IemFPbHJaZ0tjZFU3ZEZFQ1FpMEZORm5oV0RlX0FsUl9TbExTSEJ2ZUI5VkYxY1gxbzJQRVpacUtUbW85T0U4WjhwRVNtT3E3YXIxM1ZYWFVkZzFFQUxYLWVRc3I1bmxwWWdrUlVrbVI2ZWNuRDVhQk9WSFZtd2xnMG5NSkE0Y3BzMkZHNWpONTVvODhF?oc=5",
           "date": "2026-12-08 01:09 UTC"
-        },
-        {
-          "title": "Disney (DIS) Stock Hits New Highs After Fiscal Q4 Beat; ESPN Ads Up 20%",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUpocnMwcVdjZlc3ZXhVenpiWnFLdVp4bUJ4cjdFNGZkdlppNTJnZnFMbnQ0aXQ3VHdxT0ZJZjNoNTdLYVJuaGZrU1Bja28teGlWeU5aWEtEOUZxeUtDUXk2WEgtRGwzUFFBd0RUZHZUZ3JrSGpGZEJPMGxwQjl2SlZaLUpHSWFNWlNzSmpnNFFHZWpQRHI4amlPRTBvUldUUmhFMnpESW9tQQ?oc=5",
-          "date": "2026-12-07 19:12 UTC"
-        },
-        {
-          "title": "Disney (DIS) Upgraded to Buy: Here's Why",
-          "source": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-upgraded-buy-heres-160008821.html",
-          "date": "2026-12-07 16:00 UTC"
         }
       ],
       "filings_7d": [
@@ -220,10 +220,10 @@
       "sec_checked": true,
       "insider_7d": {
         "buys": 0,
-        "sells": 1,
+        "sells": 2,
         "planned_sells": 0,
         "buy_value": 0,
-        "sell_value": 315612.0
+        "sell_value": 633132.0
       },
       "events": [
         "new 52-week high"
@@ -285,9 +285,9 @@
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "price": 1060.48,
-      "final_score": 83.511,
+      "final_score": 83.9858,
       "price_score": 92.844,
-      "news_score": 47.925,
+      "news_score": 51.6329,
       "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 77.3,
@@ -305,9 +305,9 @@
         "Volatility 40%/yr (normal)",
         "Trades $893M/day"
       ],
-      "headline_count_3d": 6,
-      "sentiment": 0.0283,
-      "attention_vs_normal": 0.3424,
+      "headline_count_3d": 7,
+      "sentiment": 0.1089,
+      "attention_vs_normal": 0.3995,
       "news_flags": [
         "FDA",
         "beat",
@@ -337,10 +337,10 @@
       "sec_checked": true,
       "insider_7d": {
         "buys": 0,
-        "sells": 3,
+        "sells": 1,
         "planned_sells": 1,
         "buy_value": 0,
-        "sell_value": 1588635.0
+        "sell_value": 400000.0
       },
       "events": [
         "new 52-week high"
@@ -391,13 +391,118 @@
     },
     {
       "rank": 3,
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "price": 677.43,
+      "final_score": 83.5039,
+      "price_score": 90.1004,
+      "news_score": 62.9929,
+      "history_score": 46.8744,
+      "insider_score": 50.0,
+      "quality_score": 82.2,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.8369,
+        "relative_strength": 0.8904,
+        "volatility": 0.8513,
+        "liquidity": 0.9002
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m +3.7%, 3m +14.0%, 6m +38.9% (beats 84% of stocks)",
+        "3-month return vs QQQ: +31.7%",
+        "Volatility 22%/yr (unusually high/low)",
+        "Trades $1,794M/day"
+      ],
+      "headline_count_3d": 18,
+      "sentiment": 0.2447,
+      "attention_vs_normal": 1.0888,
+      "news_flags": [
+        "buyback"
+      ],
+      "top_headlines": [
+        {
+          "title": "Mastercard (MA) Could Be 11% Undervalued After Buyback And Dividend Increase",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0hFT0tmSDltZzZBZHlxbkRoQnN0bndMZFBxZVhBLUxHdVcwbDJRZnVXSS1kMWlGOTQxYmN4YmxOSFdVUHZmaGd6Q21tWWRyMGFFdkhDS1JBcElvbUpWeERpQVdGcEJOZnE4LUg3eDdqbExRenBreDNlRzhmaUJTak5xZ2FjajIyaVFoMWtzenBlRHQtSEVSWVJxY1kxTTVXd1hIYmNrZ3JRZmg2X01USTR1cC0tcWJfM2JQUm1yUWpvVkRsRFlsVWVnQ244T19WY2JlZC130gHbAUFVX3lxTE4wd3lKYXozZXlMbk5CYlpIS2VWbDVIQ2VYcjdFdGdxaDZqdHdfYzR4VnIxQVY0WUNhYi05OWlNbkM5ZzlrS3VrVk44ZWwxTW9YQXE1RV8yUm9TWUE0SkhPSXA2V1g4QUVJOVRDT0dsQXU0V0gwSC10TGMyS0t3QjNzallNdHY4WlM1RDRKd0YwSHBPaDM4OEgtRkJMT3FjR2Nldi1YYWNuRk5PQ295bkYyajhNUUxoRzlrQk5NU3JleldrVUs5MUQ1WnRZaUpGUFpHQUY3UllxamNhNA?oc=5",
+          "date": "2026-12-07 21:08 UTC"
+        },
+        {
+          "title": "Mastercard Just Hiked Its Dividend by Almost 15%. If You Can Be Patient, MA Stock Is a Good Buy Here.",
+          "source": "Barchart",
+          "link": "https://www.barchart.com/story/news/9197129/mastercard-just-hiked-its-dividend-by-almost-15-if-you-can-be-patient-ma-stock-is-a-good-buy-here",
+          "date": "2026-12-09 00:30 UTC"
+        },
+        {
+          "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+          "source": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html",
+          "date": "2026-12-08 20:11 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-01-28",
+      "days_to_earnings": 37,
+      "earnings_within_5d": false,
+      "stop": 657.4993,
+      "stop_pct": -0.0294,
+      "why_now": "News: buyback",
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-29",
+        "rev_yoy": 0.1401,
+        "rev_ttm": 36288000000,
+        "rev_ttm_yoy": 0.153,
+        "eps_yoy": 0.2166,
+        "eps_ttm": 19.12,
+        "op_margin": 0.586,
+        "op_margin_trend": "flat",
+        "debt_to_equity": 0.0031,
+        "fcf_ttm": 16082000000,
+        "fcf_margin": 0.4432,
+        "pe": 35.4304,
+        "ps": 2.2874,
+        "ebitda_ttm": 22497000000,
+        "ev_ebitda": 3.2395,
+        "debt": 21000000,
+        "mcap": 83005627747,
+        "stale": false,
+        "quality_score": 82.2,
+        "beta": 0.7458,
+        "summary": "Revenue +14% y/y, margins flat, low debt, P/E 35"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": [
+        {
+          "event": "high_52w",
+          "name": "New 52-week high",
+          "name_he": "\u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05e0\u05d4",
+          "n": 9662,
+          "beat": 0.4687,
+          "median": -0.0048
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "price": 471.11,
-      "final_score": 83.3327,
+      "final_score": 83.2823,
       "price_score": 92.0734,
-      "news_score": 54.2695,
+      "news_score": 53.8762,
       "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 65.9,
@@ -413,11 +518,11 @@
         "Momentum (to last week): 1m +8.7%, 3m +9.8%, 6m +33.8% (beats 86% of stocks)",
         "3-month return vs QQQ: +54.8%",
         "Volatility 69%/yr (unusually high/low)",
-        "Trades $3,544M/day"
+        "Trades $3,552M/day"
       ],
-      "headline_count_3d": 18,
-      "sentiment": 0.1065,
-      "attention_vs_normal": 0.5538,
+      "headline_count_3d": 21,
+      "sentiment": 0.071,
+      "attention_vs_normal": 0.6462,
       "news_flags": [
         "upgrade"
       ],
@@ -435,10 +540,10 @@
           "date": "2026-12-08 18:48 UTC"
         },
         {
-          "title": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
-          "source": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
-          "date": "2026-12-08 21:55 UTC"
+          "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html",
+          "date": "2026-12-09 05:06 UTC"
         }
       ],
       "filings_7d": [],
@@ -497,119 +602,14 @@
       ]
     },
     {
-      "rank": 4,
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector": "Financials",
-      "price": 677.43,
-      "final_score": 83.2536,
-      "price_score": 90.1004,
-      "news_score": 61.0378,
-      "history_score": 46.8744,
-      "insider_score": 50.0,
-      "quality_score": 82.2,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.8369,
-        "relative_strength": 0.8904,
-        "volatility": 0.8513,
-        "liquidity": 0.9002
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +3.7%, 3m +14.0%, 6m +38.9% (beats 84% of stocks)",
-        "3-month return vs QQQ: +31.7%",
-        "Volatility 22%/yr (unusually high/low)",
-        "Trades $1,794M/day"
-      ],
-      "headline_count_3d": 16,
-      "sentiment": 0.2079,
-      "attention_vs_normal": 0.9679,
-      "news_flags": [
-        "buyback"
-      ],
-      "top_headlines": [
-        {
-          "title": "Mastercard (MA) Could Be 11% Undervalued After Buyback And Dividend Increase",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0hFT0tmSDltZzZBZHlxbkRoQnN0bndMZFBxZVhBLUxHdVcwbDJRZnVXSS1kMWlGOTQxYmN4YmxOSFdVUHZmaGd6Q21tWWRyMGFFdkhDS1JBcElvbUpWeERpQVdGcEJOZnE4LUg3eDdqbExRenBreDNlRzhmaUJTak5xZ2FjajIyaVFoMWtzenBlRHQtSEVSWVJxY1kxTTVXd1hIYmNrZ3JRZmg2X01USTR1cC0tcWJfM2JQUm1yUWpvVkRsRFlsVWVnQ244T19WY2JlZC130gHbAUFVX3lxTE4wd3lKYXozZXlMbk5CYlpIS2VWbDVIQ2VYcjdFdGdxaDZqdHdfYzR4VnIxQVY0WUNhYi05OWlNbkM5ZzlrS3VrVk44ZWwxTW9YQXE1RV8yUm9TWUE0SkhPSXA2V1g4QUVJOVRDT0dsQXU0V0gwSC10TGMyS0t3QjNzallNdHY4WlM1RDRKd0YwSHBPaDM4OEgtRkJMT3FjR2Nldi1YYWNuRk5PQ295bkYyajhNUUxoRzlrQk5NU3JleldrVUs5MUQ1WnRZaUpGUFpHQUY3UllxamNhNA?oc=5",
-          "date": "2026-12-07 21:08 UTC"
-        },
-        {
-          "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-          "source": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html",
-          "date": "2026-12-08 20:11 UTC"
-        },
-        {
-          "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-          "source": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
-          "date": "2026-12-08 20:10 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-01-28",
-      "days_to_earnings": 37,
-      "earnings_within_5d": false,
-      "stop": 657.5003,
-      "stop_pct": -0.0294,
-      "why_now": "News: buyback",
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-10-29",
-        "rev_yoy": 0.1401,
-        "rev_ttm": 36288000000,
-        "rev_ttm_yoy": 0.153,
-        "eps_yoy": 0.2166,
-        "eps_ttm": 19.12,
-        "op_margin": 0.586,
-        "op_margin_trend": "flat",
-        "debt_to_equity": 0.0031,
-        "fcf_ttm": 16082000000,
-        "fcf_margin": 0.4432,
-        "pe": 35.4304,
-        "ps": 2.2874,
-        "ebitda_ttm": 22497000000,
-        "ev_ebitda": 3.2395,
-        "debt": 21000000,
-        "mcap": 83005627747,
-        "stale": false,
-        "quality_score": 82.2,
-        "beta": 0.7458,
-        "summary": "Revenue +14% y/y, margins flat, low debt, P/E 35"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": [
-        {
-          "event": "high_52w",
-          "name": "New 52-week high",
-          "name_he": "\u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05e0\u05d4",
-          "n": 9662,
-          "beat": 0.4687,
-          "median": -0.0048
-        }
-      ]
-    },
-    {
       "rank": 5,
       "ticker": "LLY",
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "price": 1424.1,
-      "final_score": 83.1408,
+      "final_score": 82.4533,
       "price_score": 89.8508,
-      "news_score": 66.277,
+      "news_score": 60.9068,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 62.7,
@@ -625,23 +625,16 @@
         "Momentum (to last week): 1m -2.7%, 3m +18.8%, 6m +29.7% (beats 72% of stocks)",
         "3-month return vs QQQ: +39.7%",
         "Volatility 30%/yr (normal)",
-        "Trades $4,131M/day"
+        "Trades $4,136M/day"
       ],
-      "headline_count_3d": 25,
-      "sentiment": 0.0515,
-      "attention_vs_normal": 0.8264,
+      "headline_count_3d": 21,
+      "sentiment": 0.0435,
+      "attention_vs_normal": 0.6942,
       "news_flags": [
         "beat",
-        "buyback",
-        "upgrade"
+        "buyback"
       ],
       "top_headlines": [
-        {
-          "title": "TD Cowen maintains Eli Lilly at Buy, raises price target to $1700 from $1250",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQV9GTVZDR3BJRzBDMFZGaWIwS1VKYVYwZzZFdzBxRzQyUjR6bm9xa2VxUE5kMmkxcE54TzFFdDhZdHhJbm56alR4ZmcxMUZyMWhTMWtqcU1vdU9MMHlzanZUMWhSdzlyc2owSldQdnNjLXVUMldrY2VOeDE5SmhnX2E0eXo3MjFqa3REMGI1VXJJYmNRNEJZR2NqeWxLNDJiVmxqRE9jN0hPUjVRU092VC1GWnEtOFg5dTRneFJrdVg2N2drLTJCeWVudFhDS2ZjVmI2TFprYjFha191TDFJM0xmNWNfU1R2Nnc?oc=5",
-          "date": "2026-12-08 16:04 UTC"
-        },
         {
           "title": "Lilly\u2019s Next Weight-Loss Drug Beat Zepbound, and Eli Lilly Is Buying Back $30 Billion of Stock",
           "source": "24/7 Wall St.",
@@ -653,6 +646,12 @@
           "source": "Trefis",
           "link": "https://www.trefis.com/stock/lly/articles/631973/lilly-s-new-drug-beat-zepbound-buy-the-stock-now/2026-12-08",
           "date": "2026-12-08 11:59 UTC"
+        },
+        {
+          "title": "Eli Lilly Authorizes $30 Billion Buyback, Raises Quarterly Dividend 15%",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZWR0N2M0ctdWljMENwcVZzZjJTN2lBbXRLMHNpaVozQ1NDQmQzUmVWRTR6VTZEaVhzWVMzUGxmM1QwVVVJZXppLUhLZ0dBcXRrRmt0c0wxTFR2cG5Yc3F3eDlLNG9DT0JxR0pQVDFhVTBVX0d0UUdxVzl5VG9aeEt2Mk5hTzhBS1VnbUswNHoyUExuM3VRdll0TTMyVWduSVRXNGthMFlqZlBfejdteTNCUUIxbXlZYmJrY2xnS2tnNnJYcU5GUEp2OVowMGZQOTRLM25IYUhWcWNwd3ZNaXBsT1otQWc?oc=5",
+          "date": "2026-12-08 05:37 UTC"
         }
       ],
       "filings_7d": [
@@ -675,9 +674,9 @@
       "earnings_date": "2027-02-03",
       "days_to_earnings": 41,
       "earnings_within_5d": false,
-      "stop": 1365.8828,
+      "stop": 1365.8817,
       "stop_pct": -0.0409,
-      "why_now": "News: beat, buyback, upgrade",
+      "why_now": "News: beat, buyback",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-10-29",
@@ -710,9 +709,9 @@
       "name": "Moderna",
       "sector": "Health Care",
       "price": 256.68,
-      "final_score": 82.2575,
+      "final_score": 82.222,
       "price_score": 93.3161,
-      "news_score": 45.3657,
+      "news_score": 45.0882,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 40.3,
@@ -731,7 +730,7 @@
         "Trades $2,126M/day"
       ],
       "headline_count_3d": 16,
-      "sentiment": 0.0244,
+      "sentiment": 0.0059,
       "attention_vs_normal": 0.479,
       "news_flags": [
         "FDA",
@@ -770,8 +769,8 @@
       "earnings_date": "2027-02-12",
       "days_to_earnings": 48,
       "earnings_within_5d": false,
-      "stop": 231.9654,
-      "stop_pct": -0.0963,
+      "stop": 231.8153,
+      "stop_pct": -0.0969,
       "why_now": "Strong trend: 6-month +423%, 3-month vs QQQ +108%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -815,9 +814,9 @@
       "name": "Visa Inc.",
       "sector": "Financials",
       "price": 437.47,
-      "final_score": 81.6994,
+      "final_score": 81.6339,
       "price_score": 89.9131,
-      "news_score": 52.9443,
+      "news_score": 52.4328,
       "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 71.5,
@@ -835,9 +834,9 @@
         "Volatility 22%/yr (unusually high/low)",
         "Trades $2,686M/day"
       ],
-      "headline_count_3d": 17,
-      "sentiment": 0.1293,
-      "attention_vs_normal": 0.7591,
+      "headline_count_3d": 16,
+      "sentiment": 0.1135,
+      "attention_vs_normal": 0.7145,
       "news_flags": [
         "acquisition"
       ],
@@ -849,16 +848,16 @@
           "date": "2026-12-06 09:20 UTC"
         },
         {
+          "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
+          "source": "MarketBeat",
+          "link": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "date": "2026-12-08 23:12 UTC"
+        },
+        {
           "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
           "source": "Investing.com",
           "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html",
           "date": "2026-12-08 20:11 UTC"
-        },
-        {
-          "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-          "source": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
-          "date": "2026-12-08 20:10 UTC"
         }
       ],
       "filings_7d": [],
@@ -874,7 +873,7 @@
       "earnings_date": "2027-01-26",
       "days_to_earnings": 35,
       "earnings_within_5d": false,
-      "stop": 424.915,
+      "stop": 424.9139,
       "stop_pct": -0.0287,
       "why_now": "Strong trend: 6-month +34%, 3-month vs QQQ +31%",
       "fundamentals": {
@@ -917,9 +916,9 @@
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "price": 388.74,
-      "final_score": 81.348,
+      "final_score": 81.4754,
       "price_score": 88.277,
-      "news_score": 58.0022,
+      "news_score": 58.9969,
       "history_score": 46.9673,
       "insider_score": 50.0,
       "quality_score": 78.8,
@@ -935,11 +934,11 @@
         "Momentum (to last week): 1m +8.7%, 3m +18.6%, 6m +32.7% (beats 91% of stocks)",
         "3-month return vs QQQ: +47.0%",
         "Volatility 38%/yr (normal)",
-        "Trades $388M/day"
+        "Trades $390M/day"
       ],
-      "headline_count_3d": 23,
-      "sentiment": 0.1786,
-      "attention_vs_normal": 1.4935,
+      "headline_count_3d": 22,
+      "sentiment": 0.2099,
+      "attention_vs_normal": 1.4286,
       "news_flags": [],
       "top_headlines": [
         {
@@ -955,10 +954,10 @@
           "date": "2026-12-08 21:58 UTC"
         },
         {
-          "title": "Cboe (CBOE) director Stoddard\u2019s 236-unit stock award requires continuous service to vest.",
-          "source": "Stock Titan",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeV9ZbjNjYWdySkN4OER5NTZxQ25OOS1DMjI5VWlzczQ5UTdwdF9PY1AyQ09rTWZzNzBRQ3VtcmQza0xqZHEzZGIxVmU2M05VbklLNGMxSDl0bDBob1RpeHg1YVFucWx4alNPNjBBNEhRbk9fd2NHNmtLajFBTEd5OXRkUW53UDRsbl96NmJKTHhkc0cwXzFlVWNsQU8zMHQyaTFhWGZLbWFwVlZKLVh1VXpyVDNVRnF4?oc=5",
-          "date": "2026-12-08 21:43 UTC"
+          "title": "Cboe Global Markets Inc. stock outperforms competitors on strong trading day",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT1hSSXUyVkFpSUtONWU4SVpxc3hTTHBlZEl3SHJoN2thWnJCcEpKX3N0ZlE0TnY3ZDdoNVFVdkJiaXY5UVRZbFpkb3l4S3VCaW5kb3JjbDRISV94SUN6ZnBOODFTUG5yc21GT3Fuc2R3YXRRMWo4am5XT0hlMmJSS2oybGlwVWI5eG5RM1BjakcyYmlrOVVEdUZBS0t6T2E5WFRNNHN6dHI0ZUtHLVRabGM4NXRaMC1EWjhXOWE3M1NZaDBkY1dQTlNhbmlQZF9MU3AtbV85aTVvQ3c1YlZRazVFUm50N0Fu?oc=5",
+          "date": "2026-12-08 21:56 UTC"
         }
       ],
       "filings_7d": [
@@ -983,7 +982,7 @@
       "earnings_date": "2027-02-05",
       "days_to_earnings": 43,
       "earnings_within_5d": false,
-      "stop": 371.9652,
+      "stop": 371.9646,
       "stop_pct": -0.0432,
       "why_now": "New 52-week high",
       "fundamentals": {
@@ -1039,9 +1038,9 @@
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "price": 177.08,
-      "final_score": 80.7841,
+      "final_score": 80.8433,
       "price_score": 90.0592,
-      "news_score": 52.1569,
+      "news_score": 52.6188,
       "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 45.0,
@@ -1057,10 +1056,10 @@
         "Momentum (to last week): 1m +6.5%, 3m +18.4%, 6m +23.9% (beats 85% of stocks)",
         "3-month return vs QQQ: +37.6%",
         "Volatility 20%/yr (unusually high/low)",
-        "Trades $1,539M/day"
+        "Trades $1,540M/day"
       ],
       "headline_count_3d": 12,
-      "sentiment": 0.1152,
+      "sentiment": 0.1399,
       "attention_vs_normal": 0.6241,
       "news_flags": [],
       "top_headlines": [
@@ -1071,16 +1070,16 @@
           "date": "2026-12-08 17:47 UTC"
         },
         {
-          "title": "Is Procter & Gamble (PG) Trading At A Discount After Its AI Push?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPak5Oc0x2b0hIZlhYRFRadzdGaTVPRFkyM2dXdVRRVzFFVEttc213N1JYRkVoUnRWeGJTNjlOeWY4bElmZnZQeVZBZ2NiUGhfRm9Vekc0bjhSUS13ME1PaDRHZU5zNWk2OFNQQjBHQXNLX2szZW04dHRJQU1FRDZMaW1KNFIyRGtNb05UZERZYXR4cnZlS05mMjM3OTlGc2NSUHJ1VEs4R191MDE5b05rYmtuUHY2RFVqZGFWcjBDek55TU5Pa2hRaG9B0gHPAUFVX3lxTE83RVluajl0dG1ja3hmS3RkekNWSHk1TVZXVV9sMHdwQ3ZkRXQ1LTNwVnU3WGtYQjhfNHBobndWcXE0cHF3bXA1TTZjSmZGcENrLTh5dVRLR0ZreXlZbjRiZjdXYlpKcUstakczZUJoWUVBZEdiOEtOSmNRZFVlSzYwQ3ZHcjB1VjA5SnptSnlyODdTaVdHVVdZR3pjR2F2MWo1QjVaTUJVdDdIUTVIZV90UG95bVlPbURYdGwxZzBZVkZuVWt6TVZIVnZIakg4dw?oc=5",
-          "date": "2026-12-08 16:10 UTC"
-        },
-        {
           "title": "Analysts Offer Insights on Consumer Goods Companies: Colgate-Palmolive (CL), Ollie\u2019s Bargain Outlet Holding (OLLI) and Procter & Gamble (PG)",
           "source": "The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNOU5CeUo0MmhEVjhBNkdfeWU2Wk1hb3R0ZFVxWF9sX1VkWkxWN0JiS0RWQjYxeEhtMkNwWk9VVkwwckI4MWl6TDVRSW1JZHB6eE5pTXhyZDhDMW1sdWE0bXNSRGxJTzAtY1h5aDBNWnhaYm9DWlRlaGwyVVVCV3pUaDA2d08zY3RBRnlKUkhuSm51dm5CTWM4bjRGNTB6YkozVGxfTEtTSnJ6NzFWVnV2dXg0WlUxQVVJNEdSWUFZdzhKYjdjTkFOS0dKcFRfLU9MWHJLSktpckE1QlJHRG45NnJTUUpGeGZpNS12MjZiZVVVZXQ2MzNyMDZ2UHc2T0lzcjZxWVlESTU5ZF9XSjlzNklDLUE1dENWLVdLQVAyMmJjSGhFWGw3S0xfeFdvUmxBcnUyNzhKbw?oc=5",
           "date": "2026-12-08 14:31 UTC"
+        },
+        {
+          "title": "Procter & Gamble stock weekly forecast: ETF outflows in focus while share price trends near resistance",
+          "source": "Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2h3LWw5MnNtLWJyWF85MnFKOWpvN2JYMzAzR1hKYWtHejhjSjk1bjVSS0Y0VUVjUXJJZFJ1blFZZDRIcUpmcjhQc2xYcVZUaHRDekE3NEdyM2RrUGtndi0tcWwtZkxHSlprM3RjY2twVlZybVhrWmtGaWtId3UyQUZfdG5KZGRIQzlZOQ?oc=5",
+          "date": "2026-12-08 14:02 UTC"
         }
       ],
       "filings_7d": [],
@@ -1096,7 +1095,7 @@
       "earnings_date": "2027-01-22",
       "days_to_earnings": 33,
       "earnings_within_5d": false,
-      "stop": 173.2029,
+      "stop": 173.2025,
       "stop_pct": -0.0219,
       "why_now": "Strong trend: 6-month +24%, 3-month vs QQQ +38%",
       "fundamentals": {
@@ -1140,117 +1139,13 @@
     },
     {
       "rank": 10,
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
-      "price": 1084.41,
-      "final_score": 80.4157,
-      "price_score": 89.3151,
-      "news_score": 56.591,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 32.0,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.8715,
-        "relative_strength": 0.9119,
-        "volatility": 1.0,
-        "liquidity": 0.7319
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +5.1%, 3m +15.3%, 6m +42.1% (beats 87% of stocks)",
-        "3-month return vs QQQ: +34.1%",
-        "Volatility 27%/yr (normal)",
-        "Trades $732M/day"
-      ],
-      "headline_count_3d": 3,
-      "sentiment": 0.1061,
-      "attention_vs_normal": 0.3143,
-      "news_flags": [
-        "guidance raised"
-      ],
-      "top_headlines": [
-        {
-          "title": "Raised Guidance Might Change The Case For Investing In McKesson Stock (MCK)",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUxLYTAzLUlWX1ljUEJER3JaT1lZZWppUDhYUk9ZemlxaDd2TmtPNTc1SFVQMW8xTC1LUUg2d0JrdFNLbzd6SE00aTkyeWlvYllJVHk2MmpQOHlrOHIteFNvamtoamppZWgwakFTVGhsc1FYOG1kbVc3M2hNemk1QVZWYXh6Q0wwVThxd01XMXFIeXA0N2lTZ28zc2I3cE1vWVVITUlDcDJQU2FWcVBUVXlXcW1sODYxVzhoazlPNkFyel9LV3VrSlNB0gHKAUFVX3lxTFB5TEthMDMtSVZfWWNQQkRHclpPWVllamlQOFhST1l6aXFoN3ZOa081NzVIVVAxbzFMLUtRSDZ3Qmt0U0tvN3pITTRpOTJ5aW9iWUlUeTYyalA4eWs4ci14U29qa2hqamllaDBqQVNUaGxzUVg4bWRtVzczaE16aTVBVlZheHpDTDBVOHF3TVcxcUh5cDQ3aVNnbzNzYjdwTW9ZVUhNSUNwMlBTYVZxUFRVeVdxbWw4NjFXOGhrOU82QXJ6X0tXdWtKU0E?oc=5",
-          "date": "2026-12-06 02:07 UTC"
-        },
-        {
-          "title": "Is McKesson (MCK) a Buy as Wall Street Analysts Look Optimistic?",
-          "source": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mckesson-mck-buy-wall-street-133002307.html",
-          "date": "2026-12-07 13:30 UTC"
-        },
-        {
-          "title": "How Is McKesson\u2019s Stock Performance Compared to Other Healthcare Providers",
-          "source": "Barchart",
-          "link": "https://www.barchart.com/story/news/9161481/how-is-mckessons-stock-performance-compared-to-other-healthcare-providers",
-          "date": "2026-12-06 14:34 UTC"
-        }
-      ],
-      "filings_7d": [
-        {
-          "form": "8-K",
-          "date": "2026-12-03",
-          "items": "1.01,2.03,9.01",
-          "link": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/"
-        }
-      ],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-02-03",
-      "days_to_earnings": 41,
-      "earnings_within_5d": false,
-      "stop": 1050.3954,
-      "stop_pct": -0.0314,
-      "why_now": "News: guidance raised",
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-11-04",
-        "rev_yoy": 0.0757,
-        "rev_ttm": 418790000000,
-        "rev_ttm_yoy": 0.0819,
-        "eps_yoy": 0.1704,
-        "eps_ttm": 38.83,
-        "gross_margin": 0.0367,
-        "gross_margin_trend": "flat",
-        "op_margin": 0.016,
-        "op_margin_trend": "flat",
-        "fcf_ttm": 7107000000,
-        "fcf_margin": 0.017,
-        "pe": 27.9271,
-        "ps": 0.299,
-        "ebitda_ttm": 7026000000,
-        "ev_ebitda": 18.2013,
-        "debt": 9208000000,
-        "mcap": 125202364955,
-        "stale": false,
-        "quality_score": 32.0,
-        "beta": -0.0305,
-        "summary": "Revenue +8% y/y, margins flat, high debt, P/E 28"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 11,
       "ticker": "WMT",
       "name": "Walmart",
       "sector": "Consumer Staples",
       "price": 126.31,
-      "final_score": 79.7726,
+      "final_score": 79.8464,
       "price_score": 89.0972,
-      "news_score": 54.7333,
+      "news_score": 55.3094,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 25.2,
@@ -1266,40 +1161,40 @@
         "Momentum (to last week): 1m +3.1%, 3m +20.2%, 6m +12.9% (beats 76% of stocks)",
         "3-month return vs QQQ: +31.4%",
         "Volatility 23%/yr (unusually high/low)",
-        "Trades $3,039M/day"
+        "Trades $3,041M/day"
       ],
-      "headline_count_3d": 33,
+      "headline_count_3d": 37,
       "sentiment": 0.1586,
-      "attention_vs_normal": 0.995,
+      "attention_vs_normal": 1.1156,
       "news_flags": [],
       "top_headlines": [
         {
-          "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-          "source": "Motley Fool",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/",
-          "date": "2026-12-08 22:19 UTC"
+          "title": "Walmart (WMT): Trading Scenario & Company Context",
+          "source": "JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DaW5PTTZ3YmNiRDJ1WnFrbmFyRXZkZjN6bm1Wc2g0cUlzMDdOUjhaQjhYa1ZGb3Q2MUZ4LVRkbHRUSDhmN3lpVWd0OS12M29TZm5kUkNwMkp3T1VxclBtaUpuNDlGOTFmbUdkWXhaYw?oc=5",
+          "date": "2026-12-09 04:35 UTC"
         },
         {
-          "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
-          "source": "Motley Fool",
-          "link": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/",
-          "date": "2026-12-08 19:24 UTC"
+          "title": "Walmart (WMT) Adds Real Time Pay By Bank Payments",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzhCNUpONDE3cUtYY0ZuWmNwUnlrM0ttVlVrdG0zYk1lZktfbWZ1X1RSdkVWSHdPb2pmRTVMQmxIbFhUdHVyUGR2OHM2emxsYVNfZUdyMDc2ZWtpWUFNVGxoWEdVWkJFdlpPZ2ZoTEVYZzJFUmNEY0pXNUd3ZnBmVFJrTXhlb1Jyc2xMZFhmNW9PODVsejQxQlZUemZLNTdVX2tYR2tOUXZLWExhRFhHMXJwYWp0STd3Vm1OeUdhQQ?oc=5",
+          "date": "2026-12-09 04:25 UTC"
         },
         {
-          "title": "Walmart: Slowing E-Commerce Growth And Rising Competition (NASDAQ:WMT)",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0hYdmRHb2lpNFIwRGxHcVllVHo1NUMtTE9JejFuR0QtQU5qak5iYkpkYWVVU1g5YkdzbjJ6Nl9GbE1pU0V6RTR4SFljVjJTakp4MHRrVmtjajZ5Vl9wQjZJU1k2WUp5bG1mV0dVRUtqZXI3WnZMd1J4UURNaHlyRmxUZ0d2R25jSGJOS2J0Y2pnNkltaDJUQi0wbTVKQQ?oc=5",
-          "date": "2026-12-08 17:32 UTC"
+          "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html",
+          "date": "2026-12-09 03:13 UTC"
         }
       ],
       "filings_7d": [],
       "sec_checked": true,
       "insider_7d": {
         "buys": 0,
-        "sells": 2,
-        "planned_sells": 2,
+        "sells": 1,
+        "planned_sells": 1,
         "buy_value": 0,
-        "sell_value": 4803177.18
+        "sell_value": 416458.7
       },
       "events": [],
       "earnings_date": "2027-02-18",
@@ -1339,14 +1234,14 @@
       "history_events": []
     },
     {
-      "rank": 12,
+      "rank": 11,
       "ticker": "ADP",
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "price": 321.71,
-      "final_score": 79.4212,
+      "final_score": 79.6643,
       "price_score": 88.004,
-      "news_score": 49.9915,
+      "news_score": 51.8903,
       "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 59.1,
@@ -1362,11 +1257,11 @@
         "Momentum (to last week): 1m +6.3%, 3m +10.9%, 6m +37.0% (beats 85% of stocks)",
         "3-month return vs QQQ: +34.4%",
         "Volatility 23%/yr (normal)",
-        "Trades $641M/day"
+        "Trades $640M/day"
       ],
-      "headline_count_3d": 9,
-      "sentiment": -0.0002,
-      "attention_vs_normal": 1.492,
+      "headline_count_3d": 8,
+      "sentiment": 0.0475,
+      "attention_vs_normal": 1.3262,
       "news_flags": [],
       "top_headlines": [
         {
@@ -1401,8 +1296,8 @@
       "earnings_date": "2027-01-27",
       "days_to_earnings": 36,
       "earnings_within_5d": false,
-      "stop": 312.3136,
-      "stop_pct": -0.0292,
+      "stop": 312.2921,
+      "stop_pct": -0.0293,
       "why_now": "Strong trend: 6-month +37%, 3-month vs QQQ +34%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -1439,7 +1334,207 @@
       ]
     },
     {
+      "rank": 12,
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
+      "price": 1084.41,
+      "final_score": 79.5718,
+      "price_score": 89.3151,
+      "news_score": 50.0,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 32.0,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.8715,
+        "relative_strength": 0.9119,
+        "volatility": 1.0,
+        "liquidity": 0.7319
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m +5.1%, 3m +15.3%, 6m +42.1% (beats 87% of stocks)",
+        "3-month return vs QQQ: +34.1%",
+        "Volatility 27%/yr (normal)",
+        "Trades $735M/day"
+      ],
+      "headline_count_3d": 4,
+      "sentiment": 0.0,
+      "attention_vs_normal": 0.419,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "Why (MCK) Price Action Is Critical for Tactical Trading",
+          "source": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDBsTExSYllOS1FTRXV0OEY5U0tCN2IzQ2VWMGxsTXhSMU0tTER2TnUwTnVrZGJXNm9nRmFCdURPZlZqLWQ1TE9mRVFiUk1vMWhFREZUMUVhS0hCMW1NczVIcXJBWndLYmdRcWdKcWVONFJldktzQ2FOLWpXeFFROW1CSHU3dDFkbXltNGs0QVJBS1FNbHFDSksxc0EycGlIdC04RXprQjgybE82UVp6QmUyWlpBVllvSG1pem1lelNDVTFhWk80MU93QWw5dw?oc=5",
+          "date": "2026-12-09 00:52 UTC"
+        },
+        {
+          "title": "Creekside Partners's McKesson Corp(MCK) Holding History",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80ZlpnTzFFa1hNYjJaTENNLUtwbjhZaVNva1ZZSkNXZFRQYTVOaDN3LUVnOVloRGpxbmt2MjI5a08wQ0N0NzhNR2QyaGUwbmhsNGxWZ05yaDFoaUxLYUpUUzBZNUNSQVRJVko1YU5LN2FYdXc?oc=5",
+          "date": "2026-12-09 00:16 UTC"
+        },
+        {
+          "title": "Is McKesson (MCK) a Buy as Wall Street Analysts Look Optimistic?",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mckesson-mck-buy-wall-street-133002307.html",
+          "date": "2026-12-07 13:30 UTC"
+        }
+      ],
+      "filings_7d": [
+        {
+          "form": "8-K",
+          "date": "2026-12-03",
+          "items": "1.01,2.03,9.01",
+          "link": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/"
+        }
+      ],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-02-03",
+      "days_to_earnings": 41,
+      "earnings_within_5d": false,
+      "stop": 1050.3954,
+      "stop_pct": -0.0314,
+      "why_now": "Strong trend: 6-month +42%, 3-month vs QQQ +34%",
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-04",
+        "rev_yoy": 0.0757,
+        "rev_ttm": 418790000000,
+        "rev_ttm_yoy": 0.0819,
+        "eps_yoy": 0.1704,
+        "eps_ttm": 38.83,
+        "gross_margin": 0.0367,
+        "gross_margin_trend": "flat",
+        "op_margin": 0.016,
+        "op_margin_trend": "flat",
+        "fcf_ttm": 7107000000,
+        "fcf_margin": 0.017,
+        "pe": 27.9271,
+        "ps": 0.299,
+        "ebitda_ttm": 7026000000,
+        "ev_ebitda": 18.2013,
+        "debt": 9208000000,
+        "mcap": 125202364955,
+        "stale": false,
+        "quality_score": 32.0,
+        "beta": -0.0305,
+        "summary": "Revenue +8% y/y, margins flat, high debt, P/E 28"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
       "rank": 13,
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "sector": "Health Care",
+      "price": 107.05,
+      "final_score": 79.4226,
+      "price_score": 86.3788,
+      "news_score": 57.767,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 63.8,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.8702,
+        "relative_strength": 0.9452,
+        "volatility": 1.0,
+        "liquidity": 0.5323
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m +13.2%, 3m +14.7%, 6m +18.8% (beats 87% of stocks)",
+        "3-month return vs QQQ: +36.8%",
+        "Volatility 25%/yr (normal)",
+        "Trades $407M/day"
+      ],
+      "headline_count_3d": 6,
+      "sentiment": 0.0878,
+      "attention_vs_normal": 2.3415,
+      "news_flags": [
+        "upgrade"
+      ],
+      "top_headlines": [
+        {
+          "title": "Edwards Lifesciences upgraded at Canaccord on 'catalyst-rich future'",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUV9HdzFfNFp5dTR6dUMwUnlIbTB0eXc3SjNtUXdiUnA3T1FRWnctZUU3Wk5HMzhqQWE4czdrcENzMmZyaTFxOW1tRUdXSFZMakxhMnFSVmdPMVZRcUkxNmJxRDMyQkhjMlJZbXdVNlgxLV9pMFktV1BGblFIXzZKS1QyU00wb0xNQ0hvV2hNMzNYN2dIMXZXYmZYRC0tUzQ?oc=5",
+          "date": "2026-12-07 17:58 UTC"
+        },
+        {
+          "title": "At an average of $107.43 per share, Edwards Lifesciences (EW) corporate VP Chopra sold 5,000 shares.",
+          "source": "Stock Titan",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHdsOXhYZ1RURGNCaW1DQXVIaDBGUlB0enRwUVFuMjFVa3NmYlNUa2RndGFkUmVYT0ZES3ItVVhKT3NFMXhGSzRsRmFFZ050ZnJMWE9MLWt1QlV0QkdWOFN0NmRnM1V5clRuRTNiUVl1QkhMMnpFN2RKTERpN09EaW1mXzFicHVGWFJVaUtQVE1QZFFlV2h0eVRBdnRjWW5nMk1scjdLdTJCTTdaNG1WM0lQdUJmZ2Za?oc=5",
+          "date": "2026-12-08 23:36 UTC"
+        },
+        {
+          "title": "(EW) as a Liquidity Pulse for Institutional Tactics",
+          "source": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTlRvcFVIUWVudmFLOXNYbXB4ZmEya0Nya3VMZlc5blZzRU9jYjdxdENZUG55TmJIcUFuYnJXTkFCR0hwZGV4SHlHTXdKTnU3OHRCVjltZVc0ZTdDNXdmb0QxT2hrTTlfckdiSFl3b19QTjhpSThkdDNsdmNvQ0VWWUlXbDczcTdmVlQtMkREOVVIOWJMT05paWpVaW15VzROR2l1eDVxNlNUSHdZSkJTRGRiaU1ya25yenppT0ljTG03aGlnMFVRMw?oc=5",
+          "date": "2026-12-08 20:30 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 6,
+        "planned_sells": 2,
+        "buy_value": 0,
+        "sell_value": 3719704.8447
+      },
+      "events": [],
+      "earnings_date": "2027-02-09",
+      "days_to_earnings": 45,
+      "earnings_within_5d": false,
+      "stop": 103.2046,
+      "stop_pct": -0.0359,
+      "why_now": "News: upgrade",
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-04",
+        "rev_yoy": 0.1046,
+        "rev_ttm": 6674700000,
+        "rev_ttm_yoy": 0.1344,
+        "eps_yoy": 0.06,
+        "eps_ttm": 1.77,
+        "gross_margin": 0.7802,
+        "gross_margin_trend": "flat",
+        "op_margin": 0.2159,
+        "op_margin_trend": "falling",
+        "debt_to_equity": 0.0552,
+        "fcf_ttm": 1424100000,
+        "fcf_margin": 0.2134,
+        "pe": 60.4802,
+        "ps": 9.222,
+        "ebitda_ttm": 1612200000,
+        "ev_ebitda": 36.6226,
+        "debt": 600000000,
+        "mcap": 61553751755,
+        "stale": false,
+        "quality_score": 63.8,
+        "beta": 0.4583,
+        "summary": "Revenue +10% y/y, margins falling, low debt, P/E 60"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 14,
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "sector": "Health Care",
@@ -1553,151 +1648,53 @@
       ]
     },
     {
-      "rank": 14,
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "sector": "Financials",
-      "price": 215.69,
-      "final_score": 79.1222,
-      "price_score": 86.1498,
-      "news_score": 62.9397,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 41.3,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.8421,
-        "relative_strength": 0.9256,
-        "volatility": 1.0,
-        "liquidity": 0.591
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +5.2%, 3m +13.2%, 6m +32.3% (beats 84% of stocks)",
-        "3-month return vs QQQ: +35.1%",
-        "Volatility 23%/yr (normal)",
-        "Trades $455M/day"
-      ],
-      "headline_count_3d": 17,
-      "sentiment": 0.1849,
-      "attention_vs_normal": 1.4316,
-      "news_flags": [
-        "buyback"
-      ],
-      "top_headlines": [
-        {
-          "title": "BP Marsh launches new share buyback as sells investment at profit",
-          "source": "London South East",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3ctejhEd3UzNWlXTmVLTkdMeXFLWUFpQ2RTbmJYbHJyUXYwU3U0Nm81eUpHRkFicXBvYmdVRGFPcDNBTUtQalZJQXFSM1JsaHhXaTdqZm41eElxeGt6VXRpWHVzWmliaEVTQ2xFazBKYWtBNDB4YjdQZjRXVWZtXzBhc2VuTEtSSEVnQ3BEcUdyM04zYUlPcnlBdnhCcVVEZ1BfemlKQlY2bDdiRVhEMEZHOA?oc=5",
-          "date": "2026-12-07 14:21 UTC"
-        },
-        {
-          "title": "BP Marsh & Partners Launches GBP1 Million Share Buyback",
-          "source": "www.marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHd3cGZ6N0piVVFvUWNTT0dtTEFPc2FmUTVNWWo4OEYtcEFhTDFiV2NTTmpzUXBfay1QeEFkUXZEdW8wT1hncDN2TW1DRkFDaXF0SjdkWUlCX1FBWV9iMXJ6d082Nl9nalJrUV9pOFhrSDdUeTd4a1NaVi1YU09CUW1pTzVyZ01qTjliR2xZdmI1enhTWThYWnRQckdTZ3ZBbUpVSnJ6ZXg0Zw?oc=5",
-          "date": "2026-12-07 08:07 UTC"
-        },
-        {
-          "title": "REG - B.P. Marsh &Partners - New Share Buyback Programme",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcW5EY1Btc0RvS0N1aS0zWTZ5dnBJei1ncE1zX0pxbkFfaEoxZE05blhycDliVmJJclRQeGx4OGhhczJOb0lLSzlmdjNzUG5ZTng5MkJ1Y1FpdzBpVE93WFJVXzBKaEZhWW1QblNIXzJORjBGbXVTZV9DU2NtRUFTZGwwTGc5QV9HY3I0ZG9qOFhwWkR3eFdVMm1KZ3VsYmwtaVZSRG5oNG0wc2xXMWRNTTNyeGV5UHZzek5mUm9RZGZMN1hq?oc=5",
-          "date": "2026-12-07 07:01 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 1,
-        "planned_sells": 1,
-        "buy_value": 0,
-        "sell_value": 3578708.16
-      },
-      "events": [],
-      "earnings_date": "2027-01-28",
-      "days_to_earnings": 37,
-      "earnings_within_5d": false,
-      "stop": 208.9502,
-      "stop_pct": -0.0312,
-      "why_now": "News: buyback",
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-10-15",
-        "rev_yoy": 0.0806,
-        "rev_ttm": 28459000000,
-        "rev_ttm_yoy": 0.0758,
-        "eps_yoy": 0.1192,
-        "eps_ttm": 8.36,
-        "op_margin": 0.2139,
-        "op_margin_trend": "flat",
-        "debt_to_equity": 1.2683,
-        "fcf_ttm": 4154000000,
-        "fcf_margin": 0.146,
-        "pe": 25.8002,
-        "ps": 3.6039,
-        "ebitda_ttm": 6446000000,
-        "ev_ebitda": 18.5591,
-        "debt": 18910000000,
-        "mcap": 102563686352,
-        "stale": false,
-        "quality_score": 41.3,
-        "beta": 0.2938,
-        "summary": "Revenue +8% y/y, margins flat, moderate debt, P/E 26"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
       "rank": 15,
-      "ticker": "CME",
-      "name": "CME Group",
-      "sector": "Financials",
-      "price": 322.59,
-      "final_score": 79.1153,
-      "price_score": 85.2657,
-      "news_score": 60.5435,
+      "ticker": "RCL",
+      "name": "Royal Caribbean Group",
+      "sector": "Consumer Discretionary",
+      "price": 329.88,
+      "final_score": 79.1664,
+      "price_score": 87.8722,
+      "news_score": 50.8483,
       "history_score": 50.0,
       "insider_score": 50.0,
-      "quality_score": 69.3,
+      "quality_score": 49.0,
       "components": {
         "trend": 1.0,
-        "momentum": 0.8167,
-        "relative_strength": 0.8552,
-        "volatility": 0.9295,
-        "liquidity": 0.6869
+        "momentum": 0.8526,
+        "relative_strength": 0.9687,
+        "volatility": 1.0,
+        "liquidity": 0.6184
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +5.2%, 3m +11.8%, 6m +28.5% (beats 82% of stocks)",
-        "3-month return vs QQQ: +29.3%",
-        "Volatility 23%/yr (unusually high/low)",
-        "Trades $615M/day"
+        "Momentum (to last week): 1m +7.8%, 3m +25.4%, 6m +15.2% (beats 85% of stocks)",
+        "3-month return vs QQQ: +40.7%",
+        "Volatility 44%/yr (normal)",
+        "Trades $510M/day"
       ],
-      "headline_count_3d": 5,
-      "sentiment": 0.2812,
-      "attention_vs_normal": 1.25,
-      "news_flags": [
-        "acquisition"
-      ],
+      "headline_count_3d": 6,
+      "sentiment": 0.0359,
+      "attention_vs_normal": 0.7869,
+      "news_flags": [],
       "top_headlines": [
         {
-          "title": "Shares acquired as pay are part of a proposed sale by a CME Group (CME) officer through Charles Schwab.",
-          "source": "Stock Titan",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUVsZ3VuRTdBX0JfNXYyQlpJYkFrR3F3b0VucE9hR1RUV0FtdXdwemJjeEFjM3VOTzZZTHliblpVZW5kM3UzQy1JMzNfUnVTdzBHVEVYRThfY19RSlJMZWM1bTBxVjNRcFp5R29sNUpUeVZHN3JETHZncDRuSWR0WHpjMllLbUw5Z3dzbE9YQ2M4SU0?oc=5",
-          "date": "2026-12-08 20:09 UTC"
+          "title": "Royal Caribbean Group stock outperforms competitors on strong trading day",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdDhXTDNLcFlVUmpEN043RkhFMXNNc1d4SHFGTm9NRzFBaTdsTVFVTlhSam1EOHkwOGNmRDh0Q0UxMU4zQUhFV01kVlo5M2RkUTBsQVZtazgxOXMxZmNuRHF5V0Q4UE5MakZjRVpkczhGWnk0bXFiUFI1XzZfc3cwZGw2cTFJXzJHakY3SXphUkRMMkt4WWFkV01pQVM2cjhFN3QwOTd6cEViTUE3dEJscnFXdWV3V21KU2tuc2lDNTZHbllpcndsT1Z6ZzRBSnpFRkVHb21BaVg5QkhUaGNsMkNHbjBJdw?oc=5",
+          "date": "2026-12-08 21:42 UTC"
         },
         {
-          "title": "(CME) Launches US Treasury Clearing to Challenge FICC's Dominance",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZk9VWjFYZWoyc2dTMGFxS2RpUWtzNGU0NkdFUVhKNHQ4Z094cTc3TlVPeTRUd2RsamJxa0JlczRkTzZ0Q3dDaU5veElycjdmU0c5RldIa3BtSFA5YzFfWkNhc0FtSEl3STdJUUhRdGJaNllUa29iR2txVnN6WVJKU29JNkphRUxiWmhBd2phZXpTTVlJZ3hlelgxcVBkSDRXanpv?oc=5",
-          "date": "2026-12-07 22:37 UTC"
+          "title": "Royal Caribbean stock starts building sixth Icon Class ship",
+          "source": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1ZIQ3o0cHRMTGVQckJaelRoN2ozN0l5NEZzMFdlQ0hpX09UNnZ0b3JYLW5Rd0JvU3dOd1VBNFJUaG5VVU9pVm9sMkE3al9ReVViZEt4c1JPUW14WWMtd2s3Z25NcEJOZ2N6YlJsS0dYRXhaXzUyd25nQ2xqcDRHSDBsNk9fSk05M1dFaHVJUU9OU1N2MUZVb0NQS0xtRWgwSFdnYmhYa29hMUJWNEZIYmxaYUU1d2F4SVdlTjBpaw?oc=5",
+          "date": "2026-12-08 13:22 UTC"
         },
         {
-          "title": "CME Group (NASDAQ:CME) Declares USD 1.30 Dividend With December 11 Ex-Date as Trading Volume Hits a Third Quarter Record",
-          "source": "kalkine.ca",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdWJrMjFsWnE3U0wzX0FFN0ttaDZYa001MWhpODJoTUVkSTY3SEV4UjFSMnR1OENXeWVBOWxSNDhZem1ob1FlcDdaZzVORHRWUVRHcnIxX2RWR0JOTWhmbHp4a2RhNkZ6V1R0UWJGT3V0b0pWNGctb1hpNW9lbGdHYnR1YkRTTkp1ZlBaeHZIMmFvVXJZQUlmLVFXRjVWdHhXY2dRZkJ5Y2lJN2dJZ1FkQkhLWG0zZE4xQVFLaXktc1RCSE1xRFY2bjk0V0E0UVRBamxaTGZoMWxBeVJSbHVtUk1ac0FuY3d0bkxjRg?oc=5",
-          "date": "2026-12-07 15:03 UTC"
+          "title": "Royal Caribbean Cruises Ltd. (RCL)",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0ZUamM0Yi1TRXpRWWlnaDdHdmhrUVQ3WUZwckgtZHctQ3NKMkJsc3pHWXdmM1VDSzVmZkJ0ZE0wOE9YbnotVy1ERXR1VWdfMkNsOEItVTJ5Z3pQaTNnNDJrcnphakNiSjloQm8tcHVCcWliVTNibnlLUWhuU19jUUl6QQ?oc=5",
+          "date": "2026-12-08 04:36 UTC"
         }
       ],
       "filings_7d": [],
@@ -1710,33 +1707,37 @@
         "sell_value": 0.0
       },
       "events": [],
-      "earnings_date": "2027-02-03",
-      "days_to_earnings": 41,
+      "earnings_date": "2027-01-26",
+      "days_to_earnings": 35,
       "earnings_within_5d": false,
-      "stop": 313.7936,
-      "stop_pct": -0.0273,
-      "why_now": "Strong trend: 6-month +29%, 3-month vs QQQ +29%",
+      "stop": 312.2164,
+      "stop_pct": -0.0535,
+      "why_now": "Strong trend: 6-month +15%, 3-month vs QQQ +41%",
       "fundamentals": {
         "period_end": "2026-09-30",
-        "filed": "2026-10-23",
-        "rev_yoy": 0.1299,
-        "rev_ttm": 6972300000,
-        "rev_ttm_yoy": 0.0899,
-        "eps_yoy": 0.1606,
-        "eps_ttm": 12.19,
-        "op_margin": 0.6566,
-        "op_margin_trend": "rising",
-        "fcf_ttm": 4333100000,
-        "fcf_margin": 0.6215,
-        "pe": 26.4635,
-        "ps": 3.0834,
-        "ebitda_ttm": 4736400000,
-        "ev_ebitda": 4.0748,
-        "mcap": 21498553196,
+        "filed": "2026-10-27",
+        "rev_yoy": 0.088,
+        "rev_ttm": 19134000000,
+        "rev_ttm_yoy": 0.0974,
+        "eps_yoy": 0.1237,
+        "eps_ttm": 16.91,
+        "gross_margin": 0.4906,
+        "gross_margin_trend": "flat",
+        "op_margin": 0.2756,
+        "op_margin_trend": "flat",
+        "debt_to_equity": 0.5293,
+        "fcf_ttm": 1510000000,
+        "fcf_margin": 0.0789,
+        "pe": 19.508,
+        "ps": 4.6113,
+        "ebitda_ttm": 7141000000,
+        "ev_ebitda": 13.1049,
+        "debt": 6200000000,
+        "mcap": 88233310045,
         "stale": false,
-        "quality_score": 69.3,
-        "beta": 0.1939,
-        "summary": "Revenue +13% y/y, margins rising, high debt, P/E 26"
+        "quality_score": 49.0,
+        "beta": 1.2371,
+        "summary": "Revenue +9% y/y, margins flat, moderate debt, P/E 20"
       },
       "insider_30d": [],
       "insider_badges": "",
@@ -1750,8 +1751,8 @@
       "name": "Skydance",
       "sector": "Communication Services",
       "price": 6.52,
-      "final_score": 14.9518,
-      "price_score": 3.9392,
+      "final_score": 14.9247,
+      "price_score": 3.904,
       "news_score": 51.3312,
       "history_score": 50.0,
       "insider_score": 75.0,
@@ -1761,7 +1762,7 @@
         "momentum": 0.0294,
         "relative_strength": 0.045,
         "volatility": 0.3523,
-        "liquidity": 0.0215
+        "liquidity": 0.0196
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
@@ -1884,9 +1885,9 @@
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "price": 36.36,
-      "final_score": 18.9715,
-      "price_score": 11.0436,
-      "news_score": 47.3677,
+      "final_score": 18.7318,
+      "price_score": 11.0083,
+      "news_score": 45.707,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 28.1,
@@ -1895,7 +1896,7 @@
         "momentum": 0.0776,
         "relative_strength": 0.1233,
         "volatility": 1.0,
-        "liquidity": 0.0685
+        "liquidity": 0.0665
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
@@ -1904,28 +1905,28 @@
         "Volatility 37%/yr (normal)",
         "Trades $139M/day"
       ],
-      "headline_count_3d": 5,
-      "sentiment": -0.1228,
-      "attention_vs_normal": 0.7143,
+      "headline_count_3d": 6,
+      "sentiment": -0.167,
+      "attention_vs_normal": 0.8571,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Aptiv PLC stock underperforms Tuesday when compared to competitors",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWG0yTHk1UlRaQ21lZ0tIcEY4dWhtYXctdUI0SnJXVmxqWFhmT1ZzQndxUFZjaHUxNjlwOWdOcV9aNE8tYXptaWMtTURzTGtFTGEzdXFYWjkwOGpwaloxZFh2NFRuMnFjUWd6cnJ1V1NpV0lnMU1VWWtBY19mcEVCMTFiS2lGWHBYbjA2bW1sY042TUhVOVliVzB1UTc3MXNrdl8xNjIxQWJBQVFxLTRldUd2X1BPQzJFR0I0ZVdvYWQtTHJxUTN2dVNkX3NRQ1E5TElNUGZ0T0xGc0xR?oc=5",
+          "date": "2026-12-08 22:19 UTC"
+        },
+        {
+          "title": "Aptiv PLC (APTV) Stock Drops Despite Market Gains: Important Facts to Note",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aptiv-plc-aptv-stock-drops-215001270.html",
+          "date": "2026-12-08 21:50 UTC"
+        },
         {
           "title": "Aptiv PLC (APTV) Stock Down 3.2% -- Now Undervalued? GF Score: 80/100",
           "source": "GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX25LSDI2aHNkYlZUNHY5MTktOFZJV2FESHZkM0VqWEZjcFBZRDN2NVVESERxajI5RzVDV1pQXzRDNUo0ZHA2WVV4UEMyX0RNVVc5YVE5RGU3aUFCSm1udVNpSXJ5WlQ2WVh1NWNLa3A1ek1zVDRmbHVzc1V4VGtHRXgwbTFDUFptWUJ5US0tTHBGdVU3VU52WTJqYzZmZjg?oc=5",
           "date": "2026-12-08 01:00 UTC"
-        },
-        {
-          "title": "Aptiv (NYSE:APTV) Builds New Path For AI-Powered Driver Assistance",
-          "source": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGtGQTVRZUJJbFlEY2NmN3o1YkcxQkNzcDZMd0wxaTNwZXBBRVNSZ3VQb0dWZUZ3MEJZX1VpTlFsZmNRNjYzU0s1MXQ4SnIyb24wTXRoNW5rcWsxdXctZXVpRUhkU0p6MzAyRWVHU3FfNmV2UWlJUVdrRl9lVnNlby1TUDlONHFXNVRLQVdWTXZpMVF5dnZURVExUDFNZkZ3QmxPbmRuelg0SGxVLUE?oc=5",
-          "date": "2026-12-07 20:37 UTC"
-        },
-        {
-          "title": "Key facts: Aptiv Targets 2027 Buybacks; Vehicle Output Flat or Lower",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXZ1OXg0NERVcldzUW8yWlg5Vk9GR1lnam4zN0dGNURPM1ZzOXNqbXZDVXlBTlJOY3Rtald0OC1JZTFwVUlJTVZXREY1d1l6MTBCY3gyVF9tcmw4eklsaFlxczJuOG1hWFh1ekJmd3hsN0hfc1htZ3d3aDVHNnNyU1hWZzBxa05rd3Bpa0JGbS1ZUHVxNlgxWTJsSXQ3UU5JbmNsQ1lPQlcxejhTci1kLUdWQzNPUmdGVXFkOWw3SHBsX3JxcE5R?oc=5",
-          "date": "2026-12-07 08:00 UTC"
         }
       ],
       "filings_7d": [],
@@ -1941,12 +1942,12 @@
       "earnings_date": "2027-02-01",
       "days_to_earnings": 39,
       "earnings_within_5d": false,
-      "stop": 34.0891,
+      "stop": 34.0886,
       "stop_pct": -0.0625,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -48%)",
         "3-month return -10% vs QQQ",
-        "Negative news tone (sentiment -0.12 over 5 headlines)"
+        "Negative news tone (sentiment -0.17 over 6 headlines)"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -1981,9 +1982,9 @@
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "price": 79.71,
-      "final_score": 19.5675,
+      "final_score": 19.4462,
       "price_score": 10.0615,
-      "news_score": 48.6564,
+      "news_score": 47.709,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 62.0,
@@ -2001,28 +2002,28 @@
         "Volatility 40%/yr (normal)",
         "Trades $176M/day"
       ],
-      "headline_count_3d": 10,
-      "sentiment": -0.0359,
-      "attention_vs_normal": 1.2458,
+      "headline_count_3d": 11,
+      "sentiment": -0.0557,
+      "attention_vs_normal": 1.3704,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Albemarle Corporation (ALB) Stock Forecasts",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkVlSF96eGF3OGJjaDRZTmFuMTlpdHp0V1hPaHBLVktrdG5GRUxhUXd3ODVwelpLclVGZXMyYU03WWwtdEFiOVhybHFwclNldzlvaXdYc2JQb1FDbEJtZWNHem9ZdjFvcEtGYXVsOU8yWjdvT3VzSDcwMW80R1VfS3BxSlo5aW5KTzJKNQ?oc=5",
+          "date": "2026-12-09 01:57 UTC"
+        },
+        {
+          "title": "A Look at Albemarle Corp (ALB) After 5.6% Decline -- GF Value $89.86 vs Price $79.71",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ19EV1k5Q0F5bEI4MUVuTEQ2TkRhZW9yZjRNWjZITWRzTTRiNU1ISXc4ZmR3Z0stakJneEd1R3hGX29ySkZkQ3VUOERHUzdWeHpuQUduS1VHc3lkdFhBd19od21uWEtvSF9LMkRkSGNka1BKN0JfaXVySmJ6TTdqenNZVlMyX214ZjZISFRMekFVN2JDMjN1VTFTTzVaTkR5ell5QlI3YWJFSl91U29JdVRR?oc=5",
+          "date": "2026-12-09 00:00 UTC"
+        },
         {
           "title": "Why Albemarle Stock Fell Today",
           "source": "Quiver Quantitative",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yaWNIX2RXUmJkODROdDZzcUNMaXdRY1hiTThwaDRLbjdDZXM4S25nSkIzRE5fSjJFeDNXVE1DVXJXQy1TbEhsaFNyWlZ1WVluMTZTWFpHbGlmY2Y1Q0pHQWpoSUdKbjV3Vk44eVUxLUg?oc=5",
           "date": "2026-12-08 21:21 UTC"
-        },
-        {
-          "title": "Albemarle Corporation (ALB) Stock Forecasts",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHl6c3NaZzlBSjM5OWI5YW9pbFFvVHU5S2lBb0p0VmZ1OWhJWEo1Q2Q2SnZMTVBJWWxNXzVOUU41WVRVdFVGR3BIbEozLUlpTk12X3g5M1ctbWlveUcwMVJaVno2NWlrVHFmR3hSRHpMQXhjQnR0VzdBZmZpQ2dISUZqUVgyMGdl?oc=5",
-          "date": "2026-12-08 19:53 UTC"
-        },
-        {
-          "title": "Albemarle Stock Is Already Down 62% From Its High. Now Comes a $2.6 Billion Lithium Hit",
-          "source": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/08/albemarle-stock-is-already-down-62-from-its-high-now-comes-a-2-6-billion-lithium-hit/",
-          "date": "2026-12-08 18:02 UTC"
         }
       ],
       "filings_7d": [
@@ -2045,11 +2046,12 @@
       "earnings_date": "2027-02-10",
       "days_to_earnings": 46,
       "earnings_within_5d": false,
-      "stop": 74.5093,
-      "stop_pct": -0.0652,
+      "stop": 74.5071,
+      "stop_pct": -0.0653,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -51%)",
-        "3-month return -30% vs QQQ"
+        "3-month return -30% vs QQQ",
+        "Negative news tone (sentiment -0.06 over 11 headlines)"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2224,22 +2226,16 @@
         "Volatility 46%/yr (normal)",
         "Trades $159M/day"
       ],
-      "headline_count_3d": 3,
+      "headline_count_3d": 2,
       "sentiment": 0.0,
-      "attention_vs_normal": 0.2667,
+      "attention_vs_normal": 0.1778,
       "news_flags": [],
       "top_headlines": [
         {
           "title": "Texas Pacific Land Corp. (9WY.SG) Q1 FY2026 earnings call transcript",
           "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDNjTTN2QTQ4dTRVZU5pNXg2T3Rsem12c3dOT2hwTWtZb3hPYlJLbFlYQ2hkaTZZX2NySjBBTmhwb3NzTUdXRmNPaEZaaThrc2lJaDN2Nl9PVGVBX0UyY2VERW9XT0tnNEIyZnZFbXB4TE5GalhKQWtBS3JrNHhmeWtUdDBnUnhZY2trRERXVjR0dw?oc=5",
-          "date": "2026-12-07 19:34 UTC"
-        },
-        {
-          "title": "What Is Behind Texas Pacific Land (NYSE:TPL) Rising 2.12% After a USD 3 Billion Deal?",
-          "source": "kalkine.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM3J0cXZxWnVtOGd1Y0lRMDJBZ2V0Q0xSTmV1dGRXWEdjSEpVb3hkNENJbzhXVEJWZ2huZTBUaTZJVlMyRG1rTWxNWGZLX3lCT2hFVjh2aTEzYklFRTVtSjFKQTRhMUIxaC1Tcjk5cklDX3hJa2tCSl9haXI2TlJ5SUJubGhpNm5XdC1qYTBMVW1Ya2FUWGJVQ1NZNXRXTnd4NDlDNEViSi1QZ0toc0l3eg?oc=5",
-          "date": "2026-12-07 17:58 UTC"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeVZHeDk4dWYzSDFlQllucTlBRVo4NHYzY3lzeHJnZUw1M2d5V0RTdTRXdzBNdUJ1ZXc1Q25wVWczNHFYenctNEFJTFpoX3UtZ0NFTDRCUVVjcWJ4NkdyVDNtRS1RVElXRXNsbUpJdTRaVmJyb3ZRSmVaWTUyNjlNNk56a2FHMVdFeU56bHk3b3JYeVk?oc=5",
+          "date": "2026-12-08 22:07 UTC"
         },
         {
           "title": "Texas Pacific Land Corporation (TPL) Stock Chart",
@@ -2261,7 +2257,7 @@
       "earnings_date": "2027-02-17",
       "days_to_earnings": 51,
       "earnings_within_5d": false,
-      "stop": 248.3729,
+      "stop": 248.3697,
       "stop_pct": -0.0737,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -26%)",
@@ -2299,9 +2295,9 @@
       "name": "Flex Ltd.",
       "sector": "Information Technology",
       "price": 69.98,
-      "final_score": 21.6716,
+      "final_score": 21.5721,
       "price_score": 13.3186,
-      "news_score": 52.2944,
+      "news_score": 51.5175,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 37.3,
@@ -2319,28 +2315,28 @@
         "Volatility 89%/yr (unusually high/low)",
         "Trades $374M/day"
       ],
-      "headline_count_3d": 22,
-      "sentiment": 0.0566,
-      "attention_vs_normal": 1.3515,
+      "headline_count_3d": 24,
+      "sentiment": 0.0343,
+      "attention_vs_normal": 1.4744,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Flex (FLEX) Stock May Be Undervalued On Its Earnings Power",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/flex-flex-stock-may-undervalued-061503952.html",
+          "date": "2026-12-09 06:15 UTC"
+        },
+        {
+          "title": "Is Flex (FLEX) Undervalued On Its AI And Automation Push?",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/flex-flex-undervalued-ai-automation-042503064.html",
+          "date": "2026-12-09 04:25 UTC"
+        },
         {
           "title": "Flex stock to appear at Nasdaq investor conference on December 9",
           "source": "ad-hoc-news.de",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbW9YYVVmWEJOYy1QcmV0OGozdk1HN21PZXZadkxsRkJpeWlmTzExbzdQNHNvNHFvaWUtVlBOTEU4TXVSc1pTaUdPaklfUFh0d29BVXZLLW00WUhjUzJBbnJpYXFReE0wRVhabUFTZmFJNmEtekVRektCQVhCM0dBcVRSdERucDRvc3RiMFJQeERqVnlZZ2F2cFVMWDRIWFd6WVk3dmFFc2dORkljdEJ2NjBjRFZVSkhaWDlMRzVyUjh4SzhRc2c?oc=5",
           "date": "2026-12-08 19:35 UTC"
-        },
-        {
-          "title": "Justin Boone's Week 14 Fantasy Football Full PPR FLEX Rankings",
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOXR1QjRCTEZ1OEZoQnZLdGNHQWhPeHltcllrQ3hUN2VoTnJCdUlhZmhpbzY3SFllM2NkeG5VXzdGNUYxblBmYXV5eWJEUGNoZ1QweVU3UkZpT1FNeE1fS3Vyakp2bXBaRWlEOGp6eGJIM1JJT0VOWUlRUW9JcUVIUXdkanY5cjhIMXliWkNvNTBMLTRUNVF5SGNPZ2lMbVhNYXdCUnFoUk9pdE5FOTRxQ1JrZmtwQllD?oc=5",
-          "date": "2026-12-08 18:44 UTC"
-        },
-        {
-          "title": "Justin Boone's Week 14 Fantasy Football FLEX Rankings",
-          "source": "Yahoo Sports",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnJLSDQwZW5ma0ZKZjB3TldpNHBRRlNfSmg1bGJoVDhqMzRldGo3clYzMTJGMmszZFZDdWg0WWNDSW9aSjBYRnVpdWVCeE1KU2d0Vk5GVHZjZGNUaElRTm5hd1JRbTIxREQ3M3c2ZkRDRVh3ZHZocjBuNEVJVFpQV3JfdnVoT0RENEtUby11bzE1dGpPbXV2Yi04Tm1ZYVhheTFmZmNQSk91QTlW?oc=5",
-          "date": "2026-12-08 18:39 UTC"
         }
       ],
       "filings_7d": [],
@@ -2422,16 +2418,16 @@
       "news_flags": [],
       "top_headlines": [
         {
+          "title": "Bunge Global S.A. stock underperforms Tuesday when compared to competitors",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWWVVS1drbVVOT1FnZS1VS0tJX1RtWm0wRkt6WnRSRlp5QnVnaW9BelpqVm1kZTJKcXRta3h0clFyc2hiT1cwcmN1UnlsSzcxNXhGVy1ib1JJbDhCMG5zQU9XcXo4TkNpMVZJOFhlRnYzcVBWalFUMW1jUmhGLWNncWZlNTNnZ2RwZXBkdTQ1VTFjVmVvMWZzV2QtcXRDTDlGVTc5ZU42UGo2M1FlTERBOGp4em1CQWp6VlNUbE55dzB0eXZ6QkVWUll0UmNtTHJLdm1XQk90UUZNcEdRcUt5UWUxcE5UQQ?oc=5",
+          "date": "2026-12-08 22:12 UTC"
+        },
+        {
           "title": "Diana Shipping Inc. Announces Direct Continuation of Time Charter Contract for m/v DSI Aquarius With Bunge",
           "source": "Yahoo Finance",
           "link": "https://finance.yahoo.com/markets/commodities/articles/diana-shipping-inc-announces-direct-141700192.html?.tsrc=rss",
           "date": "2026-12-08 14:17 UTC"
-        },
-        {
-          "title": "Barclays Adjusts Bunge Global Price Target to $135 From $150",
-          "source": "marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEg1cTd0dU16M01zMlU2emVEdTgzdHlUazNLV0NUblFteUxadzRyZU8zbjhZeGFGdkN1SnRqX2xYcmRfdmF6bnVIb0FJR29EbmJoVy0zUC1yOHRlREZ0aUpSbTY1Q3prY3l4ckstajJTUUk0d3JXelhDcXZMTEZuTFRSYUJGenRsZU1yN3RBWU1IS2xzckw5OVNncTZQNmh2azN0NlRIUklMbFp3Ry1WUQ?oc=5",
-          "date": "2026-12-08 13:57 UTC"
         }
       ],
       "filings_7d": [],
@@ -2447,8 +2443,8 @@
       "earnings_date": "2027-02-03",
       "days_to_earnings": 41,
       "earnings_within_5d": false,
-      "stop": 83.4068,
-      "stop_pct": -0.0564,
+      "stop": 83.3982,
+      "stop_pct": -0.0565,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -28%)",
         "3-month return -21% vs QQQ"
@@ -2528,9 +2524,9 @@
       "name": "DaVita",
       "sector": "Health Care",
       "price": 159.78,
-      "final_score": 22.3446,
+      "final_score": 22.7799,
       "price_score": 14.1766,
-      "news_score": 50.0,
+      "news_score": 53.4,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 46.1,
@@ -2548,11 +2544,17 @@
         "Volatility 41%/yr (normal)",
         "Trades $121M/day"
       ],
-      "headline_count_3d": 3,
-      "sentiment": 0.0,
-      "attention_vs_normal": 1.0,
+      "headline_count_3d": 4,
+      "sentiment": 0.085,
+      "attention_vs_normal": 1.3333,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "DaVita HealthCare (DVA) Stock Dips While Market Gains: Key Facts",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/davita-healthcare-dva-stock-dips-220002215.html",
+          "date": "2026-12-08 22:00 UTC"
+        },
         {
           "title": "DaVita Inc (DVA) Stock Down 3.6% -- Now Undervalued? GF Score: 91/100",
           "source": "GuruFocus",
@@ -2564,12 +2566,6 @@
           "source": "Stock Titan",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53c3ZJbTRZQkl1by1GcTgzeURiRlcyRGNqTlhONHdHR0dXeHoydThhcldZdUpQY1k3WDdwX3RHXzRYUlU1eVVybEs3TFNGWlU?oc=5",
           "date": "2026-12-07 04:31 UTC"
-        },
-        {
-          "title": "DaVita Inc (DVA) Financials: Income Statement, Balance Sheet and Cash Flow",
-          "source": "TechGraph",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WVFRjQkM1QXA0dEx3dUxjUW1tV0ZTOGJJZFdxcC1BUEJfRUNMZEFfRVNiTHJUQlN1UXo0UlFTVjlnUFBWUmVTTW1vbzIxSEhWd09aODJwUFJJVTBDeXBScW1iSEt4dw?oc=5",
-          "date": "2026-12-07 00:34 UTC"
         }
       ],
       "filings_7d": [],
@@ -2585,7 +2581,7 @@
       "earnings_date": "2027-02-01",
       "days_to_earnings": 39,
       "earnings_within_5d": false,
-      "stop": 150.7179,
+      "stop": 150.7157,
       "stop_pct": -0.0567,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -15%)",
@@ -2620,13 +2616,112 @@
     },
     {
       "rank": 9,
+      "ticker": "JBL",
+      "name": "Jabil",
+      "sector": "Information Technology",
+      "price": 235.9,
+      "final_score": 23.3812,
+      "price_score": 15.2562,
+      "news_score": 53.4759,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 39.3,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.1487,
+        "relative_strength": 0.0822,
+        "volatility": 0.7143,
+        "liquidity": 0.3033
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -5.2%, 3m -13.5%, 6m -30.7% (beats 15% of stocks)",
+        "3-month return vs QQQ: -16.5%",
+        "Volatility 57%/yr (unusually high/low)",
+        "Trades $257M/day"
+      ],
+      "headline_count_3d": 5,
+      "sentiment": 0.1356,
+      "attention_vs_normal": 0.8547,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "Jabil (JBL) Expected to Release Earnings on Wednesday",
+          "source": "MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmNqU3QzSEtXek0tOXFVTlRvalZmV2RpZEV1SmYwQU04dDZQX0ViNFVuRkpQTWVPd3M1NGpZZnFRWU9Ma2pjb1RLXzdFejEydFJZSk03RlBEeEZ5c2dQT2VNSkt6ZnIyUWNJdWRiOWZZYmhsUEJsVk05LXBxZ0xhWGQwdzd0WFhjc3VlTFhYUFVhS2hzUWVXR0dmNWVnWVk1WGZBV0pZMkctUnluQ1VnTG1xbXY?oc=5",
+          "date": "2026-12-09 06:29 UTC"
+        },
+        {
+          "title": "Understanding Momentum Shifts in (JBL)",
+          "source": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3pGMXlxWmV4R2VfZl9iUkF3X2J6eGlUZ3lXNkM2YW0yMEYwRm9mV2FaTmx0N0tueW5QZTdxbm9OWVdFZ2JJYVpIWWQ5ZnlfaEJ0YnZHYmhsMExlTmRNUUh5U0NLVFFzWEFKS010eHdORVdrR0xTdUJMLTJNU05mV1JFUTMxYmVNYkt4Szh2dG1aZ1ZiU05NdFdFR2kzbjhFZlBVbHdKS1lZMDlUWHhaQXc5Z1FXdw?oc=5",
+          "date": "2026-12-08 23:28 UTC"
+        },
+        {
+          "title": "Dear Jabil Stock Fans, Mark Your Calendars for December 16",
+          "source": "Barchart",
+          "link": "https://www.barchart.com/story/news/9183934/dear-jabil-stock-fans-mark-your-calendars-for-december-16",
+          "date": "2026-12-08 12:07 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2026-12-16",
+      "days_to_earnings": 6,
+      "earnings_within_5d": false,
+      "stop": 216.2018,
+      "stop_pct": -0.0835,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -31%)",
+        "3-month return -17% vs QQQ"
+      ],
+      "fundamentals": {
+        "period_end": "2026-08-31",
+        "filed": "2026-10-23",
+        "rev_yoy": 0.2865,
+        "rev_ttm": 35954000000,
+        "rev_ttm_yoy": 0.2064,
+        "eps_yoy": 0.8889,
+        "eps_ttm": 9.76,
+        "gross_margin": 0.0923,
+        "gross_margin_trend": "flat",
+        "op_margin": 0.0474,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 2.0949,
+        "fcf_ttm": 1374000000,
+        "fcf_margin": 0.0382,
+        "pe": 24.1701,
+        "ps": 0.6756,
+        "ebitda_ttm": 2385000000,
+        "ev_ebitda": 10.8728,
+        "debt": 3379000000,
+        "mcap": 24291676844,
+        "stale": false,
+        "quality_score": 39.3,
+        "beta": 1.5332,
+        "summary": "Revenue +29% y/y, margins rising, high debt, P/E 24"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 10,
       "ticker": "ADM",
       "name": "Archer Daniels Midland",
       "sector": "Consumer Staples",
       "price": 64.34,
-      "final_score": 23.5797,
+      "final_score": 23.8998,
       "price_score": 15.6,
-      "news_score": 48.118,
+      "news_score": 50.618,
       "history_score": 50.0,
       "insider_score": 60.0,
       "quality_score": 45.6,
@@ -2672,21 +2767,20 @@
       "sec_checked": true,
       "insider_7d": {
         "buys": 0,
-        "sells": 1,
+        "sells": 0,
         "planned_sells": 0,
         "buy_value": 0,
-        "sell_value": 96678.5663
+        "sell_value": 0.0
       },
       "events": [],
       "earnings_date": "2027-02-02",
       "days_to_earnings": 40,
       "earnings_within_5d": false,
-      "stop": 61.6004,
+      "stop": 61.5993,
       "stop_pct": -0.0426,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -17%)",
-        "3-month return -18% vs QQQ",
-        "Insider selling: 1 unplanned sale(s) this week"
+        "3-month return -18% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2730,107 +2824,14 @@
       "history_events": []
     },
     {
-      "rank": 10,
-      "ticker": "JBL",
-      "name": "Jabil",
-      "sector": "Information Technology",
-      "price": 235.9,
-      "final_score": 23.6141,
-      "price_score": 15.2914,
-      "news_score": 55.0835,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 39.3,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.1487,
-        "relative_strength": 0.0822,
-        "volatility": 0.7143,
-        "liquidity": 0.3053
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -5.2%, 3m -13.5%, 6m -30.7% (beats 15% of stocks)",
-        "3-month return vs QQQ: -16.5%",
-        "Volatility 57%/yr (unusually high/low)",
-        "Trades $257M/day"
-      ],
-      "headline_count_3d": 2,
-      "sentiment": 0.3389,
-      "attention_vs_normal": 0.3419,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Dear Jabil Stock Fans, Mark Your Calendars for December 16",
-          "source": "Barchart",
-          "link": "https://www.barchart.com/story/news/9183934/dear-jabil-stock-fans-mark-your-calendars-for-december-16",
-          "date": "2026-12-08 12:07 UTC"
-        },
-        {
-          "title": "Jabil Inc (JBL) Shares Fall 3.8% -- What GF Score of 94 Tells Investors",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXlYN0R4UkxQQ1lZaFVyRnI1c0M4VGdTMGw2Nmk0Z2w0STlQdnpJTzYzWE9Tb29JTF9wVElWRkZlelJPc2N4bjlUUlZZVnNSeTlzRFFJTmxmVFVFTkxJTFNaYU5KTk8zNWtoZ3V3YjVMOUZzOHdjRXl2MTJyc0w4YURyakFQUXRPeHJqcmFPQ1NQbzl5NXZiNG5ra1pWOTFPNERSQmtB?oc=5",
-          "date": "2026-12-07 23:37 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2026-12-16",
-      "days_to_earnings": 6,
-      "earnings_within_5d": false,
-      "stop": 216.2034,
-      "stop_pct": -0.0835,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -31%)",
-        "3-month return -17% vs QQQ"
-      ],
-      "fundamentals": {
-        "period_end": "2026-08-31",
-        "filed": "2026-10-23",
-        "rev_yoy": 0.2865,
-        "rev_ttm": 35954000000,
-        "rev_ttm_yoy": 0.2064,
-        "eps_yoy": 0.8889,
-        "eps_ttm": 9.76,
-        "gross_margin": 0.0923,
-        "gross_margin_trend": "flat",
-        "op_margin": 0.0474,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 2.0949,
-        "fcf_ttm": 1374000000,
-        "fcf_margin": 0.0382,
-        "pe": 24.1701,
-        "ps": 0.6756,
-        "ebitda_ttm": 2385000000,
-        "ev_ebitda": 10.8728,
-        "debt": 3379000000,
-        "mcap": 24291676844,
-        "stale": false,
-        "quality_score": 39.3,
-        "beta": 1.5332,
-        "summary": "Revenue +29% y/y, margins rising, high debt, P/E 24"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
       "rank": 11,
       "ticker": "MTB",
       "name": "M&T Bank",
       "sector": "Financials",
       "price": 203.49,
-      "final_score": 24.296,
+      "final_score": 24.4751,
       "price_score": 16.0058,
-      "news_score": 52.2725,
+      "news_score": 53.6713,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 53.4,
@@ -2848,28 +2849,28 @@
         "Volatility 19%/yr (unusually high/low)",
         "Trades $176M/day"
       ],
-      "headline_count_3d": 4,
-      "sentiment": 0.1515,
-      "attention_vs_normal": 0.5,
+      "headline_count_3d": 5,
+      "sentiment": 0.1958,
+      "attention_vs_normal": 0.625,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Why M&T Bank's 7.5% Series J Preferred Shares Stand Out For Income Investors (MTB.PR.J)",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEdLbDZDQjJHV09SYmxwWk5YX1JfODVqS3VseVJ2ZXV0MzdYXzRKOHFnRmVrVm9wYU5pcklhbEtqQUZXeEM1bHdlQTRLSk5iZGZGYjRpSUNkTFlncVZ1dkE1M3NLRmFBRUVQRm02Z3hKSlJXX25lb05SQ01Vd1RzeXRTR2N1bk1IWTVWOFZoa2sxQ0pYLXpadXJLZkRESm55Zlg4Y2pEVHBnMjRxS1ZnWEpWT05ULUlLdGhUUkFxeThyemRVa1E?oc=5",
+          "date": "2026-12-09 02:52 UTC"
+        },
+        {
+          "title": "M&T Bank (MTB) Posts Investor Presentation, Signals Ongoing Shareholder Engagement",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQkJ3dzdIZzBXUERrdUNaSTVFUXZzTGM1OHgyUW11cG5TaUZRX2JjaHB5OEJFWlJ0dXhwaWJUaGR2aFBzSV9BY3FtVjhSZmlscDlRT3JuRWo3R0ZKbU5OLUVSTWd1anYzZEJEQURZTFg4YUFIS01CcWJqSDRORlVqSmFUc09fNl9qQ2dFcnJRcmQ0RjJUT2xhYlRHbFhfcHdSUU1DWV9aOF8wQWcyZnJqVUs3cWRfd29W?oc=5",
+          "date": "2026-12-09 01:04 UTC"
+        },
         {
           "title": "MTB: M&T Bank Corporation filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits",
           "source": "Quantisnow",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnJ2SWdBLTU3UXFJRTNqbWlpZHJCMXRRMU5IeXZZMDBkeVM0czNlN0RweTBNb3lpR1NrellyZk50cEExZWNfQTVKZ21NQ3JWR1JYUkpGRG1jSWZZNldXRkhRdTZmZDNOVEJCLWZUTElkMjFNdXE5QmVxd1NLOXFNQS1DWnF0M0pCQTNLZ1M1SlhEUlNCTl9aR0ZTUGZVbGV0SldVTg?oc=5",
           "date": "2026-12-08 21:26 UTC"
-        },
-        {
-          "title": "M&T Bank (NYSE:MTB) Stock Price Target Cut by Wells Fargo & Company",
-          "source": "MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1FWRUVUMUFhbmdZWTZtRXRMS0l0YmI5eW5zRjRFRk9MTG83cFYzRWNwSHVTRXRFMTBxSmg3VTY5WmV2cXZLbGRYUXBfQl9xOE5tTWNuMmVCOC1YcmlQVmZwdDNtSjFONXZzbjdJaEk4T0lYV2lfOHRKU0NXSnZDVm1URDRxTnAtVUVBZEJGSVpxTGtKaEVvbVNZSmc3WU1Fd3MzY0tmQ2o5Q0xBVjF1RTBTdE05YmkzXzZ1Qk1wUEh2Zw?oc=5",
-          "date": "2026-12-08 15:46 UTC"
-        },
-        {
-          "title": "Wells Fargo Adjusts Price Target on M&T Bank to $220 From $224",
-          "source": "marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT21lLXNoOEF3Umg0UlVsS1F5eTNHOTlnbW1yWnBhbVRZNWM2MkpnQldYbXFXUGtoQm9iemhNTE1rSHl1ZVZGNlFaVFZhNThRODVGeUVUX0EzR0EydFZkTkJwTWFQMlN2dXU1bHMtTUZXYXc4Mm41QmlhOWVBSmdTRFNoXzVXT3Z0eDJjSEQ2WHFrTDY3Q2lhbWVjOEctQm1YYlRKNVNnVldNOXl3RTRpQ2E1NA?oc=5",
-          "date": "2026-12-08 13:57 UTC"
         }
       ],
       "filings_7d": [
@@ -2892,8 +2893,8 @@
       "earnings_date": "2027-01-19",
       "days_to_earnings": 30,
       "earnings_within_5d": false,
-      "stop": 196.2841,
-      "stop_pct": -0.0354,
+      "stop": 196.23,
+      "stop_pct": -0.0357,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -2%)",
         "3-month return -5% vs QQQ"
@@ -2928,9 +2929,9 @@
       "name": "Fair Isaac",
       "sector": "Information Technology",
       "price": 644.11,
-      "final_score": 24.6999,
+      "final_score": 24.6167,
       "price_score": 15.4405,
-      "news_score": 52.3736,
+      "news_score": 51.7234,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 77.0,
@@ -2946,11 +2947,11 @@
         "Momentum (to last week): 1m -2.2%, 3m -37.0%, 6m -44.4% (beats 13% of stocks)",
         "3-month return vs QQQ: -27.8%",
         "Volatility 77%/yr (unusually high/low)",
-        "Trades $369M/day"
+        "Trades $370M/day"
       ],
-      "headline_count_3d": 13,
-      "sentiment": 0.1835,
-      "attention_vs_normal": 0.8854,
+      "headline_count_3d": 12,
+      "sentiment": 0.1722,
+      "attention_vs_normal": 0.8173,
       "news_flags": [
         "acquisition"
       ],
@@ -3028,9 +3029,9 @@
       "name": "Arm Holdings",
       "sector": "Information Technology",
       "price": 153.43,
-      "final_score": 24.9451,
-      "price_score": 17.2222,
-      "news_score": 50.6446,
+      "final_score": 25.1636,
+      "price_score": 17.2574,
+      "news_score": 52.1397,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 51.2,
@@ -3039,7 +3040,7 @@
         "momentum": 0.0489,
         "relative_strength": 0.0215,
         "volatility": 0.0783,
-        "liquidity": 0.8258
+        "liquidity": 0.8278
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
@@ -3048,11 +3049,17 @@
         "Volatility 99%/yr (unusually high/low)",
         "Trades $1,008M/day"
       ],
-      "headline_count_3d": 8,
-      "sentiment": 0.0215,
-      "attention_vs_normal": 1.0,
+      "headline_count_3d": 7,
+      "sentiment": 0.0815,
+      "attention_vs_normal": 0.875,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Arm Holdings plc (ARM) Stock Forecasts",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRWJsd09lZC1haVdWWUNwVEJmY0QxbmgwMVc4eDY4bjZSOHBWV2JPY2NpZnAzaU1xb0doYlRJVEZ1VXRoYmx1Qkl3NzJDdWdocGMxcTQwWk03bDFiLWI5dUhHdnE3R3ZUQnpNeFA3VlFvZ0dGMHhkSklreWl5bXNXUm55VDhTazltOXVoag?oc=5",
+          "date": "2026-12-09 04:45 UTC"
+        },
         {
           "title": "Arm Holdings (ARM) Stock Price Prediction: $158.43 tests the lower half of its range as bearish trend structure meets fresh positioning",
           "source": "Blockchain News",
@@ -3064,12 +3071,6 @@
           "source": "GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX08tREEyaUtZelZZVEtmNTV3dElENXZKcXdmbW1ZZWtVVWhPVXhmOFJaVFkxZmo0VEdYMTNrLVBpLVpVdWgwZ2pMR0ZsOGxCY1RCb0Rsc25NWU0zSjg0cjlsS25Eanc1R2F3X21DWGp4QnBEMkhrZUM4dW9UeG8zeVBZUkloLVJTb3J2ZGVGUmJpaWNRUTJKSmYwb1VjTUdfeHZHVXU4YjRMRm9UVlI0?oc=5",
           "date": "2026-12-07 23:01 UTC"
-        },
-        {
-          "title": "ARM Holdings PLC (ARM) Stock Price, Trades & News",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZEtpTVNVMGc3T1g3Wjc5VTNEY0U0eTFzZmlVOE1JYklJTllyaDRWODRRLUh5RXRYWU5tYnNrY3M1bUc4ZTBXcHQtSGd3TldveHIya3RRNDRIU09hQ19LbXZtZDc3bkFSUlNRVnVB?oc=5",
-          "date": "2026-12-07 22:59 UTC"
         }
       ],
       "filings_7d": [],
@@ -3121,123 +3122,6 @@
     },
     {
       "rank": 14,
-      "ticker": "SMCI",
-      "name": "Supermicro",
-      "sector": "Information Technology",
-      "price": 22.34,
-      "final_score": 26.1429,
-      "price_score": 17.2861,
-      "news_score": 53.1869,
-      "history_score": 50.0,
-      "insider_score": 60.0,
-      "quality_score": 63.3,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.0222,
-        "relative_strength": 0.0157,
-        "volatility": 0.2544,
-        "liquidity": 0.8356
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -22.2%, 3m -30.2%, 6m -48.9% (beats 2% of stocks)",
-        "3-month return vs QQQ: -36.8%",
-        "Volatility 84%/yr (unusually high/low)",
-        "Trades $1,061M/day"
-      ],
-      "headline_count_3d": 14,
-      "sentiment": 0.346,
-      "attention_vs_normal": 0.7887,
-      "news_flags": [
-        "lawsuit"
-      ],
-      "top_headlines": [
-        {
-          "title": "Super Micro Computer (NasdaqGS:SMCI) Is Tied To A Supplier Export Control Probe",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONkFtOHlxb0VEb3BkMkhydHFyTXBCVDBCWEFFR0V0a0hsUEpEWjNITmNCbWFfY2liM1JSZHM1VWpIUzVfS0tnT2Z2ekUtS1VsSWxISGZkanVhWXJQbUpvZlJmSHRLQ282MmJ5eGptUGtacnhGZVJXRnM4WTBncjd5UU82MTlNclR6Ulhnb01zU3VWbVFCMEYwb2RhamZZaTg3eUtVa3lVeGJyZ2FHWUVHcVU3WFkxWkI1Mml2YkUyYkFkdHA5OWozdzdPN0xzS1k5SUlqZXVB0gHWAUFVX3lxTE42QW04eXFvRURvcGQySHJ0cXJNcEJUMEJYQUVHRXRrSGxQSkRaM0hOY0JtYV9jaWIzUlJkczVVakhTNV9LS2dPZnZ6RS1LVWxJbEhIZmRqdWFZclBtSm9mUmZIdEtDbzYyYnl4am1Qa1pyeEZlUldGczhZMGdyN3lRTzYxOU1yVHpSWGdvTXNTdVZtUUIwRjBvZGFqZllpODd5S1VreVV4YnJnYUdZRUdxVTdYWTFaQjUyaXZiRTJiQWR0cDk5ajN3N083THNLWTlJSWpldUE?oc=5",
-          "date": "2026-12-07 12:11 UTC"
-        },
-        {
-          "title": "Prosecutors say Supermicro's co-founder helped Megaspeed get around the company's own block",
-          "source": "Stock Titan",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaThHbDBhenlBbUwwWF9jSlFhVWRHY1J3VWtRcktVVU1CTUlVQjZZOFlqNWs4cGhRemtjNmN5amhSSGJYUmwzdElpdE10OWdrTFQ2NURvVTgtdnZQY2hXaXNhYU5hZUJoczBobU1qSXNEa3ViZk9UcGNRNHMzUEY4Rk4yNTBwWXg0ZW9MeXhYcDdWcmlKY0lZOG02eTEtUzRFS2c?oc=5",
-          "date": "2026-12-08 22:27 UTC"
-        },
-        {
-          "title": "After-Hours Movers: SNPS, SMCI, AVAV, NAVN, NRIX, LULU",
-          "source": "StreetInsider",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbC1BQ0E4dGRETEVpOElrUVd2eWlVN2F4OUktNDgxQXprVFJsMHRpVjlmR1pHaTlPcHczOHBmaDF2YkNBS1d5M3NfYkd3SlZlbVplZ0U2VmVMSnMwcUNqMEZyOWJNaE5iOFBYYW8zWnBkbmsxdmViejdxSGVKSnVfdXZTNk1Cb0ZQbGNSS3p5TzREeVB0b2RObEdrMjJ6dXI1T2hoMzRiZW9yWG9qekZlZkFyV2VYbllDQmtN?oc=5",
-          "date": "2026-12-08 21:30 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-02-02",
-      "days_to_earnings": 40,
-      "earnings_within_5d": false,
-      "stop": 19.304,
-      "stop_pct": -0.1359,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -49%)",
-        "3-month return -37% vs QQQ",
-        "News flags: lawsuit"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-11-06",
-        "rev_yoy": 2.975,
-        "rev_ttm": 53991114000,
-        "rev_ttm_yoy": 1.5646,
-        "eps_yoy": 5.7308,
-        "eps_ttm": 4.74,
-        "gross_margin": 0.1167,
-        "gross_margin_trend": "rising",
-        "op_margin": 0.0862,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 0.0075,
-        "fcf_ttm": -6497701000,
-        "fcf_margin": -0.1203,
-        "pe": 4.7131,
-        "ps": 0.2728,
-        "ebitda_ttm": 4708663000,
-        "ev_ebitda": 1.6883,
-        "debt": 120179000,
-        "mcap": 14727139479,
-        "stale": false,
-        "quality_score": 63.3,
-        "beta": 2.4593,
-        "summary": "Revenue +298% y/y, margins rising, low debt, P/E 5"
-      },
-      "insider_30d": [
-        {
-          "ticker": "SMCI",
-          "name": "Supermicro",
-          "owner": "Angel Scott",
-          "role": "Director",
-          "date": "2026-11-06",
-          "filed": "2026-11-10",
-          "shares": 1715.0,
-          "price": 29.1199,
-          "value": 49940.6285,
-          "holding_change": 0.2431,
-          "badges": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1375365/000206338826000006/"
-        }
-      ],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 15,
       "ticker": "TER",
       "name": "Teradyne",
       "sector": "Information Technology",
@@ -3262,11 +3146,17 @@
         "Volatility 89%/yr (unusually high/low)",
         "Trades $788M/day"
       ],
-      "headline_count_3d": 8,
-      "sentiment": 0.0903,
-      "attention_vs_normal": 0.6878,
+      "headline_count_3d": 10,
+      "sentiment": 0.0723,
+      "attention_vs_normal": 0.8597,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-stock-slides-market-220001198.html",
+          "date": "2026-12-08 22:00 UTC"
+        },
         {
           "title": "Teradyne: Strong Demand, Tough Competition, And Overoptimistic Expectations (NASDAQ:TER)",
           "source": "Seeking Alpha",
@@ -3274,16 +3164,10 @@
           "date": "2026-12-08 14:00 UTC"
         },
         {
-          "title": "Teradyne (TER), Why Did It Drop While Attention Kept Building?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2F4Q3l5Y1lzb0Y3bmUtY2kxRW1zWFNnd0NYWER1NlB6ZWFUR1Q0eFlVMWNjY0NSd3dkZ09McEJPR2RxRmZOUGNNeWxzdnRxZnBlc0hnU2o5aXl4QWJhaHd5ZUY0Z0ptWWw2RnM0VE5Jb0cxYUR5aXpPZ3EyVlZ2SzFtRHFBbVpTZGl0Q3hfRkZGS0g5UDRBck9BUFNMTFQ3YXlOby13a2FOTWd3M3VvbnJkcHMwX1hJSEdoaXZjVk1OUDNiS3NFbHh30gHPAUFVX3lxTE9FajhNNEFhdHRrc3Q2Z3ZkMnF1TGhOR2lDcUtFV203UlBTNm5pXzE5R0p3SU1hb3NvZTB2enRWSHo2dXNoZVJvYlFHR1lIN1NMTHJidjVyMF9NSFNZWHJLanZ0Xy16U2trRlFsdkpjdzFiV3VEbUFKaGtMOFZHV0doT3gwT3JNdEh5MFd3a3d2ODNUbHpSVUxSeF9mcWpYaDQ4U1hhSl9lYVBhYmRfM3g3cDFJT1Y0bTlvczZfbGFtc2pPX2hzZ2JPelF1ckVPcw?oc=5",
-          "date": "2026-12-08 08:10 UTC"
-        },
-        {
-          "title": "Teradyne Inc (TER) Shares Fall 5.9% -- What GF Score of 89 Tells Investors",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdEFzNDhCTU5qakxYblN5NXA0d1o3RHFtcmdQRTJ3ZHlYRDhzQmlWSEJDNDBOMUVqd21rR1V0aVR0M0p6THNPZTRpUV84SHlWdFhPRGdFTENpMGxOWWdNQ3FSNVVucndHREwycEw1UVN0N091UkJwY0pIUmNfMTd2emtvbkhhdGdOUDI3QmhESEpEUzF0TVdULWVna0pFWlFOLUxvRmpiWm5YZw?oc=5",
-          "date": "2026-12-07 23:07 UTC"
+          "title": "ASML, Onto, Teradyne in focus as GF highlights trio despite chip equipment concerns",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTVkZURhcmxtZ180ZFY5UUowdElUajlwUERuV3gtdUVZLTQ5dDQ0aUtQSU9XTmcyOERTVmVwM3gzSEpuZDRwcEdNZ0hicFhoWWdyQTkzeWhXZkxUcFdsZ284UzBXR3hMNmFWaFRzQWxZZ28wN2REZkxldkFIVE95OEpIZkU4a29ZTFBvOEVGSC1NSU0tODVQMU5zNUQyakxTYTc4RWdhSXpzZmEtVE02VkVmcE45WHIwLTVZ?oc=5",
+          "date": "2026-12-08 12:46 UTC"
         }
       ],
       "filings_7d": [],
@@ -3334,15 +3218,132 @@
       "insider_30d": [],
       "insider_badges": "",
       "history_events": []
+    },
+    {
+      "rank": 15,
+      "ticker": "SMCI",
+      "name": "Supermicro",
+      "sector": "Information Technology",
+      "price": 22.34,
+      "final_score": 26.7636,
+      "price_score": 17.2861,
+      "news_score": 58.0345,
+      "history_score": 50.0,
+      "insider_score": 60.0,
+      "quality_score": 63.3,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.0222,
+        "relative_strength": 0.0157,
+        "volatility": 0.2544,
+        "liquidity": 0.8356
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -22.2%, 3m -30.2%, 6m -48.9% (beats 2% of stocks)",
+        "3-month return vs QQQ: -36.8%",
+        "Volatility 84%/yr (unusually high/low)",
+        "Trades $1,062M/day"
+      ],
+      "headline_count_3d": 20,
+      "sentiment": 0.3856,
+      "attention_vs_normal": 1.1268,
+      "news_flags": [
+        "lawsuit"
+      ],
+      "top_headlines": [
+        {
+          "title": "Super Micro Computer (NasdaqGS:SMCI) Is Tied To A Supplier Export Control Probe",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONkFtOHlxb0VEb3BkMkhydHFyTXBCVDBCWEFFR0V0a0hsUEpEWjNITmNCbWFfY2liM1JSZHM1VWpIUzVfS0tnT2Z2ekUtS1VsSWxISGZkanVhWXJQbUpvZlJmSHRLQ282MmJ5eGptUGtacnhGZVJXRnM4WTBncjd5UU82MTlNclR6Ulhnb01zU3VWbVFCMEYwb2RhamZZaTg3eUtVa3lVeGJyZ2FHWUVHcVU3WFkxWkI1Mml2YkUyYkFkdHA5OWozdzdPN0xzS1k5SUlqZXVB0gHWAUFVX3lxTE42QW04eXFvRURvcGQySHJ0cXJNcEJUMEJYQUVHRXRrSGxQSkRaM0hOY0JtYV9jaWIzUlJkczVVakhTNV9LS2dPZnZ6RS1LVWxJbEhIZmRqdWFZclBtSm9mUmZIdEtDbzYyYnl4am1Qa1pyeEZlUldGczhZMGdyN3lRTzYxOU1yVHpSWGdvTXNTdVZtUUIwRjBvZGFqZllpODd5S1VreVV4YnJnYUdZRUdxVTdYWTFaQjUyaXZiRTJiQWR0cDk5ajN3N083THNLWTlJSWpldUE?oc=5",
+          "date": "2026-12-07 12:11 UTC"
+        },
+        {
+          "title": "Why Super Micro Computer Stock (SMCI) Rose in After-Hours Trading on Tuesday",
+          "source": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pXNlBtcHpZeWhBTE96LUlWYVBNWEg4WVRIOVMxOWdOMFZRN1BRY1dKamwxNkZ4b2pJbWdXOXRsc05fRGstR1BJbFF4OEdvTmxPNGNlRURhS0lEWFRKWFFQR2pLYkd4ZVRZaTJYbDdBeEZtU2EyUnZGVkt2TGVQdzR5WmhRQ0lhNXZqb3paRlQxODFGRGU4V0tfTEc5YTVHc0dCdnJBVQ?oc=5",
+          "date": "2026-12-09 06:22 UTC"
+        },
+        {
+          "title": "SMCI Stock Faces $20 Level as Nvidia Reveals Blocked Deals for Super Micro Computer",
+          "source": "FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkFNZHRNZTd5STRXS1NjaGFGSjVhVm5tZVU5QTF0WDZQWXlFaG1QeUdXTWRVcmFON0c5LWZsR2pqUTB3OVktekpSVzRqNjVHWFlWYjZIdTM3bjVfekZYMzM1c3kteXpyWHR3TWJiMlFEWlh1UE1qSmdOSzBkRlBSanhKLXh2LTJIVnc4WjRZdnc5aE5PblZvcmR3TXhLOWhnSm1wR2ZCYUxzY19BV0pDM05nTG5LaW0zUzFnVFo4TUpNRnc?oc=5",
+          "date": "2026-12-09 02:10 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-02-02",
+      "days_to_earnings": 40,
+      "earnings_within_5d": false,
+      "stop": 19.3036,
+      "stop_pct": -0.1359,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -49%)",
+        "3-month return -37% vs QQQ",
+        "News flags: lawsuit"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-06",
+        "rev_yoy": 2.975,
+        "rev_ttm": 53991114000,
+        "rev_ttm_yoy": 1.5646,
+        "eps_yoy": 5.7308,
+        "eps_ttm": 4.74,
+        "gross_margin": 0.1167,
+        "gross_margin_trend": "rising",
+        "op_margin": 0.0862,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 0.0075,
+        "fcf_ttm": -6497701000,
+        "fcf_margin": -0.1203,
+        "pe": 4.7131,
+        "ps": 0.2728,
+        "ebitda_ttm": 4708663000,
+        "ev_ebitda": 1.6883,
+        "debt": 120179000,
+        "mcap": 14727139479,
+        "stale": false,
+        "quality_score": 63.3,
+        "beta": 2.4593,
+        "summary": "Revenue +298% y/y, margins rising, low debt, P/E 5"
+      },
+      "insider_30d": [
+        {
+          "ticker": "SMCI",
+          "name": "Supermicro",
+          "owner": "Angel Scott",
+          "role": "Director",
+          "date": "2026-11-06",
+          "filed": "2026-11-10",
+          "shares": 1715.0,
+          "price": 29.1199,
+          "value": 49940.6285,
+          "holding_change": 0.2431,
+          "badges": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1375365/000206338826000006/"
+        }
+      ],
+      "insider_badges": "",
+      "history_events": []
     }
   ],
   "market_events": {
     "counts": {
-      "high_52w": 9,
+      "high_52w": 10,
       "low_52w": 5,
-      "unusual_volume": 10,
+      "unusual_volume": 12,
       "gap_up": 3,
-      "gap_down": 3
+      "gap_down": 2
     },
     "new_52w_highs": [
       {
@@ -3364,6 +3365,11 @@
         "ticker": "ICE",
         "name": "Intercontinental Exchange",
         "value": 0.0174
+      },
+      {
+        "ticker": "MAR",
+        "name": "Marriott International",
+        "value": 0.0147
       },
       {
         "ticker": "CBOE",
@@ -3427,47 +3433,57 @@
       {
         "ticker": "VRSK",
         "name": "Verisk Analytics",
-        "value": 4.1338
+        "value": 4.4306
       },
       {
         "ticker": "JKHY",
         "name": "Jack Henry & Associates",
-        "value": 3.3901
+        "value": 3.3917
       },
       {
         "ticker": "LULU",
         "name": "Lululemon Athletica",
-        "value": 3.1087
+        "value": 3.2954
       },
       {
         "ticker": "CRL",
         "name": "Charles River Laboratories",
-        "value": 3.0146
+        "value": 3.0347
       },
       {
         "ticker": "AZO",
         "name": "AutoZone",
-        "value": 2.4795
+        "value": 2.5085
       },
       {
         "ticker": "APP",
         "name": "AppLovin",
-        "value": 2.3303
+        "value": 2.3331
       },
       {
         "ticker": "NDAQ",
         "name": "Nasdaq, Inc.",
-        "value": 2.158
+        "value": 2.2327
       },
       {
         "ticker": "FFIV",
         "name": "F5, Inc.",
-        "value": 2.1231
+        "value": 2.1237
+      },
+      {
+        "ticker": "LDOS",
+        "name": "Leidos",
+        "value": 2.1207
       },
       {
         "ticker": "C",
         "name": "Citigroup",
-        "value": 2.0135
+        "value": 2.0185
+      },
+      {
+        "ticker": "CMCSA",
+        "name": "Comcast",
+        "value": 2.0036
       }
     ],
     "gaps_up": [
@@ -3479,7 +3495,7 @@
       {
         "ticker": "CMCSA",
         "name": "Comcast",
-        "value": 0.0423
+        "value": 0.0409
       },
       {
         "ticker": "AZO",
@@ -3496,12 +3512,7 @@
       {
         "ticker": "MELI",
         "name": "Mercado Libre",
-        "value": -0.0321
-      },
-      {
-        "ticker": "DASH",
-        "name": "DoorDash",
-        "value": -0.0309
+        "value": -0.0338
       }
     ]
   },
@@ -3562,14 +3573,14 @@
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1027,
-      "google_rss": 2568,
+      "yahoo_rss": 1025,
+      "google_rss": 2654,
       "stocks": 55,
-      "headlines": 650
+      "headlines": 681
     },
     "sec": {
       "ok": 55,
-      "requests": 170,
+      "requests": 169,
       "missing": 0
     },
     "smart_money": {

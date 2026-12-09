@@ -1,8 +1,9 @@
 {
- "generated_utc": "2026-12-09T06:58:00Z",
- "session_date": "2026-12-08",
+ "generated_utc": "2026-12-09T22:34:27Z",
+ "session_date": "2026-12-09",
  "status": "warn",
  "reasons": [
+  "no price for the latest session: TECH (1)",
   "no data for 5+ sessions: KVUE (1)"
  ],
  "second_source": "Nasdaq (api.nasdaq.com), else Finnhub",
@@ -10,171 +11,173 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 649.73,
-   "theirs": 649.73,
+   "ours": 653.69,
+   "theirs": 653.69,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 724.36,
-   "theirs": 724.36,
+   "ours": 724.75,
+   "theirs": 724.75,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 48.19,
-   "theirs": 48.19,
+   "ours": 49.12,
+   "theirs": 49.12,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "ESS",
-   "ours": 274.27,
-   "theirs": 274.27,
+   "ticker": "LULU",
+   "ours": 99.64,
+   "theirs": 99.64,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AMT",
-   "ours": 186.76,
-   "theirs": 186.76,
+   "ticker": "PNW",
+   "ours": 101.56,
+   "theirs": 101.56,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PG",
-   "ours": 177.08,
-   "theirs": 177.08,
+   "ticker": "SRE",
+   "ours": 82.18,
+   "theirs": 82.18,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MRVL",
-   "ours": 146.79,
-   "theirs": 146.79,
+   "ticker": "LDOS",
+   "ours": 142.39,
+   "theirs": 142.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CRWD",
-   "ours": 257.23,
-   "theirs": 257.23,
+   "ticker": "NFLX",
+   "ours": 59.94,
+   "theirs": 59.94,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TRV",
-   "ours": 408.5,
-   "theirs": 408.5,
+   "ticker": "ALNY",
+   "ours": 179.55,
+   "theirs": 179.55,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HSY",
-   "ours": 183.56,
-   "theirs": 183.56,
+   "ticker": "IDXX",
+   "ours": 719.47,
+   "theirs": 719.47,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KEY",
-   "ours": 19.27,
-   "theirs": 19.27,
+   "ticker": "FLEX",
+   "ours": 71.66,
+   "theirs": 71.66,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TJX",
-   "ours": 136.87,
-   "theirs": 136.87,
+   "ticker": "FIX",
+   "ours": 1159.88,
+   "theirs": 1159.88,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "RKLB",
-   "ours": 57.14,
-   "theirs": 57.14,
+   "ticker": "HPQ",
+   "ours": 31.11,
+   "theirs": 31.11,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PLD",
-   "ours": 128.08,
-   "theirs": 128.08,
+   "ticker": "INVH",
+   "ours": 27.08,
+   "theirs": 27.08,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BMY",
-   "ours": 62.08,
-   "theirs": 62.08,
+   "ticker": "EIX",
+   "ours": 63.73,
+   "theirs": 63.73,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BBY",
-   "ours": 101.75,
-   "theirs": 101.75,
+   "ticker": "KDP",
+   "ours": 34.18,
+   "theirs": 34.18,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GIS",
-   "ours": 32.72,
-   "theirs": 32.72,
+   "ticker": "FDX",
+   "ours": 307.16,
+   "theirs": 307.16,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "VST",
-   "ours": 131.05,
-   "theirs": 131.05,
+   "ticker": "SYY",
+   "ours": 80.14,
+   "theirs": 80.14,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DAL",
-   "ours": 79.44,
-   "theirs": 79.44,
+   "ticker": "ARM",
+   "ours": 161.14,
+   "theirs": 161.14,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NEE",
-   "ours": 85.39,
-   "theirs": 85.39,
+   "ticker": "L",
+   "ours": 109.08,
+   "theirs": 109.08,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CHRW",
-   "ours": 145.0,
-   "theirs": 145.0,
+   "ticker": "ROK",
+   "ours": 399.31,
+   "theirs": 399.31,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BRK-B",
-   "ours": 577.37,
-   "theirs": 577.37,
+   "ticker": "TGT",
+   "ours": 171.77,
+   "theirs": 171.77,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TROW",
-   "ours": 101.33,
-   "theirs": 101.325,
-   "diff": 0.0001,
+   "ticker": "IR",
+   "ours": 88.1,
+   "theirs": 88.1,
+   "diff": 0.0,
    "status": "ok"
   }
  ],
  "tqqq_verified": true,
  "problems": {
-  "stale": [],
+  "stale": [
+   "TECH"
+  ],
   "stopped": [
    "KVUE"
   ],

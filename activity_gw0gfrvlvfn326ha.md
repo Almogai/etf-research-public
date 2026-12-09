@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-08T23:31:08Z. Every event in the app, newest first (671 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-09T02:52:44Z. Every event in the app, newest first (672 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-09 00:22 | doctor | workflow |  | doctor: The evening run didn't cover 2026-12-08 |  |
 | 2026-12-08 18:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.075) |  |
 | 2026-12-08 17:30 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 13.33 → 0.0 |
 | 2026-12-08 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.075) |  |

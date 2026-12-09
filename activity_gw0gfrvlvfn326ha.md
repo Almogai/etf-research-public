@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-09T07:07:18Z. Every event in the app, newest first (673 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-09T11:16:27Z. Every event in the app, newest first (674 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-09 07:07 | doctor | workflow |  | doctor fixed: The evening run didn't cover 2026-12-08 |  |
 | 2026-12-09 05:42 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
 | 2026-12-09 00:22 | doctor | workflow |  | doctor: The evening run didn't cover 2026-12-08 |  |
 | 2026-12-08 18:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.075) |  |

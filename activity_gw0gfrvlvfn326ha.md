@@ -1,15 +1,18 @@
 # My activity
 
-Generated 2026-12-10T15:16:35Z. Every event in the app, newest first (683 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-10T17:31:17Z. Every event in the app, newest first (686 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-10 16:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.078) |  |
 | 2026-12-10 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.085) |  |
 | 2026-12-10 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-10) |  |
 | 2026-12-10 12:16 | claude_report | workflow |  | morning report 2026-12-09: 6/6 parts |  |
 | 2026-12-10 11:16 | deposit_inferred | sync |  | inferred deposit of $31.40 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 31.4 |
 | 2026-12-09 17:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 12:15): 0 orders, 0 rejected ($0.076) |  |
 | 2026-12-09 16:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.076) |  |
+| 2026-12-09 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00) |  |
+| 2026-12-09 16:00 | deposit | sync |  | sync (Fidelity · Brokerage 1): deposit  ($30.00) |  |
 | 2026-12-09 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.086) |  |
 | 2026-12-09 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-09) |  |
 | 2026-12-09 12:16 | claude_report | workflow |  | morning report 2026-12-08: 6/6 parts |  |

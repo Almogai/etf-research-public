@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-10T12:16:48Z · market session 2026-12-09 · app version 931454 · 738 tests
+Generated 2026-12-10T14:46:03Z · market session 2026-12-09 · app version 6b79c3 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -28,14 +28,14 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 |---|---|---|---|---|---|---|---|
 | Fidelity · Brokerage 1 | FDFIX | 0.947 | 31.40 | 30.90 | $29.26 | -0.48 | sync |
 | Fidelity · Brokerage 1 | FITFX | 3.687 | 19.10 | 18.23 | $67.21 | -3.20 | sync |
-| Fidelity · Brokerage 1 | FLAPX | 0.334 | 24.70 | 25.01 | $8.35 | +0.10 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.236 | 20.04 | 19.77 | $4.67 | -0.06 | sync |
-| Fidelity · Brokerage 1 | FXINX | 0.01 | 12.00 | 11.69 | $0.12 | -0.00 | sync |
+| Fidelity · Brokerage 1 | FLAPX | 0.334 | 24.70 | 25.00 | $8.35 | +0.10 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.236 | 20.04 | 19.79 | $4.67 | -0.06 | sync |
+| Fidelity · Brokerage 1 | FXINX | 0.01 | 12.00 | 12.00 | $0.12 | +0.00 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 11.36 | $110.95 | -3.63 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.69 | $1.01 | +0.03 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.78 | $1.61 | +0.01 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.74 | $1.01 | +0.03 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.75 | $1.61 | +0.01 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $31.40 |  | sync |
-| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 49.12 | $11.94 | -8.01 | sync |
+| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 49.14 | $11.94 | -8.01 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
@@ -116,15 +116,15 @@ Last 30 days:
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -1.8% vs QQQ -13.0% after 43 trading days · 14 closed trades, 5 winners · 3 open
-- Started 2026-10-12 with $10,000 · value $9,823.29 · cash $8,020.87 · vs SPY -6.9% · QQQ -13.0% · max drawdown -2.8% · paused: False · blocked: -
+- -1.9% vs QQQ -12.7% after 44 trading days · 14 closed trades, 5 winners · 3 open
+- Started 2026-10-12 with $10,000 · value $9,808.44 · cash $8,020.87 · vs SPY -7.0% · QQQ -12.7% · max drawdown -2.8% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| DHR | 2.95729 | $236.70 | $230.65 | -2.6% | 222.4 | 248.0 | 2026-10-28 | morning_claude, app_top5 | דנהר: העלאת תחזית ושדרוג, בחירה של Claude הבוקר, מגמה חיובית; גודל קטן כי הביטחו |
-| MCK | 0.566926 | $1,058.34 | $1,073.41 | +1.4% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
-| PG | 2.89912 | $172.47 | $176.53 | +2.4% | 173.0 | 182.0 | 2026-12-02 | morning_claude, app_top5 | פרוקטר: דפנסיבית בתנודתיות נמוכה, שדרוג של TD Cowen, מגוונת את החשיפה מבריאות; ג |
+| DHR | 2.95729 | $236.70 | $227.61 | -3.8% | 222.4 | 248.0 | 2026-10-28 | morning_claude, app_top5 | דנהר: העלאת תחזית ושדרוג, בחירה של Claude הבוקר, מגמה חיובית; גודל קטן כי הביטחו |
+| MCK | 0.566926 | $1,058.34 | $1,068.80 | +1.0% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| PG | 2.89912 | $172.47 | $175.41 | +1.7% | 173.0 | 182.0 | 2026-12-02 | morning_claude, app_top5 | פרוקטר: דפנסיבית בתנודתיות נמוכה, שדרוג של TD Cowen, מגוונת את החשיפה מבריאות; ג |
 
 Closed: 14 · hit rate 36% · avg -1.7% · beat benchmark 43%
 By source: app_top5 n=14 hit 36% avg -1.7%; morning_claude n=10 hit 30% avg -1.7%
@@ -140,7 +140,7 @@ Hypotheses / rules: [rule, n=14] Entering only low-volatility names before macro
 
 ## ⚙️ Health
 - Research run 2026-12-09T22:42:14Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-10T12:15); Daily signals: success (2026-12-10T10:34); Broker sync: success (2026-12-10T09:32); Analyst forecast (before the open): success (2026-12-10T07:06); Claude portfolio decision: success (2026-12-10T06:27); Claude portfolio intraday check: success (2026-12-10T05:42)
+- Workflows: Claude portfolio decision: in_progress (2026-12-10T14:45); Analyst forecast (before the open): success (2026-12-10T13:45); Collect Claude report: success (2026-12-10T12:15); Daily signals: success (2026-12-10T10:34); Broker sync: success (2026-12-10T09:32); Claude portfolio intraday check: success (2026-12-10T05:42)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: TECH (1); no data for 5+ sessions: KVUE (1)
 

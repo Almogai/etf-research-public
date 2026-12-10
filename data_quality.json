@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09T22:34:27Z",
- "session_date": "2026-12-09",
+ "generated_utc": "2026-12-10T22:33:38Z",
+ "session_date": "2026-12-10",
  "status": "warn",
  "reasons": [
   "no price for the latest session: TECH (1)",
@@ -11,164 +11,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 653.69,
-   "theirs": 653.69,
+   "ours": 632.6,
+   "theirs": 632.6,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 724.75,
-   "theirs": 724.75,
+   "ours": 703.5,
+   "theirs": 703.5,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 49.12,
-   "theirs": 49.12,
+   "ours": 44.38,
+   "theirs": 44.38,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "LULU",
-   "ours": 99.64,
-   "theirs": 99.64,
+   "ticker": "MDT",
+   "ours": 89.86,
+   "theirs": 89.86,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PNW",
-   "ours": 101.56,
-   "theirs": 101.56,
+   "ticker": "WAT",
+   "ours": 456.23,
+   "theirs": 456.23,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "SRE",
-   "ours": 82.18,
-   "theirs": 82.18,
+   "ticker": "VLO",
+   "ours": 345.05,
+   "theirs": 345.05,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "LDOS",
-   "ours": 142.39,
-   "theirs": 142.39,
+   "ticker": "IP",
+   "ours": 29.52,
+   "theirs": 29.52,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NFLX",
-   "ours": 59.94,
-   "theirs": 59.94,
+   "ticker": "DTE",
+   "ours": 135.73,
+   "theirs": 135.73,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ALNY",
-   "ours": 179.55,
-   "theirs": 179.55,
+   "ticker": "SPG",
+   "ours": 226.16,
+   "theirs": 226.16,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "IDXX",
-   "ours": 719.47,
-   "theirs": 719.47,
+   "ticker": "MNST",
+   "ours": 42.82,
+   "theirs": 42.82,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FLEX",
+   "ticker": "LNT",
    "ours": 71.66,
    "theirs": 71.66,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FIX",
-   "ours": 1159.88,
-   "theirs": 1159.88,
+   "ticker": "COP",
+   "ours": 135.2,
+   "theirs": 135.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HPQ",
-   "ours": 31.11,
-   "theirs": 31.11,
+   "ticker": "PEP",
+   "ours": 134.17,
+   "theirs": 134.17,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "INVH",
-   "ours": 27.08,
-   "theirs": 27.08,
+   "ticker": "DD",
+   "ours": 152.06,
+   "theirs": 152.06,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EIX",
-   "ours": 63.73,
-   "theirs": 63.73,
+   "ticker": "ERIE",
+   "ours": 268.43,
+   "theirs": 268.43,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KDP",
-   "ours": 34.18,
-   "theirs": 34.18,
+   "ticker": "TSLA",
+   "ours": 347.87,
+   "theirs": 347.87,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FDX",
-   "ours": 307.16,
-   "theirs": 307.16,
+   "ticker": "BDX",
+   "ours": 205.3,
+   "theirs": 205.3,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "SYY",
-   "ours": 80.14,
-   "theirs": 80.14,
+   "ticker": "ZBH",
+   "ours": 104.57,
+   "theirs": 104.57,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ARM",
-   "ours": 161.14,
-   "theirs": 161.14,
+   "ticker": "BIIB",
+   "ours": 301.41,
+   "theirs": 301.41,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "L",
-   "ours": 109.08,
-   "theirs": 109.08,
+   "ticker": "INTC",
+   "ours": 53.28,
+   "theirs": 53.28,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ROK",
-   "ours": 399.31,
-   "theirs": 399.31,
+   "ticker": "V",
+   "ours": 430.51,
+   "theirs": 430.51,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TGT",
-   "ours": 171.77,
-   "theirs": 171.77,
+   "ticker": "COHR",
+   "ours": 239.19,
+   "theirs": 239.19,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "IR",
-   "ours": 88.1,
-   "theirs": 88.1,
+   "ticker": "NRG",
+   "ours": 98.23,
+   "theirs": 98.23,
    "diff": 0.0,
    "status": "ok"
   }

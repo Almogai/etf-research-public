@@ -1,23 +1,23 @@
 # My app — current state
 
-Generated 2026-12-11T21:16:16Z · market session 2026-12-10 · app version a7b288 · 738 tests
+Generated 2026-12-11T22:47:12Z · market session 2026-12-11 · app version 83de32 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
 ## 🏠 Today (what the cards show)
 - Status light: **green** — TQQQ is OUT
 - Account value $306.89 · today +0.00 · profit vs deposits -95.56 (-23.7%) · deposited $402.45
-- What changed since yesterday: Top 5: in BIIB; out LLY; Big move in your holdings: TQQQ -9.6%; Big move in in the top 5: MRNA -4.7%
+- What changed since yesterday: Top 5: in LLY, AMGN; out MRNA, BIIB
 - Claude says (2026-12-10): Data covers the session of Thursday, December 10, 2026. Run Friday Dec 11, about 7:00 AM ET (Miami time); pre-market checked with SquawkNews (to 3:15 AM ET), Yahoo Finance (4:18 AM and 6:00 AM ET) and Benzinga (5:15 AM ET). / SCORECARD WARNING: 3-month hit rate is 53% (26 of 49 daily views), below 55%. Last 4 weeks: 60% (12 of 20). / SIGNAL: OUT, UNCHANGED (rule E; entry rule D fails 3 of 4). Stop: n/a. 200-day rule: RULE BROKEN. TQQQ $44.38 vs its 200-day ≈$65.6: -32.3% (-$21.2/share). Pre-market Nasdaq-100 futures -0.8% to -1.1% (1-5 AM ET), possibly near flat by 6 AM; TQQQ likely opens about $42.9-44.5 (estimate), far below its 200-day.
-- Top 5 chips: PANW, DIS, REGN, MRNA, BIIB · data check: warn
+- Top 5 chips: REGN, DIS, PANW, LLY, AMGN · data check: warn
 
 ## 💼 Portfolio (all accounts)
 
 | Account | Value | Cash | Positions | Deposits |
 |---|---|---|---|---|
-| Fidelity · Brokerage 1 | $290.66 | $44.40 | 8 | $365.26 |
+| Fidelity · Brokerage 1 | $290.64 | $44.40 | 8 | $365.26 |
 | Fidelity · Brokerage 4 | $11.21 | $0.05 | 1 | $20.00 |
-| Robinhood · Crypto | $5.02 | $0.00 | 1 | $0.00 |
+| Robinhood · Crypto | $5.04 | $0.00 | 1 | $0.00 |
 | Fidelity · Brokerage 2 | $0.00 | $0.00 | 0 | $0.00 |
 | Fidelity · Brokerage 3 | $0.00 | $0.00 | 0 | $0.00 |
 | Robinhood · Brokerage (main: TQQQ 200-day rule) | $0.00 | $0.00 | 0 | $17.19 |
@@ -29,24 +29,24 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 1 | FDFIX | 1.59 | 30.83 | 29.99 | $47.68 | -1.34 | sync |
 | Fidelity · Brokerage 1 | FITFX | 3.687 | 19.10 | 17.66 | $65.11 | -5.30 | sync |
 | Fidelity · Brokerage 1 | FLAPX | 0.381 | 24.67 | 24.25 | $9.24 | -0.16 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.28 | 19.93 | 19.16 | $5.36 | -0.22 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.28 | 19.93 | 19.14 | $5.36 | -0.22 | sync |
 | Fidelity · Brokerage 1 | FXINX | 0.767 | 12.01 | 11.33 | $8.69 | -0.52 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 11.02 | $107.63 | -6.95 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.33 | $0.97 | -0.01 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.41 | $1.56 | -0.04 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.28 | $0.97 | -0.01 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.39 | $1.56 | -0.04 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $44.40 |  | sync |
 | Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 45.92 | $11.16 | -8.79 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.77 | $5.02 | -4.34 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.77 | $5.04 | -4.33 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
 - Net worth $306.89 · deposits $402.45 · withdrawals $0.00 · cash $44.45 · profit -95.56 (-23.7%)
 - Allocation: FXLCX 35%, FITFX 21%, FDFIX 16%, Cash 14%, TQQQ 4%, FLAPX 3%, FXINX 3%, FLXSX 2%, XRP-USD 2%, FXSCX 1%, FXMCX 0% · effective exposure 0.93x · 35% of your money is in FXLCX: your real exposure is about 0.9x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-11T21:15:48Z · last attempt 2026-12-11T21:15:48Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-11T22:30:51Z · last attempt 2026-12-11T22:30:51Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -55,8 +55,8 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - 2026-10-11 03:25 · My money: import 21 rows (file)
 
 ## 🔥 Top 5 virtual test (benchmark SPY)
-- app: $8,295.49 since 2026-10-09 (-17.1%) vs -9.6% · beat the benchmark in 7 of 40 closed trades · open: ACN (bought 2026-10-29, day 29/5, -2.9%); VEEV (bought 2026-10-29, day 29/5, -12.9%); PSX (bought 2026-10-29, day 29/5, -9.6%); V (bought 2026-10-29, day 29/5, +5.1%); NTAP (bought 2026-10-29, day 29/5, -20.9%); ACN (bought 2026-10-28, day 30/5, -1.4%); VEEV (bought 2026-10-28, day 30/5, -14.9%); COP (bought 2026-10-28, day 30/5, -8.7%); NTAP (bought 2026-10-28, day 30/5, -22.8%); VLO (bought 2026-10-28, day 30/5, -10.8%)
-- claude: $9,328.28 since 2026-10-12 (-6.7%) vs -9.6% · beat the benchmark in 91 of 160 closed trades · open: MA (bought 2026-12-10, day 0/5, +0.0%); LLY (bought 2026-12-10, day 0/5, +0.0%); REGN (bought 2026-12-10, day 0/5, +0.0%); DIS (bought 2026-12-10, day 0/5, +0.0%); MA (bought 2026-12-09, day 1/5, -2.0%); LLY (bought 2026-12-09, day 1/5, -2.7%); REGN (bought 2026-12-09, day 1/5, -1.6%); DIS (bought 2026-12-09, day 1/5, -0.6%); MA (bought 2026-12-08, day 2/5, -2.1%); LLY (bought 2026-12-08, day 2/5, -3.8%)
+- app: $8,085.82 since 2026-10-09 (-19.1%) vs -9.4% · beat the benchmark in 7 of 40 closed trades · open: ACN (bought 2026-10-29, day 30/5, -3.4%); VEEV (bought 2026-10-29, day 30/5, -14.7%); PSX (bought 2026-10-29, day 30/5, -13.2%); V (bought 2026-10-29, day 30/5, +4.8%); NTAP (bought 2026-10-29, day 30/5, -24.9%); ACN (bought 2026-10-28, day 31/5, -1.8%); VEEV (bought 2026-10-28, day 31/5, -16.7%); COP (bought 2026-10-28, day 31/5, -13.3%); NTAP (bought 2026-10-28, day 31/5, -26.6%); VLO (bought 2026-10-28, day 31/5, -14.1%)
+- claude: $9,322.69 since 2026-10-12 (-6.8%) vs -9.4% · beat the benchmark in 94 of 164 closed trades · open: PG (bought 2026-12-11, day 0/5, +0.0%); LLY (bought 2026-12-11, day 0/5, +0.0%); REGN (bought 2026-12-11, day 0/5, +0.0%); DIS (bought 2026-12-11, day 0/5, +0.0%); MA (bought 2026-12-10, day 1/5, -0.3%); LLY (bought 2026-12-10, day 1/5, +0.4%); REGN (bought 2026-12-10, day 1/5, +0.5%); DIS (bought 2026-12-10, day 1/5, -0.5%); MA (bought 2026-12-09, day 2/5, -2.3%); LLY (bought 2026-12-09, day 2/5, -2.3%)
 
 ## 🎯 Tune
 - Preferences: {"benchmark": "SPY", "focus_sectors": [], "avoid_sectors": [], "risk": "aggressive", "horizon": "days", "max_picks": 5, "exclude": [], "concentration_limit": 0.5}
@@ -116,13 +116,13 @@ Last 30 days:
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.1% vs QQQ -14.9% after 45 trading days · 16 closed trades, 6 winners · 1 open
-- Started 2026-10-12 with $10,000 · value $9,792.51 · cash $9,183.67 · vs SPY -9.3% · QQQ -14.9% · max drawdown -2.8% · paused: False · blocked: -
+- -2.1% vs QQQ -14.7% after 45 trading days · 16 closed trades, 6 winners · 1 open
+- Started 2026-10-12 with $10,000 · value $9,790.85 · cash $9,183.67 · vs SPY -9.4% · QQQ -14.7% · max drawdown -2.8% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| MCK | 0.566926 | $1,058.34 | $1,073.94 | +1.5% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| MCK | 0.566926 | $1,058.34 | $1,071.00 | +1.2% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
 
 Closed: 16 · hit rate 38% · avg -1.8% · beat benchmark 50%
 By source: app_top5 n=16 hit 38% avg -1.8%; morning_claude n=12 hit 33% avg -1.8%
@@ -137,8 +137,8 @@ Latest decision (2026-12-11, claude-sonnet-5-5, $0.076): No buy of LLY even thou
 Hypotheses / rules: [rule, n=15] Entering only low-volatility names (options IV ~20-30%) with wider stops reduces stop-outs in stressed markets; [rule, n=12] Holding 4-10 days beats 1-3 days and 30+ days
 
 ## ⚙️ Health
-- Research run 2026-12-10T22:42:56Z (ok), TQQQ run success, data check warn
-- Workflows: Broker sync: in_progress (2026-12-11T21:15); Claude portfolio intraday check: success (2026-12-11T20:15); Analyst forecast (before the open): success (2026-12-11T17:45); Claude portfolio decision: success (2026-12-11T16:45); Collect Claude report: success (2026-12-11T12:15); Daily signals: success (2026-12-11T11:39)
+- Research run 2026-12-11T22:43:44Z (ok), TQQQ run success, data check warn
+- Workflows: Daily signals: in_progress (2026-12-11T22:30); Broker sync: success (2026-12-11T21:15); Claude portfolio intraday check: success (2026-12-11T20:15); Analyst forecast (before the open): success (2026-12-11T17:45); Claude portfolio decision: success (2026-12-11T16:45); Collect Claude report: success (2026-12-11T12:15)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: TECH (1); no data for 5+ sessions: KVUE (1)
 
@@ -148,12 +148,12 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names (options IV 
 - **מניה (A stock)** [`stock`]: any stock: score + plain sentence, fundamentals, chart, factor bars, news vs Claude, insiders, headlines; 💰 what it is worth: the nightly model (or build one now) with its A/B/C grade, what the price implies, the football field and the Excel file
 - **Claude (Claude)** [`chat`]: the in-app Claude analyst (a bottom tab; opens with a 3-line 'what is happening now' from the live context): explains screens, numbers and choices, opens screens, proposes changes you approve; can read the app's code and propose a code fix (a diff card; 'אשר ופתח PR' opens a GitHub Pull Request you merge yourself)
 - **מתקדם (Advanced)** [`more`]: ⚙️ Advanced (from 🏠's ⚙️): my portfolio (edit · log · connections, a button row on top of each) + language + reload + download my data + copy for Claude
-- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $306.89; money in $402.45; profit -95.56 · FDFIX: 1.59 @ avg 30.8302 = $47.68 (sync) · FITFX: 3.687 @ avg 19.0968 = $65.11 (sync) · FLAPX: 0.381 @ avg 24.6719 = $9.24 (sync) · FLXSX: 0.28 @ avg 19.9286 = $5.36 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.69 (sync) · FXLCX: 9.767 @ avg 11.7313 = $107.63 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $44.40 (sync) · TQQQ: 0.243 @ avg 82.0988 = $11.16 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $5.02 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
+- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $306.89; money in $402.45; profit -95.56 · FDFIX: 1.59 @ avg 30.8302 = $47.68 (sync) · FITFX: 3.687 @ avg 19.0968 = $65.11 (sync) · FLAPX: 0.381 @ avg 24.6719 = $9.24 (sync) · FLXSX: 0.28 @ avg 19.9286 = $5.36 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.69 (sync) · FXLCX: 9.767 @ avg 11.7313 = $107.63 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $44.40 (sync) · TQQQ: 0.243 @ avg 82.0988 = $11.16 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $5.04 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'
 - **הפעילות שלי (My activity)** [`activity`]: 711 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
   - choice ⬇️ CSV / Excel: click → downloads the filtered timeline
-- **חיבורים (Connections)** [`connections`]: research ok at 2026-12-10T22:42:56Z; TQQQ run success; data check warn
+- **חיבורים (Connections)** [`connections`]: research ok at 2026-12-11T22:43:44Z; TQQQ run success; data check warn
 - **השאלות היומיות לאנליסט (The analyst's daily questions)** [`questions`]: the analyst's daily questions: this morning's answers (view + confidence + tickers) next to the previous day's, 'view changed' marks, and how its ticker views did vs QQQ after 5 days
 - **דוח הבוקר (Morning report)** [`report`]: morning Claude's full report, archive by date, that day's picks, Open in Google Drive

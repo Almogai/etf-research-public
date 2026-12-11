@@ -1,427 +1,425 @@
-# Research input — session 2026-12-10
+# Research input — session 2026-12-11
 
-Generated 2026-12-10 22:32 UTC from free data (Yahoo Finance, Google News RSS, SEC EDGAR). Screened 511 of 518 stocks. Benchmark: QQQ.
+Generated 2026-12-11 22:32 UTC from free data (Yahoo Finance, Google News RSS, SEC EDGAR). Screened 511 of 518 stocks. Benchmark: QQQ.
 
 ## Daily summary
-- Market today: QQQ -3.2%, S&P 500 (SPY) -2.9%.
-- Market mood: choppy 🌊, 50% of stocks in an uptrend, VIX 26.2.
-- Today's top 5: PANW, DIS, REGN, MRNA, BIIB. #1 PANW: Strong trend: 6-month +65%, 3-month vs QQQ +50%.
+- Market today: QQQ +1.3%, S&P 500 (SPY) +0.3%.
+- Market mood: choppy 🌊, 48% of stocks in an uptrend, VIX 23.2.
+- Today's top 5: REGN, DIS, PANW, LLY, AMGN. #1 REGN: News: beat.
 - Insider buying: 👑 AKAM: CEO bought $2.55M · 👥 COHR: 3 insiders bought $53.3M.
-- Picks from 2026-12-09: 3 of 5 beat QQQ (avg -2.6% vs -3.2%).
+- Picks from 2026-12-10: 0 of 5 beat QQQ (avg -0.2% vs +1.3%).
 
 ## Market regime: CHOPPY
-- SPY below its 200-day (-4.3%)
-- QQQ below its 200-day (-7.8%)
-- Breadth 50% of stocks above their 200-day (bull needs ≥55%, bear <40%)
-- VIX 26.2 (bull needs <25, bear ≥30)
+- SPY below its 200-day (-4.1%)
+- QQQ below its 200-day (-6.6%)
+- Breadth 48% of stocks above their 200-day (bull needs ≥55%, bear <40%)
+- VIX 23.2 (bull needs <25, bear ≥30)
 
 ## Sectors (hot → cold by average price score)
 
 | Sector | Stocks | Avg score | Above 200-day | 1 week | 1 month | 3 months | View |
 |---|---|---|---|---|---|---|---|
-| Consumer Staples | 35 | 65 | 63% | -1.5% | -0.8% | +9.0% | hot |
-| Health Care | 61 | 64 | 77% | -1.6% | -4.8% | +7.3% | hot |
-| Consumer Discretionary | 48 | 54 | 52% | -2.6% | -4.3% | +4.5% | hot |
-| Industrials | 85 | 52 | 48% | -5.1% | -3.0% | +3.4% | neutral |
-| Communication Services | 23 | 52 | 52% | +1.9% | +1.2% | +0.3% | neutral |
-| Financials | 76 | 48 | 45% | -4.9% | -8.0% | -5.3% | neutral |
-| Utilities | 31 | 48 | 29% | -3.2% | -1.7% | +3.8% | neutral |
-| Materials | 24 | 45 | 46% | -4.4% | -5.1% | -0.4% | neutral |
-| Real Estate | 30 | 44 | 40% | -1.9% | -2.5% | -1.1% | cold |
-| Energy | 21 | 44 | 48% | -2.1% | -1.5% | -5.5% | cold |
-| Information Technology | 84 | 43 | 37% | -8.1% | -6.6% | -13.9% | cold |
+| Health Care | 61 | 64 | 75% | -3.5% | -4.7% | +7.1% | hot |
+| Consumer Staples | 35 | 63 | 63% | -3.6% | -1.3% | +7.6% | hot |
+| Industrials | 85 | 54 | 51% | -4.0% | -3.6% | +3.2% | hot |
+| Consumer Discretionary | 48 | 53 | 52% | -1.9% | -3.2% | +3.6% | neutral |
+| Communication Services | 23 | 52 | 52% | +2.2% | +1.2% | +0.3% | neutral |
+| Materials | 24 | 46 | 46% | -5.5% | -5.2% | +0.5% | neutral |
+| Financials | 76 | 45 | 42% | -5.2% | -9.0% | -7.2% | neutral |
+| Information Technology | 84 | 45 | 39% | -4.2% | -9.7% | -11.8% | neutral |
+| Utilities | 31 | 44 | 13% | -5.6% | -4.7% | +2.1% | cold |
+| Real Estate | 30 | 44 | 40% | -2.4% | -2.0% | -0.7% | cold |
+| Energy | 21 | 42 | 24% | -6.6% | -7.9% | -10.8% | cold |
 
 ## HOT list (top 15 by final score)
 
 | # | Ticker | Name | Sector | Price | Final | Price | News | Stop | Earnings |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PANW | Palo Alto Networks | Information Technology | 439.12 | 86 | 96 | 50 | 397.94 (-9.4%) | 2027-02-16 |
-| 2 | DIS | Walt Disney Company (The) | Communication Services | 132.41 | 86 | 95 | 56 | 128.32 (-3.1%) | 2027-02-01 |
-| 3 | REGN | Regeneron Pharmaceuticals | Health Care | 1035.60 | 84 | 92 | 59 | 995.12 (-3.9%) | 2027-01-28 |
-| 4 | MRNA | Moderna | Health Care | 238.70 | 83 | 93 | 51 | 212.48 (-11.0%) | 2027-02-12 |
-| 5 | BIIB | Biogen | Health Care | 301.41 | 83 | 91 | 64 | 283.05 (-6.1%) | 2027-02-05 |
-| 6 | AMGN | Amgen | Health Care | 471.67 | 82 | 91 | 51 | 452.56 (-4.0%) | 2027-02-02 |
-| 7 | LLY | Lilly (Eli) | Health Care | 1369.98 | 82 | 90 | 56 | 1312.98 (-4.2%) | 2027-02-03 |
-| 8 | PG | Procter & Gamble | Consumer Staples | 173.73 | 82 | 91 | 55 | 169.94 (-2.2%) | 2027-01-22 |
-| 9 | V | Visa Inc. | Financials | 430.51 | 82 | 90 | 53 | 418.24 (-2.9%) | 2027-01-26 |
-| 10 | MCK | McKesson | Health Care | 1081.65 | 81 | 90 | 56 | 1049.46 (-3.0%) | 2027-02-03 |
-| 11 | MA | Mastercard | Financials | 663.34 | 81 | 90 | 46 | 643.86 (-2.9%) | 2027-01-28 |
-| 12 | CBOE | Cboe Global Markets | Financials | 373.58 | 81 | 88 | 57 | 356.51 (-4.6%) | 2027-02-05 |
-| 13 | ADP | Automatic Data Processing | Industrials | 316.38 | 81 | 89 | 55 | 306.83 (-3.0%) | 2027-01-27 |
-| 14 | GILD | Gilead Sciences | Health Care | 169.39 | 79 | 89 | 48 | 163.44 (-3.5%) | 2027-02-09 |
-| 15 | EW | Edwards Lifesciences | Health Care | 105.06 | 79 | 87 | 56 | 101.46 (-3.4%) | 2027-02-09 |
+| 1 | REGN | Regeneron Pharmaceuticals | Health Care | 1041.10 | 87 | 95 | 64 | 1001.40 (-3.8%) | 2027-01-28 |
+| 2 | DIS | Walt Disney Company (The) | Communication Services | 131.70 | 85 | 95 | 54 | 127.85 (-2.9%) | 2027-02-01 |
+| 3 | PANW | Palo Alto Networks | Information Technology | 439.82 | 85 | 95 | 48 | 398.57 (-9.4%) | 2027-02-16 |
+| 4 | LLY | Lilly (Eli) | Health Care | 1374.86 | 85 | 93 | 61 | 1318.04 (-4.1%) | 2027-02-03 |
+| 5 | AMGN | Amgen | Health Care | 472.32 | 82 | 91 | 52 | 453.53 (-4.0%) | 2027-02-02 |
+| 6 | BIIB | Biogen | Health Care | 301.84 | 82 | 91 | 58 | 283.12 (-6.2%) | 2027-02-05 |
+| 7 | ADP | Automatic Data Processing | Industrials | 311.30 | 81 | 88 | 64 | 301.96 (-3.0%) | 2027-01-27 |
+| 8 | COST | Costco | Consumer Staples | 1048.88 | 81 | 90 | 49 | 1020.87 (-2.7%) | 2027-03-04 |
+| 9 | PG | Procter & Gamble | Consumer Staples | 173.06 | 81 | 90 | 55 | 169.43 (-2.1%) | 2027-01-22 |
+| 10 | CBOE | Cboe Global Markets | Financials | 374.47 | 81 | 88 | 55 | 357.95 (-4.4%) | 2027-02-05 |
+| 11 | ULTA | Ulta Beauty | Consumer Discretionary | 637.04 | 81 | 85 | 83 | 602.96 (-5.3%) | 2027-03-11 |
+| 12 | V | Visa Inc. | Financials | 429.40 | 81 | 88 | 58 | 417.15 (-2.9%) | 2027-01-26 |
+| 13 | LMT | Lockheed Martin | Industrials | 610.34 | 80 | 88 | 58 | 590.45 (-3.3%) | 2027-01-26 |
+| 14 | EW | Edwards Lifesciences | Health Care | 105.83 | 80 | 87 | 53 | 102.40 (-3.2%) | 2027-02-09 |
+| 15 | MRNA | Moderna | Health Care | 235.11 | 79 | 89 | 51 | 209.57 (-10.9%) | 2027-02-12 |
 
-### 1. PANW — Palo Alto Networks (final 86)
-**Why now:** Strong trend: 6-month +65%, 3-month vs QQQ +50%
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +31.9%, 3m +39.2%, 6m +65.4% (beats 100% of stocks)
-- 3-month return vs QQQ: +49.9%
-- Volatility 70%/yr (unusually high/low)
-- Trades $3,721M/day
-- News: 24 headlines in 3 days, sentiment +0.18, flags: guidance cut
-- Filings (7 days): [8-K 2026-12-10 items 5.02,5.07,9.01](https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/)
-- Insiders (7 days): 1 sale(s) ≈ $0.4M, 1 pre-planned
-- Earnings: 2027-02-16; stop 397.94 (-9.4%, 2×ATR)
-- Top headlines:
-  - [Palo Alto CEO Warns Of 'Y2K-Scale' Cryptography Shift, Says 'Sooner We Start, The Better'](https://stocktwits.com/news-articles/markets/equity/palo-alto-ceo-warns-of-y2-k-scale-cryptography-shift-says-sooner-we-start-the-better-1/cN5k3L9R9D5) (Stocktwits, 2026-12-09)
-  - [Palo Alto Networks Director Thorning-Schmidt Gets Stock Grant](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWpNeV9JM1lRWUZlR0swcjJlNUZ0UUlrdE16SDRxc1l3QnFKSWVGXzZEd1pHWlZqWWxUd21ucklDZFE4WUxlOUgzSERkRmdoOURJZFNtMkFua2t1b2NCd2ZtbzdiRGQ0dDJjVk1YRl9leGpnOXpabi1Rb0RvMDF6RjFDR3E0TWZuNFZSQ2I4ZlcwTkVVWjZERW5mYmVZWlNOYjk0QlJCbHJGWDA4d25BMk5FZTVmUTQ?oc=5) (StockTitan, 2026-12-10)
-  - [Palo Alto Networks Director Key Gets 1,228-Share Stock Grant](https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXM5RTdoeFBuaFgzQXM2aENPdnU4bGRyQlp0ZEI4UnRiMlk1eEVCRmVXckNOc0liT2hEd29OalhWSDhDV0xYRUdITTR3WTBSWW5CNUtRYW5LN1FaTkZvRmlUdGxwQnhibTlFVzRlTmFITDRkNnhVMnViQWZaSkR4X2NXbmRfSE1tQWZkcFFndjlyRy13UXMzTE80ZU93ajFWekZwY2xzZzJyRDJWazBORXNVX1FIMEU?oc=5) (StockTitan, 2026-12-10)
-
-### 2. DIS — Walt Disney Company (The) (final 86)
-**Why now:** News: upgrade
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +13.8%, 3m +21.3%, 6m +31.8% (beats 94% of stocks)
-- 3-month return vs QQQ: +40.3%
-- Volatility 24%/yr (normal)
-- Trades $1,610M/day
-- News: 17 headlines in 3 days, sentiment +0.13, flags: acquisition, upgrade
-- Filings (7 days): [8-K/A 2026-12-03 items 5.02,9.01](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/); [8-K 2026-12-03 items 5.02,8.01,9.01](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/)
-- Insiders (7 days): 1 sale(s) ≈ $0.3M
-- Earnings: 2027-02-01; stop 128.32 (-3.1%, 2×ATR)
-- Top headlines:
-  - [Disney (DIS) Stock May Look Fully Valued As Streaming App Merger Lands](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzZNWU5pVlFxUlVPVGpZVHRpNzFaSTNWUHczZzlwaXFBZm4zNWxzMk5tdkg0VUtlUndiYmliSFAwWmRibWIyLW1PazIxYjdyYU1fTFdZZU5oMHk3UHF2U2VTQlhEQlJBbzVieXdPclY1RXhqZjhsYUs1SS1Cb1I2YVk1Zkg5MVdsaWRhSldZZlpEay1OSG5sSUdIR002ZjJYUUdMeHhwSHBTS1ZBYnlHYnZXd2pITmN0Uzdkb1RsWVIxd9IBxwFBVV95cUxQQmNabXZkOGFKcndscHFJbEkwaHJvX08xVW1jb2FGaURHX20yMENvSWY5dGRxQzRBbzk2a05jNFN6dWg1Wm9NV1UwVkktbFRWLVlzR0tsdUxCbnp3OVhSVldCQThHdURNTGpmQlhYbG9DM05INzVscHROVXpIa0l4SHpjR1Y3aTV0Unh2ZHBYamNHYmxyNDk4RlBLaHkzUTdHSkNhWVg0TmlwcFdRTlZnUTl2YW96R2JHWDlOM1JRLVJLTlE3M2hB?oc=5) (Simply Wall St, 2026-12-09)
-  - [Analyst Upgrades Might Change The Case For Investing In Disney (DIS)](https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html) (Simply Wall St., 2026-12-09)
-  - [Walt Disney (DIS) Looks Fully Valued Following Earnings Upgrades](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkswZ0tmYXI5VlR2b2g3NFZtRDQ0Tlpha3M1M1JhaElIa2taNW8wNjNVWkZfcEtwRDVSSkJDOEdaSXQ3dUdFOEtkVjJSdkprLU5ST3h5LWtveFNOa2RGbzMtZU52aDlrUjB4NHY2Tm04cFZNdVZrZXMwenMxblF1cnlZNnE2LVR0ZTIzTGhEOGNXT2hyakNmWEMzS1JJbmtzeERrUENDcnVCNHZJQ1prMzNrTlFJT2NVa1JvQ1Vha3pld9IBxwFBVV95cUxPUDNQZ2lnbXQ1OWdRU1BMQ1AyNWhtamkzN2tfLUgtVGQzeFp3cVNULWt2ZEQzNUJJUi1IemFPbHJaZ0tjZFU3ZEZFQ1FpMEZORm5oV0RlX0FsUl9TbExTSEJ2ZUI5VkYxY1gxbzJQRVpacUtUbW85T0U4WjhwRVNtT3E3YXIxM1ZYWFVkZzFFQUxYLWVRc3I1bmxwWWdrUlVrbVI2ZWNuRDVhQk9WSFZtd2xnMG5NSkE0Y3BzMkZHNWpONTVvODhF?oc=5) (Simply Wall St, 2026-12-08)
-
-### 3. REGN — Regeneron Pharmaceuticals (final 84)
+### 1. REGN — Regeneron Pharmaceuticals (final 87)
 **Why now:** News: beat
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +3.0%, 3m +18.8%, 6m +59.6% (beats 86% of stocks)
-- 3-month return vs QQQ: +49.7%
+- Momentum (to last week): 1m +9.6%, 3m +23.2%, 6m +60.7% (beats 97% of stocks)
+- 3-month return vs QQQ: +45.2%
 - Volatility 40%/yr (normal)
-- Trades $893M/day
-- News: 22 headlines in 3 days, sentiment +0.09, flags: FDA, beat
+- Trades $868M/day
+- News: 26 headlines in 3 days, sentiment +0.20, flags: beat
 - Filings (7 days): none
 - Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-01-28; stop 995.12 (-3.9%, 2×ATR)
+- Earnings: 2027-01-28; stop 1001.40 (-3.8%, 2×ATR)
 - Top headlines:
   - [Learn Why The Bull Case For Regeneron Pharmaceuticals Stock Could Change Following Earnings Beat](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSVZPZGgtNEpmLWFiQ2h3TEpmT1RFOEhJcHk1R3FIUFpORXNTTE9yN2Jlbks2bmJ3clBYT3hiSTczbW1GNjVxZzVpekx5aHlRdXpXYy1MR3lPeTAtbjdYdDRLZmRMak92SjEwVUoxV2MydGhhX1JqTWJsa0xYZDdpdllGa3NrblU5TjZLT25JSzVKclliMzNaSTRRbzlOTjgxVkVTQmJCSVdCNjVld0RwR0xZeWFLSklIdWlHbURkUXRqYVIyWHlJcE5RVTBhdTRrVTRmeUlfdDJNaGp4R0ZnM2VLV2hYZEdFNVFKR3lnb9IB9AFBVV95cUxPNnpJYzRVNW9rRTNWVk0wbm5aOXI4dTNJNjFWRjBWbEFfczJtdnE0ZjdJOURVNm1ocVJxenZPNGFudDlWUEVZbldqQVVOYUplRUlPQ3l6dVN0NnNuSGduZ01renoxalF0cVNpRGUwUkxjcEN0amVhV01OVVJ6bmY5anlMQk5kRFlEWHM4ZnBJbjJDVnQxN3ROalVySmI1Q2lMVkV0cXN0M0FpYUVZZnJLR0h3MWVtaWthc1NFcXVvU3VPRDZJUUtYRWhSNml1ekhoZ3FMS25pLWNwT0g4M2VVVk1KOXEta1UtaXktdkNXLUtiVzBh?oc=5) (Simply Wall St, 2026-12-09)
-  - [Regeneron Pharmaceuticals (NASDAQ:REGN) Wins FDA Nod For Its New Drug Livsayis](https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlRmSzFvTW1Nc2pGeGN0Tk1pUzdRMWFlNUxiUFlXMFg5SkZsNGozS0JDWGtMSG5YUlRpRUxManVUZUhJUmdEOGZYd2tXdVJsQXJwTFdCTTVuSTBwS29VSVdHZXAtZW55WllIblVuUm00WlJSTjZRNDE2Uzh4ZFdRMHlZakwwZHVqREhFUUx5ZkVvQ09XTWxmSkxOWHJwS2VLQ2ZraDdmQ3VWd2Fkc0FHVnozTFRBdDlwdXhacF9R?oc=5) (Kalkine Media, 2026-12-08)
-  - [Regeneron Pharmaceuticals (REGN) Could Be 3% Overvalued As Earnings Beat Estimates](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNmE5dHJTQ2xZYjhSN2lmcENuNERqWmVqZnVaRGdPUGwyNHFwRUk1bmktclBoX1A3dzZqVXhyT2MwRERFMnZHUHpoNUJ1RmxRUGFrTVdHZHFleWl6cTR0RGs5UThyeXp3NVVoNWQ0VTNGRDlzY04tdmJFdGpKMlo2OEtPYnI3OVRMeUM0SUwxXzRfVXdfZWdyRW0zbkREU05IYjg1UnRnOVRXcGtEVEJkVF9scnJOWklmOC15NFpGUGVFZ0dyWTlaQnhBc0ZXNUt5RThfSFNtY3U4SzB1V1pGOTU1NFUzWlV2ZWhYRUp5NFXSAfYBQVVfeXFMTWdOaGZzT2JiZElJcWNwOFpaRnRTWEh0WFhTNUhiSWpCRGR1WHotTG5iUmNmLUFPVUQ2Njl2WllGV2doN2dhQjUxbGlOYTZ1eUk5QlltYktnc3A0bHhQQlJ5eVVUdW0wTTlaOUtqZDNWblRBR0NFb055aGlQdUJZeWFhTmhxangtWG5DdFNIODgxZmFlTW9vXzF6Q2dON1I3eVVSSEZCSTZpblY1MmNGUWRTNTJMZVBsYVh6V0JXLWV5MW02TVRUN2VtQUtpaDhsdGJkcy1BajUzYmgtY2FtaFI2TUNJYndIa0dJTlUtcjR4VUJvU3FB?oc=5) (Simply Wall St, 2026-12-08)
+  - [Regeneron, Moderna, Merck among winners of EU drug recommendations this month](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHVIaVBwaWY1dl91Rl9vZk9qTU5Wb1BhZ0xCQVRCUzdwQjJuNlBxTDd4YTlUWXFTR1cxQlg4dzlKbzBkaGhLQVpCb1U0VEFSMzVGTklQc05ldUZVMUVLRlQ2UGR5YnRjcHN2TF9hNkZJYVNmbDNDUERkMUFFUENTc3RDWm9JWnRwUXMxM3ctVDE3cV9MVnMwSA?oc=5) (Seeking Alpha, 2026-12-11)
+  - [Weekly Buzz: REGN, RDY Win Approvals; BSEM, ALGS Cut Jobs; BMY, CYTK Ink Deals; IONS LLY Post Data](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlRaRVBpdE9KNW94aTA5WGplUXF5QWNxQk4zaEozbTdiLVRVYnVXa2Z3VzlUbTlqaXJiclp6QzN6anc3VnpYS19lNmRFcUJmRDJyQzc1U0N0dm5ZcDhsOGJtc3YxUS1VdDAweW1Gck1FWW1JRkZPa2NMZUlpN3VNUE5pT0Y2MWJUZWlUZXdMdzlJZERxZ0I5RG5QTEhwRFVNeldtemQ0aTZseXJTNk4wMGh3TE9tU2tLRUJ6eHd0cm9Vc3RmR1Uw?oc=5) (RTTNews, 2026-12-11)
 
-### 4. MRNA — Moderna (final 83)
-**Why now:** Strong trend: 6-month +377%, 3-month vs QQQ +87%
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +7.7%, 3m +65.2%, 6m +376.8% (beats 96% of stocks)
-- 3-month return vs QQQ: +87.2%
-- Volatility 89%/yr (unusually high/low)
-- Trades $2,026M/day
-- News: 18 headlines in 3 days, sentiment +0.09, flags: FDA
-- Filings (7 days): none
-- Insiders (7 days): 13 sale(s) ≈ $220.2M, 13 pre-planned
-- Earnings: 2027-02-12; stop 212.48 (-11.0%, 2×ATR)
-- Top headlines:
-  - [What Moderna (MRNA)'s FDA mRNA Rules Mean For Shareholders](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbkVOMEt0QU1qeDdhZkNSd21LV2FIc3pGVEtxWGJvRkdkWEdvaGpGYXdhMUd4V1h4bTgtdzFpUEZHX3pSYkYzNzJMYUYtOVFiX250cW9VMVNRY3FpakZsTUh1Q0s3QWF6d2ppT3hqdVAySnhkZnVNbHVPNnZHZ0FxVkVqNGVlaFNuakt4MTNUYnd3UFJ4ZVFMLXE0THVaZmY2eVhhTHJJSWZ2VUZKV0JDOG0wQmIzNXJRLU56bVEzd2F2a3Rkd1BkWWctSlVvNHlYaEHSAdcBQVVfeXFMT3c2eVJoLTc0eWVaR2ZqN3lxNkhGTEl2Yzc3RkZiTVF2SThTS2thZm1uejFMTmNJZlNGZnl5YmwxeEowdHBSODNrazBXTVJ0Yi1zcmd6b2VWSE1fODE3R1JWWFJjNkRKMFlnQnRRM0oxX19uUFk1R1d3anQwZS1nZlM4R3N1UHNyYmxSRFZ4R3g3YkdKSC1ZX1VCSk15d1hCazIzVzR4c25fdThwV3AzTnFHWlQ5M1dlYlQ4N2hHTDVWNE9HaldSeG5QQWxtX0NzYXk5a29ycjg?oc=5) (Simply Wall St, 2026-12-08)
-  - [Moderna shares slide as investors weigh valuation concerns and a muted near-term catalyst picture](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlBSRWtZWk5WMTlXZjZXRVZEdmFkRjUzWl9aTTA0ampTaHdkQ0hmS3cya0ROa2xfSFl0T2dqdmduMmlPZjVwR2lQUWxHQXZpQ05VS0dONDVkX2c1VEdaMzZKUURoSm52UzZmRUFXaFhITVBFcnliSUxWQVkyblJhVmpmUkJxdGxKeFZxUnB5WWlQYVVYNkcyRnA2SktvcFhPTjlOalk3NzMxeTliVHpNTUt4YWE0Rjd3QVFLRmI3ZU5ValV5Wjh6N1Bn?oc=5) (Quiver Quantitative, 2026-12-10)
-  - [Moderna Short Interest Falls As Bears Retreat From October Peak](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWdVa2RnSkZvVm1DRUZsdFgwNnZBcm4xc2p5NDBSeFVBQ09odFVwWjF2R0ZEM0M0di1QNUo4T1B2TjlNTmZEeXlRX2xUalY4RU9oN2NZZXQ1RnZ3NWtLaWRkUjV0RmhIclVremk0NnFfdHRqVXI4Wm9EVWR6S0xab2pPUGlvd3RYWldZUTVRMEpLODFXSGZRTHlXeG1EZU52NWZVUjM5TUYySC16RUFwUnBDdHg2dzE2MlEyOFJTQ3Ruby1YTDk1bw?oc=5) (Benzinga, 2026-12-10)
-
-### 5. BIIB — Biogen (final 83)
+### 2. DIS — Walt Disney Company (The) (final 85)
 **Why now:** News: upgrade
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +23.8%, 3m +37.3%, 6m +56.9% (beats 99% of stocks)
-- 3-month return vs QQQ: +56.7%
-- Volatility 47%/yr (normal)
-- Trades $396M/day
-- News: 23 headlines in 3 days, sentiment +0.24, flags: upgrade
+- Momentum (to last week): 1m +9.3%, 3m +23.5%, 6m +31.4% (beats 94% of stocks)
+- 3-month return vs QQQ: +34.1%
+- Volatility 24%/yr (normal)
+- Trades $1,633M/day
+- News: 11 headlines in 3 days, sentiment +0.08, flags: acquisition, upgrade
 - Filings (7 days): none
-- Insiders (7 days): 1 sale(s) ≈ $0.4M, 1 pre-planned
-- Earnings: 2027-02-05; stop 283.05 (-6.1%, 2×ATR)
+- Insiders (7 days): 1 sale(s) ≈ $0.3M
+- Earnings: 2027-02-01; stop 127.85 (-2.9%, 2×ATR)
 - Top headlines:
-  - [Biogen upgraded by HSBC Securities with a new price target](https://news.google.com/rss/articles/CBMiowFBVV95cUxNR3dOWVotQ0pPcTVQNWNyd1NQMnl4S1c3UVVrcW1Gam1oUVlLWTYta2JoUGcwVi1qdy1oamhRcW54MWFmemZOd0h2RVhyTHk4REJTbW0wbDBKVjA4S2drby1nMk8wQzJzQ3NONEViSFR1TjNLZGJWOEdvRm5VaExnMWxNYXg2UVFqdWlhUXFJSEJsazFZdzg0WVQyM3FEbmFvc2xZ?oc=5) (Quantisnow, 2026-12-10)
-  - [BIIB Upgraded by HSBC to Hold, Price Target Raised to $250](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2s5b0Q0NTQ2OEg5aGFvOUFhLUdOUnR4bFI1Q3VXM0prZFZKUWlrS0gwZzFrMU9aV09nNy1Gam9MbzNnRXgyaTVZT1l2SHhXejg0ZFRMd3hSSVBQa2Q1YWpyRlp6VE5QVUI0UzBnbm5XX0hpdF9HanpnR0Yzdm5zTERTUUVJOTRsWGtzVXBRM2tiNnp6eTZKd2NQQQ?oc=5) (GuruFocus, 2026-12-10)
-  - [Biogen Stock Looks Cheap Only On Adjusted Profits](https://www.trefis.com/stock/biib/articles/633792/biogen-stock-looks-cheap-only-on-adjusted-profits/2026-12-10) (Trefis, 2026-12-10)
+  - [Disney (DIS) Stock May Look Fully Valued As Streaming App Merger Lands](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzZNWU5pVlFxUlVPVGpZVHRpNzFaSTNWUHczZzlwaXFBZm4zNWxzMk5tdkg0VUtlUndiYmliSFAwWmRibWIyLW1PazIxYjdyYU1fTFdZZU5oMHk3UHF2U2VTQlhEQlJBbzVieXdPclY1RXhqZjhsYUs1SS1Cb1I2YVk1Zkg5MVdsaWRhSldZZlpEay1OSG5sSUdIR002ZjJYUUdMeHhwSHBTS1ZBYnlHYnZXd2pITmN0Uzdkb1RsWVIxd9IBxwFBVV95cUxQQmNabXZkOGFKcndscHFJbEkwaHJvX08xVW1jb2FGaURHX20yMENvSWY5dGRxQzRBbzk2a05jNFN6dWg1Wm9NV1UwVkktbFRWLVlzR0tsdUxCbnp3OVhSVldCQThHdURNTGpmQlhYbG9DM05INzVscHROVXpIa0l4SHpjR1Y3aTV0Unh2ZHBYamNHYmxyNDk4RlBLaHkzUTdHSkNhWVg0TmlwcFdRTlZnUTl2YW96R2JHWDlOM1JRLVJLTlE3M2hB?oc=5) (Simply Wall St, 2026-12-09)
+  - [Analyst Upgrades Might Change The Case For Investing In Disney (DIS)](https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html?.tsrc=rss) (Yahoo Finance, 2026-12-09)
+  - [Walt Disney stock: Disney names Jennifer Prince to lead partnerships](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUgyZ0xRSEdoekppeWY2ZUhXVmY1dU5BWHM3Nm0wMzRsbHB0bmJRZ05GZm1GMlNPdVB2WHVHdEd2VUZqOU1Fc2NhSjVRTFFpRjJuc21zekZySVVUTm81OGhyU2RqU3hZMG94Yy1GNW5hNVQ4MU8xX2JWX0JWWFVOc2JPTkl0RXhPTGh4NnNHMzdNYURsU2drRnRZdkRMVV9XVnZIOHpfVDRwbV9KTVNjek1UbzZDMGZYQjc3aEhxX1lRREtEZUxrR1BR?oc=5) (ad-hoc-news.de, 2026-12-11)
 
-### 6. AMGN — Amgen (final 82)
-**Why now:** Strong trend: 6-month +40%, 3-month vs QQQ +42%
+### 3. PANW — Palo Alto Networks (final 85)
+**Why now:** Strong trend: 6-month +72%, 3-month vs QQQ +30%
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +4.1%, 3m +8.1%, 6m +39.8% (beats 81% of stocks)
-- 3-month return vs QQQ: +41.9%
-- Volatility 29%/yr (normal)
-- Trades $1,264M/day
-- News: 19 headlines in 3 days, sentiment +0.07
-- Filings (7 days): none
+- Momentum (to last week): 1m +34.1%, 3m +40.0%, 6m +71.5% (beats 100% of stocks)
+- 3-month return vs QQQ: +30.1%
+- Volatility 65%/yr (unusually high/low)
+- Trades $3,804M/day
+- News: 30 headlines in 3 days, sentiment +0.10, flags: guidance cut
+- Filings (7 days): [8-K 2026-12-10 items 5.02,5.07,9.01](https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/)
 - Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-02-02; stop 452.56 (-4.0%, 2×ATR)
+- Earnings: 2027-02-16; stop 398.57 (-9.4%, 2×ATR)
 - Top headlines:
-  - [Amgen (AMGN) Stock Still Looks Undervalued As Its 156% Five Year Run Continues](https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-stock-still-looks-221120804.html) (Simply Wall St., 2026-12-10)
-  - [Amgen (NASDAQ:AMGN) Secures A Clear US Launch Window For Its Opdivo Biosimilar](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUS1wclNnWnlVYThyNnJ1VkJoOVRySFo4dUZDNERVTlVnR1VoZVktQm9hVGRXNmRWVldZQ1RkTHBfZUt3dnhKN3NzNWNWaHg2NmJnTklxQUZiYVZtbzBfNGNPWk9uWVMtbEhmOE5BM1Y4M1IyLXZxTlp1VkVwZXlObjFsdTNwUXN2RkprekNJNmpGRkVpaVVMZnc3WlVXOTlYcFc4LUNySXZ3Sk1UYTRTNVZqTEJsT3NWMGlNbnpn?oc=5) (Kalkine Media, 2026-12-10)
-  - [Amgen vs. Bristol Myers Squibb: Which Drugmaker Stock Is a Better Buy for 2027?](https://www.fool.com/coverage/better-buy/2026/12/10/amgen-vs-bristol-myers-squibb-which-drugmaker-stock-is-a-better-buy-for-2027/) (Motley Fool, 2026-12-10)
+  - [‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears](https://stocktwits.com/news-articles/markets/equity/never-seen-a-threat-environment-like-this-before-palo-alto-ceo-warns-as-cybersecurity-stocks-rally-on-rising-attacks-ai-fears/cN582IzR9U6?.tsrc=rss) (Yahoo Finance, 2026-12-11)
+  - [Palo Alto CEO Warns Of 'Y2K-Scale' Cryptography Shift, Says 'Sooner We Start, The Better'](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWGpxQTZpQUlxWDc5REpuVGllT1BGRGM3ekRxTDNsQ211Z2I1cmFPb0hSVlVScDdfbENuZmdoSDRLMGYwWDZTdnVSUFZ6N0dHY2dhX0NMNGNZRUY1REIxdlhSVFNZRWdtX2U0dDhzSzZieExjTzhzSVQyVjFteGFIS1JtQ21YVUY4RHpvckdEZ3BLQlFCeU9HSlpqODROT3dRMG4tTHJEX3NDc2pBMXAtNDk1TzMtMDQ2U1RRcTVGc2VmdUphM3UtNDdMMm9iRHZFb2tISVlyYk0wX3dP?oc=5) (TradingView, 2026-12-09)
+  - [Palo Alto Networks CFO Golechha Gifts 7,500 Shares](https://news.google.com/rss/articles/CBMitwFBVV95cUxORy14ZXU0RFYyNl9zWVR1cnRVeVdvS2NUUG01Q2JNdklScEY1V3JiQ3JQSDhEd2dhRl9uQXFMVXl5ZjNzNDNUWlltZ283bVV6UTNDWHRhNmFoTU5aSlFaV3dOOFJ0d2t3QVFIbWdXZmprM1o3Zk9XT2JiY2VoNXl5aXR3RUNTQXlSeG05N1JBb0RyR3lBUzZOODZUb0Qwdm4tT1ZKbTVHdUVpYTF1Q3YwRlFXR2h4UUE?oc=5) (StockTitan, 2026-12-11)
 
-### 7. LLY — Lilly (Eli) (final 82)
+### 4. LLY — Lilly (Eli) (final 85)
 **Why now:** News: beat, buyback
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m -1.2%, 3m +20.1%, 6m +23.9% (beats 71% of stocks)
-- 3-month return vs QQQ: +38.8%
+- Momentum (to last week): 1m +0.6%, 3m +24.1%, 6m +26.2% (beats 82% of stocks)
+- 3-month return vs QQQ: +33.7%
 - Volatility 30%/yr (normal)
-- Trades $4,138M/day
-- News: 20 headlines in 3 days, sentiment +0.05, flags: FDA, beat, buyback, miss
+- Trades $4,166M/day
+- News: 27 headlines in 3 days, sentiment +0.22, flags: FDA, beat, buyback, miss
 - Filings (7 days): [8-K 2026-12-07 items 8.01](https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/)
 - Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-02-03; stop 1312.98 (-4.2%, 2×ATR)
+- Earnings: 2027-02-03; stop 1318.04 (-4.1%, 2×ATR)
 - Top headlines:
-  - [FDA calls out Lilly trial clinical investigator’s research conduct in warning letter](https://www.clinicaltrialsarena.com/news/fda-warning-letter-lilly-clinical-investigator-research-conduct/) (Clinical Trials Arena, 2026-12-10)
-  - [Missed Eli Lilly's Run? Here's What Holders Had To Believe](https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss) (Yahoo Finance, 2026-12-09)
-  - [Lilly's Next Weight-Loss Drug Beat Zepbound, and Eli Lilly Is Buying Back $30 Billion of Stock](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRlJ4ckROMFhLTUdNSGRMaWhIeDBwdl9tck5RQzUwaUNYeGFPR0gtbkhvcmxEczhuR1FuRHZwNmhNR1hMNElyVjRwckRFMmVOWnVGQllHRXp5WXJuUV9hRkN1ZFlGOXBsdjhkRmhHaXctTWR3cV9XaFFXQUtyN3VzYWYzNmpHbV85MlNpRVdidENzU21GdEc4NTdLWkJPVlJnYmNmM3E3aUJWd3B2VTYtODNMZU5FdUNsOXRvdmtZd0NzMHBNM0hrRkZwX2VLY09E?oc=5) (24/7 Wall St., 2026-12-08)
+  - [Eli Lilly (LLY) Raises Quarterly Dividend 15% to $1.99, Authorizes $30B Buyback](https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2o1OWsyVVVneXNSVG5rc1g4SHR2a29YRzRSY1hBaXFWaS1NV3BjQ0tZVTZxRGhZUm9EWmtBaEEzR0MyVnZsLS12MGVlY1lSeXNlbFc2MGhwOFVjYXBLX3lEX2ZjcHRvS05UeHNCYnI0clgwRnFjYWUtdzVkMkpySlpPMnhCUFBSUmtSZUxfV3dxaHpNbFVGRTcwenRsSl9rT2RtVUZUUUExeV9LRnUtUw?oc=5) (GuruFocus, 2026-12-11)
+  - [Missed The Pop But Dodged The Chop On Eli Lilly](https://www.investors.com/research/swing-trading/missed-the-pop-but-dodged-the-chop-on-eli-lilly/?src=A00220&yptr=yahoo) (Investor's Business Daily, 2026-12-11)
+  - [Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes](https://finance.yahoo.com/healthcare/articles/eli-lilly-company-wins-fda-213348707.html) (MT Newswires, 2026-12-11)
 
-### 8. PG — Procter & Gamble (final 82)
-**Why now:** Strong trend: 6-month +26%, 3-month vs QQQ +36%
+### 5. AMGN — Amgen (final 82)
+**Why now:** Strong trend: 6-month +40%, 3-month vs QQQ +38%
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +8.1%, 3m +20.0%, 6m +26.2% (beats 89% of stocks)
-- 3-month return vs QQQ: +35.9%
-- Volatility 21%/yr (unusually high/low)
-- Trades $1,540M/day
-- News: 19 headlines in 3 days, sentiment +0.16, flags: acquisition
+- Momentum (to last week): 1m +2.0%, 3m +11.6%, 6m +40.5% (beats 82% of stocks)
+- 3-month return vs QQQ: +37.7%
+- Volatility 29%/yr (normal)
+- Trades $1,247M/day
+- News: 19 headlines in 3 days, sentiment +0.13
 - Filings (7 days): none
 - Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-01-22; stop 169.94 (-2.2%, 2×ATR)
+- Earnings: 2027-02-02; stop 453.53 (-4.0%, 2×ATR)
 - Top headlines:
-  - [Procter & Gamble Director Kempczinski Acquires 205 Restricted Stock Units](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGFKQy03SnBFQTQ5ZXJCTGdUWi1SOTUyUThpOHlDN3lkR0F3TWlvSVI2UVVheDhHV205MmRIZEpNREJMdVVKWEV1X05lazZlem1QdkZ0Ml9fLV9UX29sb1RsNDQ5SFVKUk03eTh6UUw5LW5nRExYa0s5emprdG9Wci1UMWNFVDFQMEt2MU9EclVwOVFsWWtBRXhxS2JXRU5QQmI1blFSRWdnX1h4bUlkajYyR3FVRUlwMGc?oc=5) (Kalkine Media, 2026-12-10)
-  - [He Named His Girlfriend on His Procter & Gamble Retirement Plan in 1987 and Broke Up Two Years Later. When He Died at 59, Federal Courts Awarded Her Over $750,000 Instead of His Family](https://247wallst.com/personal-finance/2026/12/10/he-named-his-girlfriend-on-his-procter-gamble-retirement-plan-in-1987-and-broke-up-two-years-later-when-he-died-at-59-federal-courts-awarded-her-over-750000-instead-of-his-family/) (24/7 Wall St., 2026-12-10)
-  - [The Procter & Gamble Company (NYSE:PG) Shows Its Brands Are Winning Once Again](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0JEaTU2cnA2ZWdkREVnZGlfQ08tb1VIRHZSM0lrRUdxZzdkUm8yeWl0YWhjQ2gwb0ltT2x0d1hDajdXQVVzU2pTN3JWNEhBX0FnZlVVYjk0aUhrWk1saG9IX3kwcTR0eWVKSUh1SVVoVjJreE1NMFptRXB6NUJxaFBmdFhVZVM2dnEwSEtib05VbUVzZXFHamR2MDU3bGl2Wk9wcWVHcUlvVUtzYVZTVmdkSTZnNDFZ?oc=5) (Kalkine Media, 2026-12-10)
+  - [Amgen (NASDAQ:AMGN) Lifts Its Payout Again As The Stock Hits Record Territory](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlFGcWtZZXJNTVMzeTFwcFpfekRwMEtGUFRtcmpoOXVtMl9mcXRXR2NVc3hmdjJFYlFwdDdVdk9rNHQ2ZlExc0tkeXNjS0FqVGNPczFvcWJ0T2x6aWlPQ2FKTjFzdnh0dlU4cndRb1hqQ2NxQXlQMGt2a1EzWEVjWkdhMmF2U3l4R2VzU3lhblcwUnhXd0ZqcV9ZLWhPdXQwZUpISlZkMW9Sdzg1WnNhX0o0MDhtWEdCMHUxYg?oc=5) (Kalkine Media, 2026-12-11)
+  - [Is Amgen (AMGN) Reasonable After Its Pipeline And Revenue Boost?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFBqUXJCYncxb3hpM1BlSlE5Y3J5Z1diV2QyMjJqNGhYTlhqRzlEMDA3VVFVQnd4Qy1KdkdnX1JWNkZ5M0xiQ1gtOGxxendrZUFVYVp3VVB4ek5XUHA4MDJhZHc4a3hUWjZhNHBvQnc5S280NVRXSnRmbF90R3RSUFBmejc4ZGdmd2pQR0M2SDR2bnluUFBoUlFJTWNxbnBsejBKQXg5NEhGT3JiVzNjRVdKRjBTWXRRUGhQQlA0TnlVWTV0YWJzSGRVMmNSdm1rbmxKSzBn0gHbAUFVX3lxTFBHeHVDTWdVVmFyNUp5bFRkNHZzeE9SUThTb0J4WUVWQ1NUTE1ZM3dzTElmZmxFU0pERW9FY25JOHpldGJfWUE4VzFiNnpkNEY5czlDTTlsWkpfZXByNkRuQjdIS2hKWnVhelU1UDNDQzNLMDN1NVZTVWxNR21lb1hZX0x5RmI5LTRWOURwY1BvdjhzdmFfRzBmbHowcmhXR29adEl3SnpyX3Zhcm1Cd25FcUwwTlg1QmNyTER3ZUVaTE9FS2ZKVGcwSVZpamlfeFduYUZUanBrTDlEWQ?oc=5) (Simply Wall St, 2026-12-10)
+  - [Amgen (AMGN) Stock Still Looks Undervalued As Its 156% Five Year Run Continues](https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-stock-still-looks-221120804.html) (Simply Wall St., 2026-12-10)
 
-### 9. V — Visa Inc. (final 82)
-**Why now:** Strong trend: 6-month +35%, 3-month vs QQQ +31%
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +2.5%, 3m +13.8%, 6m +34.9% (beats 80% of stocks)
-- 3-month return vs QQQ: +31.4%
-- Volatility 23%/yr (unusually high/low)
-- Trades $2,703M/day
-- News: 11 headlines in 3 days, sentiment +0.22
-- Filings (7 days): none
-- Insiders (7 days): 4 sale(s) ≈ $11.1M, 4 pre-planned
-- Earnings: 2027-01-26; stop 418.24 (-2.9%, 2×ATR)
-- Top headlines:
-  - [Affirm, Visa Among Payment Companies Poised for Growth in 2027, BofA Says](https://finance.yahoo.com/markets/stocks/articles/affirm-visa-among-payment-companies-155713886.html) (MT Newswires, 2026-12-10)
-  - [Visa Launches New Art Collection to Celebrate Women Creators Ahead of the FIFA Women’s World Cup Brazil 2027™](https://finance.yahoo.com/media-advertising/articles/visa-launches-art-collection-celebrate-150500296.html?.tsrc=rss) (Yahoo Finance, 2026-12-10)
-  - [A Fintech VC Says AI and Stablecoins Make “a Perfect Storm” for Incumbents. Bad Sign for JPMorgan and Visa?](https://www.tikr.com/blog/a-fintech-vc-says-ai-and-stablecoins-make-a-perfect-storm-for-incumbents-bad-sign-for-jpmorgan-and-visa?ref=yahoofinance&tlnk=yf-261210-3qfhg373) (TIKR, 2026-12-10)
-
-### 10. MCK — McKesson (final 81)
+### 6. BIIB — Biogen (final 82)
 **Why now:** News: upgrade
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +5.6%, 3m +14.6%, 6m +39.6% (beats 88% of stocks)
-- 3-month return vs QQQ: +38.6%
-- Volatility 27%/yr (normal)
-- Trades $746M/day
-- News: 7 headlines in 3 days, sentiment +0.03, flags: upgrade
-- Filings (7 days): [8-K 2026-12-03 items 1.01,2.03,9.01](https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/)
-- Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-02-03; stop 1049.46 (-3.0%, 2×ATR)
-- Top headlines:
-  - [McKesson (MCK) Upgraded to Strong Buy: Here's Why](https://finance.yahoo.com/markets/stocks/articles/mckesson-mck-upgraded-strong-buy-160004868.html) (Zacks, 2026-12-10)
-  - [McKesson (MCK) Could Be 9% Undervalued After Portfolio Shift Toward Oncology](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaW1VUFEtaFhQWnllOGNBWGZaT3FGejB0R0FFZlE4TFVZV3Z1Y3U1Z0hpMXhaZWtjc1EyTkNvcjlla1pnRnBhcDlFdnM2VGFYOWtxT1o0Znk4WmItVTNTN213TnpfUkYzSVcxSVdoUmJ2RHNHVUwyUmVBSU9WcnRkMmlyendmNy1CZlNuaHZjSUtCY3NPcV9sU0FYeGJnYlFrVDZjY183QjhZYU00N2dfdVdFenpXSUpuUHpydFBjd2V3WWU00gHKAUFVX3lxTE1oeDlNN2NrRVBIelVlX01yU1NBWDhTX05heDZvcjAxT1NVRkZaZ3hUZUhsSlZqWnVTdXczUlhRSkRBVVJHUEUzRGtfeTJqUGlTelpWNkJGU0ZweDFmMmRWdEl6V1R3LS1VdHlJSjZNU0tsaUhxaEpIbGhRNFFjRUM1R1BFRVFpWk9lemRRbEZvZTNrZDFWeTZFV3M4OTFvTi1lb2RMOTFCZHZGSlhVVFJ4bkVCQV9MbnZ1U0UxLVJMTUZLREU1T0kxSUE?oc=5) (Simply Wall St, 2026-12-10)
-  - [McKesson Corp. stock underperforms Wednesday when compared to competitors](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVW1ZbFBoNnpaT1dLZ3FHU21tQjVvVjR4dU5hRjVGQlVhVWxpQXlRUlR2b2ZzZEdfV3JUTTJOal9BYVhIZ201NTRlU2VMWXNzMFNFbXZ1TExyZUdJS3NpdkJKbE9qYk5WUmswQUJPMlVJZ0V4a191aFJZVlZOel9Oci15YWdWSjFPamtjbGYxcmEySXBLeUZyd20xZXVyRGRpYmh0aDMyWDhERGd0RTAzcnBwOUVXN1R2b1l1R3Q2bHg3Ql9sR3A3Y0RIX3FhTl9CckZ1QjdHUDdjYzhMdmJ0U2F3dVk?oc=5) (MarketWatch, 2026-12-09)
-
-### 11. MA — Mastercard (final 81)
-**Why now:** Strong trend: 6-month +39%, 3-month vs QQQ +32%
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +3.0%, 3m +14.0%, 6m +38.9% (beats 82% of stocks)
-- 3-month return vs QQQ: +31.8%
-- Volatility 23%/yr (unusually high/low)
-- Trades $1,784M/day
-- News: 17 headlines in 3 days, sentiment +0.20, flags: acquisition, downgrade, miss
+- Momentum (to last week): 1m +18.5%, 3m +36.5%, 6m +54.4% (beats 99% of stocks)
+- 3-month return vs QQQ: +53.6%
+- Volatility 47%/yr (normal)
+- Trades $407M/day
+- News: 15 headlines in 3 days, sentiment +0.13, flags: upgrade
 - Filings (7 days): none
-- Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-01-28; stop 643.86 (-2.9%, 2×ATR)
+- Insiders (7 days): 1 sale(s) ≈ $0.4M, 1 pre-planned
+- Earnings: 2027-02-05; stop 283.12 (-6.2%, 2×ATR)
 - Top headlines:
-  - [Missed Out On Mastercard's Run? Here's The Bet Holders Made](https://finance.yahoo.com/markets/stocks/articles/missed-mastercards-run-heres-bet-201134034.html) (Simply Wall St., 2026-12-10)
-  - [Mastercard: Wonderful Business, But 34x Earnings Is Too Rich (Rating Downgrade) (NYSE:MA)](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUtLRDJwSEZhcTdXMUhUSWdDU24tZXdQUHpBQlhuaW5ESUFGSXpmMjRaREJBZFdiTW5KaTBSUkxGa0pJWE1qS2p1LWZaTU81b0lBZVZaX3J6N1FpOHhFcFZ2Z0ptS3ZrOWt4aEhiRzJZX2Z6V1d6YXFET0cyZEFTMVFpQ0taM0lrcTRhYXdKSVlET2t0ajhpNTRBYnpNU1pXWHhmdmpGU2tuckhMYkJqMGFPTTJtNVk?oc=5) (Seeking Alpha, 2026-12-10)
-  - [Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss) (Yahoo Finance, 2026-12-09)
+  - [BIIB Upgraded by HSBC to Hold, Price Target Raised to $250](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2s5b0Q0NTQ2OEg5aGFvOUFhLUdOUnR4bFI1Q3VXM0prZFZKUWlrS0gwZzFrMU9aV09nNy1Gam9MbzNnRXgyaTVZT1l2SHhXejg0ZFRMd3hSSVBQa2Q1YWpyRlp6VE5QVUI0UzBnbm5XX0hpdF9HanpnR0Yzdm5zTERTUUVJOTRsWGtzVXBRM2tiNnp6eTZKd2NQQQ?oc=5) (GuruFocus, 2026-12-10)
+  - [How much of Biogen's 69 percent year is a curve that has not been confirmed](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTmVwbDI3OHkwV01hdkJKOS0tM2drZTBKaE53Y2xQZGV1ZVpBLVBvNENhYWlJSHFkeHlpU29HclpMVnczelhudmFzeHdmWTdhN3NDMzlDWjVfZzl0WUkweTR6dUpobVpiMzBkb0hBSmtEb0hpTG54NE5DeEl0azB2cTB4N1VkdWRPSEJTaWhEZ3oyQUVWY01DVnRZdTNOdGs1aWZtcW16OFJqRkU?oc=5) (Quantisnow, 2026-12-11)
+  - [Is Biogen Stock Outperforming the Nasdaq?](https://www.barchart.com/story/news/9239871/is-biogen-stock-outperforming-the-nasdaq) (Barchart, 2026-12-11)
 
-### 12. CBOE — Cboe Global Markets (final 81)
-**Why now:** Strong trend: 6-month +30%, 3-month vs QQQ +50%
-
-Price reasons:
-- Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +7.7%, 3m +24.2%, 6m +29.9% (beats 91% of stocks)
-- 3-month return vs QQQ: +50.4%
-- Volatility 38%/yr (normal)
-- Trades $379M/day
-- News: 54 headlines in 3 days, sentiment +0.12
-- Filings (7 days): [8-K 2026-12-07 items 5.02,9.01](https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/)
-- Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-02-05; stop 356.51 (-4.6%, 2×ATR)
-- Top headlines:
-  - [Nasdaq Targets Q2 2027 Launch for Tokenized Stock Trading Platform; Cboe Joins Push](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rc0tVeS03M0ZPTmQ5YnpKSFA4ZzV5VXcxSmZycXRZUnJyTndyYmJhb1NCY2V6dndFdWh5Z2RIZGhRdVFPWFNYTWMzVVcwMkFfM0xsMQ?oc=5) (bloomingbit, 2026-12-10)
-  - [Nasdaq and Cboe unveil new plans to bring stocks and ETFs onto blockchains](https://news.google.com/rss/articles/CBMidkFVX3lxTE9Lc2xFMnpsTlNyLVQ0ZDZ2NC1STE0yemk2QlFuUWt2enZ1STI2VEJMcjlWRHJSMFRuR3dxZkhaSVd5aHFIT2pmRGY2VWR6emxob05VVFpoTmNQc3c0N3Vobm5MazY0MFdxZ25ZQ2ZDTGRKU0dIYnc?oc=5) (Crypto Briefing, 2026-12-10)
-  - [Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities](https://news.google.com/rss/articles/CBMifkFVX3lxTE1kV1pFcFBBWGg1b3loZTJnT2s3dzlWdUxBeE5sR3o3bklRSURlWXpiYWsybFM0QjZpMVd2Y29oMm0zRlQzMW95MmFGbEdodk80WmYxSGZwSnc4WWRLQk5xMHpYallWX0RXcnhTeFhFa3M0TVN2WFltaWczZUdyd9IBfkFVX3lxTE1kV1pFcFBBWGg1b3loZTJnT2s3dzlWdUxBeE5sR3o3bklRSURlWXpiYWsybFM0QjZpMVd2Y29oMm0zRlQzMW95MmFGbEdodk80WmYxSGZwSnc4WWRLQk5xMHpYallWX0RXcnhTeFhFa3M0TVN2WFltaWczZUdydw?oc=5) (CNBC, 2026-12-10)
-
-### 13. ADP — Automatic Data Processing (final 81)
+### 7. ADP — Automatic Data Processing (final 81)
 **Why now:** News: guidance raised, upgrade
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +6.5%, 3m +11.9%, 6m +38.2% (beats 87% of stocks)
-- 3-month return vs QQQ: +33.1%
-- Volatility 24%/yr (normal)
-- Trades $656M/day
-- News: 9 headlines in 3 days, sentiment +0.00, flags: downgrade, guidance raised, upgrade
+- Momentum (to last week): 1m +5.4%, 3m +16.0%, 6m +39.9% (beats 90% of stocks)
+- 3-month return vs QQQ: +24.5%
+- Volatility 23%/yr (unusually high/low)
+- Trades $665M/day
+- News: 13 headlines in 3 days, sentiment +0.15, flags: downgrade, guidance raised, upgrade
 - Filings (7 days): none
-- Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-01-27; stop 306.83 (-3.0%, 2×ATR)
+- Insiders (7 days): 1 sale(s) ≈ $0.4M, 1 pre-planned
+- Earnings: 2027-01-27; stop 301.96 (-3.0%, 2×ATR)
 - Top headlines:
   - [Automatic Data Processing stock gets JPMorgan Neutral upgrade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUJaTlZtcG5tdHY5NU9ZSkItZW8zbEw2eEd6ZlJ4M0JQRXRQWE9vSkZJa1BMUVN4cG5PaUZTYkZiODVYdkZVaEhZSFNvR0FhNng0b1pLeEltUllSTVhlb3RfZnM2M0xqb1ZRVnVUZXdNLXVNdUViTFZMSk9OMWdXY1BqcmpGUWlvZTRsRmlxdmFDS3AzTjR4N0dWZjZMZGlLRlBPem9vVzh3VXFLUkxpeWVtMnpncUg5MVQ5amtab2lqQQ?oc=5) (ad-hoc-news.de, 2026-12-10)
   - [Automatic Data Processing (ADP) Stock May Be Reasonable Following Raised Outlook](https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-stock-181245699.html) (Simply Wall St., 2026-12-09)
   - [Fidelity National Information downgraded at J.P. Morgan, Automatic Data Processing raised (FIS:NYSE)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVRJYkRhTEgyNXFNcUd1UVcyTDJmZzMyTDVwMFNNc3JjZW9WSVRtTG1KT3dGS1F2d2RpUHY1M2czR2wzcUJqM3MzTWxfTU4yVkQzaE45d0pQbkNrNWZBSmhiWTA5UTQzYUJDeXdwYThqQkFZaGY4WDR3ME4zZk9HQlhiY0dtOHM2Z3ZOVUhfUU1OdWE1bmp2eHFGVUM5Rkw1M2ZoM0xzaHFUNEpaMnVqM3EwejN3NXVTRVZkaG00eW90QQ?oc=5) (Seeking Alpha, 2026-12-09)
 
-### 14. GILD — Gilead Sciences (final 79)
-**Why now:** Strong trend: 6-month +35%, 3-month vs QQQ +34%
+### 8. COST — Costco (final 81)
+**Why now:** News: beat
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +2.6%, 3m +14.2%, 6m +34.6% (beats 81% of stocks)
-- 3-month return vs QQQ: +33.8%
-- Volatility 27%/yr (normal)
-- Trades $1,119M/day
-- News: 6 headlines in 3 days, sentiment -0.11
+- Momentum (to last week): 1m +8.6%, 3m +24.2%, 6m +17.3% (beats 88% of stocks)
+- 3-month return vs QQQ: +30.0%
+- Volatility 19%/yr (unusually high/low)
+- Trades $2,773M/day
+- News: 34 headlines in 3 days, sentiment +0.06, flags: beat, downgrade, guidance cut
+- Filings (7 days): [8-K 2026-12-10 items 2.02,9.01](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/)
+- Insiders (7 days): no open-market buys or sells
+- Earnings: 2027-03-04; stop 1020.87 (-2.7%, 2×ATR)
+- Top headlines:
+  - [Bank of America Warns That Walmart and Costco May Not Be the Safe Havens Investors Think They Are](https://247wallst.com/investing/2026/12/11/bank-of-america-warns-that-walmart-and-costco-may-not-be-the-safe-havens-investors-think-they-are/?.tsrc=rss) (Yahoo Finance, 2026-12-11)
+  - [Costco Stock (COST): Why Analysts Remain Split Despite the Q1 Earnings Beat](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTNIMEY2T2VHNk8zQkxtV3RmS2lBdy1lRjRvQVdrTkVPUi1NM0pSX1cwaFBpWHpENW14U2poSHdBV2FUNTgtYjczd2NNT09FUjVrZHFmZmY1OWlZTjl4RXVBdjdnTEM2bHMzZWg0ek05Wk9PYy1JTnh1cGZSTXFBRnhSMVpzZVdsLU1SbnhRSUZIMDc0VWhPemJnVVR2Q1QxaGJZQg?oc=5) (TipRanks, 2026-12-11)
+  - [Costco Stock Slips Despite Earnings Beat](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkZ0NTZRamRFdHdKWGE5aU5CNEh1YmxLMVNLS1pkZnB2emFCbHZ3S0lyYXM0Ykx6OTRHNG52Y2dobnB5Sm5UTTdmWHJfSVVJRjdKY3h0SlBzR2dfMjBkODR5T2pjaFZQV3I2WmFMbGFNaEloWkNaREpiTUpENkhNV0x6RVRrT2h0ckJjVXFHV0pnQ3AzbXBLSkZJV1p3b29C?oc=5) (Schaeffer's Investment Research, 2026-12-11)
+
+### 9. PG — Procter & Gamble (final 81)
+**Why now:** Strong trend: 6-month +22%, 3-month vs QQQ +32%
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m +5.1%, 3m +20.9%, 6m +21.7% (beats 86% of stocks)
+- 3-month return vs QQQ: +31.8%
+- Volatility 21%/yr (unusually high/low)
+- Trades $1,551M/day
+- News: 21 headlines in 3 days, sentiment +0.16, flags: acquisition
 - Filings (7 days): none
 - Insiders (7 days): no open-market buys or sells
-- Earnings: 2027-02-09; stop 163.44 (-3.5%, 2×ATR)
+- Earnings: 2027-01-22; stop 169.43 (-2.1%, 2×ATR)
 - Top headlines:
-  - [What Gilead Sciences Doubters Got Wrong](https://finance.yahoo.com/markets/stocks/articles/gilead-sciences-doubters-got-wrong-160915811.html) (Simply Wall St., 2026-12-10)
-  - [Notable ETF Outflow Detected - MTUM, SNDK, GILD, LRCX](https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3FiVHlueWpIUUZ2b2JjYjk1QXdLNFg5ek1lSlRvSURPSHowNU5zbXViekhKeEQ2RU1NQllrMDNBOXlaX0NkS3N3S2huQUhEVGR6S0hIUmx3MVJkeWl0UjZSY3htclZtRjBQS1RLeEJyQkJ3MktMRUpaSW9uSnRiVmRMUXFyd1U?oc=5) (Nasdaq, 2026-12-10)
-  - [Was There An Early Sign Gilead Stock Would Run?](https://www.trefis.com/stock/gild/articles/633564/was-there-an-early-sign-gilead-stock-would-run/2026-12-10) (Trefis, 2026-12-10)
+  - [Procter & Gamble Director Kempczinski Acquires 205 Restricted Stock Units](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGFKQy03SnBFQTQ5ZXJCTGdUWi1SOTUyUThpOHlDN3lkR0F3TWlvSVI2UVVheDhHV205MmRIZEpNREJMdVVKWEV1X05lazZlem1QdkZ0Ml9fLV9UX29sb1RsNDQ5SFVKUk03eTh6UUw5LW5nRExYa0s5emprdG9Wci1UMWNFVDFQMEt2MU9EclVwOVFsWWtBRXhxS2JXRU5QQmI1blFSRWdnX1h4bUlkajYyR3FVRUlwMGc?oc=5) (Kalkine Media, 2026-12-10)
+  - [The Procter & Gamble Company (NYSE:PG) Climbs To Fresh Highs In A Safety Rush](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnREdG1MRFh6MUZGQkhPUjdQU2NIQ0NyaWM2VkJKX0pqaVlxUTMtVmk0enFmdXZwYjJadllkN0syN2ZSYnp4QkE1dTRyUmNGSnp2a0pDRXc5WmstN3ExYWZPOHZkTUE0dzJCbkgtTVhrcHZCMjJCNXVYa1dGTzNGLWZqYzZxaU5SMlJ6YS1rTUZPa3FUQ2dDM1NIRV9RdnRzLVo1eFRHZGQ5clB4cV9BY3VnTEpUVU0?oc=5) (Kalkine Media, 2026-12-11)
+  - [Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.](https://news.google.com/rss/articles/CBMikwJBVV95cUxOSzVxc0dTZ2Z3S3NacVduaXFCTVU0REtQczVSQjhkVTlEaHU4UkViSHJUWjY3QTdXUFk2OU1FVDRTcDZsY1A3V3ZBYlZLa1JlQkNuOVVMMnp1VTN4c3VvREpaY245X0stZ0ZKaVRTRXNDSmFPR0RHcU9tQ2wtS3U5QVRPVExUSWxtWXJ5MkRoT1BwZzFQeXp2Q2ZLdHFKTE40cjVVRjJXTXhIOXV0LW43Umt6LWJNOXBQSVFYN3BfNWd4UFo5NzlyLV9QXzNkay1FbDFfcG9ITjZQTFozLVFSTlU1WkxITnp1XzI3R2FQQ0oxN20zVl9ERDg2Yk9vRm4wOEdnTkZySXUtSXlQNDg5VVAtZw?oc=5) (The Globe and Mail, 2026-12-11)
 
-### 15. EW — Edwards Lifesciences (final 79)
-**Why now:** Strong trend: 6-month +20%, 3-month vs QQQ +41%
+### 10. CBOE — Cboe Global Markets (final 81)
+**Why now:** Strong trend: 6-month +32%, 3-month vs QQQ +46%
 
 Price reasons:
 - Trend: above 50-day, above 200-day, 50-day above 200-day
-- Momentum (to last week): 1m +10.3%, 3m +16.9%, 6m +20.0% (beats 87% of stocks)
-- 3-month return vs QQQ: +40.6%
-- Volatility 25%/yr (normal)
-- Trades $399M/day
-- News: 6 headlines in 3 days, sentiment +0.14
-- Filings (7 days): none
-- Insiders (7 days): 8 sale(s) ≈ $3.8M, 3 pre-planned
-- Earnings: 2027-02-09; stop 101.46 (-3.4%, 2×ATR)
+- Momentum (to last week): 1m +7.8%, 3m +24.7%, 6m +32.4% (beats 94% of stocks)
+- 3-month return vs QQQ: +45.9%
+- Volatility 38%/yr (normal)
+- Trades $368M/day
+- News: 43 headlines in 3 days, sentiment +0.08
+- Filings (7 days): [8-K 2026-12-07 items 5.02,9.01](https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/)
+- Insiders (7 days): no open-market buys or sells
+- Earnings: 2027-02-05; stop 357.95 (-4.4%, 2×ATR)
 - Top headlines:
-  - [Edwards Lifesciences (NYSE:EW) SVP Sells 189 Shares of Stock](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTE2eTFPRTlMTXVER0ZpYTBYZnVPeFBWNG5faGl3LXlnU3BXMmR0WFd0cTVOSHFaX290VEVuQzBrYjZNUGNRRnZXekxRN1F2dGQ1ZmVXMWsxNU56MGxLbzN5VVpBUlFRUGdJLWxTVndZaTR3X2d1VXR1SXlwVW1pZ2J5bEprdFFUdVFHSHl4Tm9YSmFHQW1LMVppLTBhSFdObEgxeFRSMFlZcnEzMnREVkszRmNqYUNHMjRLag?oc=5) (MarketBeat, 2026-12-10)
-  - [Insider Selling: Edwards Lifesciences (NYSE:EW) VP Sells $66,233.00 in Stock](https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXFMR0xSRXJ1eVljUjhuNlExNWY0WEJma0lMeVF0NEJ4M0ZuNGFFam9nRXpfc2hBdExsTm5EbjBTdlV4QXZZQU5iZEMzLWQtTVlHZkp4VG1jd3N2bWZqRk5sRFFsSm45Vm1OY2xpVDNFaHk1NzdSWmtvamx4NWdueEYxWmstTUhUbUZMckpGaTNaTXR6anRNU0plcGFKTVZPSnMzX1lzbzJ5Y2dRbGotcmJNOEx2a1V0REtBTFlYVVgxWnRPRjZ0ZzV3ZTE?oc=5) (MarketBeat, 2026-12-10)
-  - [At an average of $107.43 per share, Edwards Lifesciences (EW) corporate VP Chopra sold 5,000 shares.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHdsOXhYZ1RURGNCaW1DQXVIaDBGUlB0enRwUVFuMjFVa3NmYlNUa2RndGFkUmVYT0ZES3ItVVhKT3NFMXhGSzRsRmFFZ050ZnJMWE9MLWt1QlV0QkdWOFN0NmRnM1V5clRuRTNiUVl1QkhMMnpFN2RKTERpN09EaW1mXzFicHVGWFJVaUtQVE1QZFFlV2h0eVRBdnRjWW5nMk1scjdLdTJCTTdaNG1WM0lQdUJmZ2Za?oc=5) (Stock Titan, 2026-12-08)
+  - [Largest implied fee rate increases among stocks per Cboe Hanweck Borrow Intensity](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMU5VQ3hUbWthNFBsOW5ZeTNmSDRCVlNRT08wMHdBektXM3RQWHNCeGNxUkJ2Wk01ZHY0cmwtRllOTUw5ZDJ4amwtS3k4TFhfZ2dROVJrNnNPTVdQdEVYUFdFV01Yb211cWI4RW84Y2NoUkk5OFNPQXhDeWVLcDZPT1YtQTFWNzRLVExVMk8tTUhPQnpKRFRNd0NmZkhaYTBQTVBaQm8yTklOcHdNTlhzTnk2TmZKbEZaS1QyNTBQNjY4VmZ1UF94empubEY2RHc?oc=5) (TipRanks, 2026-12-11)
+  - [Principal Growth ETF - USD: Performance & Quotes, PGRW Stock Price on CBOE Exchange](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHRpMlJCZUJjWVNLYVFXdVJXSm1IeHgxS2Rodzh0dG9Qdmk2MlBfel9GWTZ1SkxXb29EdHBhRDA4SXh6S2QwWmNMTmdjQ3ZOeWV4VVNJb216aHp0MGV1VXZYMW84QWFqaXFsSElJdERURG9pdVllMzJmVlEzMFFDWDNGRXpyTkxCUUFF?oc=5) (www.marketscreener.com, 2026-12-11)
+  - [Nasdaq to launch tokenized stock venue in 2027 as Cboe joins the race](https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3RtR09mQmxGTXg4emdDNU5qdGNpTzBqbU40YUp6M05aQ2premZmbk9fZUlNZVV2M1hpMFE1SFdmUzJPdjJiSDdOMWlHd0xjelBMN0xRcGc2akdOQTNtVEdQUEpBMXRfWGpobWdTOERmMExNT1RzT1Z1RlRETGZySXR4bGNCanV3aG1RcmRPNEhhc0FjRWV3SkVFUmVpOTFSZkd5V19n?oc=5) (Dealroom, 2026-12-11)
+
+### 11. ULTA — Ulta Beauty (final 81)
+**Why now:** Strong trend: 6-month +44%, 3-month vs QQQ +28%
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m +2.0%, 3m +19.5%, 6m +44.3% (beats 87% of stocks)
+- 3-month return vs QQQ: +28.4%
+- Volatility 32%/yr (normal)
+- Trades $378M/day
+- News: 28 headlines in 3 days, sentiment +0.64
+- Filings (7 days): none
+- Insiders (7 days): 6 sale(s) ≈ $8.0M
+- Earnings: 2027-03-11; stop 602.96 (-5.3%, 2×ATR)
+- Top headlines:
+  - [ULTA Beauty stock rating reiterated by Piper Sandler at $720 target after CEO meetings](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPejBJS1ZSc05DOVR5MWNjVWNLNElPcFdLXzh5NFE1V0xOZ0xEdUlpUXM5Rzg1Z19fd3NYcm1aQWd3MW1FNjNBbHNJcFU3dTU3Y2pmTC1QWGNKLUpMRGlwMFNhbENRVlhKaXBfVUJlLWVRTzhqNldNQmlUVmpJNkRqUUJPdFFJOVdVTUp6SU1mdTI0ZmNFNGJpYUczZEF6V0x0ZlNpdGtPcFJTR0NjN055bGJxN2lWal9XcG5meHBBbGxpZ1g5UzJia2xhZHhrSERMQlZLMG1oM3AyWFN3VjlN?oc=5) (Investing.com India, 2026-12-11)
+  - [Piper Sandler Reiterates Overweight Rating on ULTA Beauty (ULTA)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTi00U2ZoeXlGRVJaOUpkNUhDd2UxSVNpYm15ZDJOOExHejN4WnZ2cUtkUlpnQ1oyZVBHLW5TV0xRY0UxZ09yRzJsRWFVRjNBWFcwdnFseTJLSkZzRm9rNUdhWUxJb3NXa3oxU1VWc1BXelM1ZURBajNsbHVmeVN3cEV6RGxhTE5WSTQ3dUNHeGpZVU5DV3IwZURKUHRCQlZlcHJ5WFV1QncybWdSd2xmOGlhMjZhcEFsemdISmgxQkhXRVpVQTB0Qg?oc=5) (StreetInsider, 2026-12-11)
+  - [Piper Sandler Maintains Ulta Beauty(ULTA.US) With Buy Rating, Maintains Target Price $720](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcU5tTXpuTWt1SnBOTjVfRFdsTHZTQVBBLXBoT05zTFdEYUUtZi01NVpqR09EMzhZd054dDZIMkZlQ0FtcG13bTRjM2g3X25vV1NEallCS0NpY0tocnZ2UHZ0eV9jaXpEWVNQd2FtaXEybzgyZ3VVSHpHT203UFRZR3I4Qno3U2FVU2FabDRGMHRNeUVZVHhMUTRqcjFkWG16MzFQbzRleWQ4ZUVjMzhDdVJn?oc=5) (Moomoo, 2026-12-11)
+
+### 12. V — Visa Inc. (final 81)
+**Why now:** News: beat
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m -1.1%, 3m +15.1%, 6m +33.7% (beats 75% of stocks)
+- 3-month return vs QQQ: +26.8%
+- Volatility 23%/yr (unusually high/low)
+- Trades $2,713M/day
+- News: 15 headlines in 3 days, sentiment +0.14, flags: beat
+- Filings (7 days): none
+- Insiders (7 days): 4 sale(s) ≈ $11.1M, 4 pre-planned
+- Earnings: 2027-01-26; stop 417.15 (-2.9%, 2×ATR)
+- Top headlines:
+  - [Learn Why The Bull Case For Visa Stock Could Change Following Earnings Beat](https://news.google.com/rss/articles/CBMizAFBVV95cUxOcEtZdDFSRkUwaE1nT2JnelVrVUFxV3FuTVZ6WWtxR2czYjlZbEtyekVRTUdkRFNFQndxaWdDVDNiOUNNa0o3SUFpRndHak9hVHZiWGlJRFB5MEZDZDJQT29laENPam9aZVZ6amo5YVlqaFlmQkRFcHh4Y2dfM3I2bnNvNDZ1RlZBWkt1SVZjOG1Rc2lFekVvQWxlcm9PcmZUcGpGVTRnWVNoSkJTaF8zcVNjOTJMNFVYMkw0MXE5NGdzdDUzQ2RYaXpJU2nSAdIBQVVfeXFMUGl6dVVUbDNxNHpuYzN4Z2NOSHR0VnNCRjU4WnBYV2lEUUdqSWtwRGRUZVN4dEx6Unlzb0QxUjZ6X0F1TXV0THVXcE1hQjAtSW1mWkZjc0dKVzByVHVjM1JRdlB0akYtMzktdHZEWFp0TEdUVUVpRzNwaW1SNV9oTkVtM2VrUGdDSml5YjZnMlpUTXZmNF9leXJ1Qm40WEtMd3pYNXhOT2N0N0VPNEY4RldUOVJHMlgwb1U0RW9iRzZSSU5NUGtVUmJpYVdpQTg0My13?oc=5) (Simply Wall St, 2026-12-11)
+  - [Bank of America Raises Its Visa Target to $500. Is It Still Too Low?](https://www.tikr.com/blog/bank-of-america-raises-its-visa-target-to-500-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261211-fjghm8x4) (TIKR, 2026-12-11)
+  - [Visa, Top Picks For 2027 With Upside To 56% — And What We Think](https://www.investors.com/news/visa-stock-financial-top-picks-2027-affirm-block-cof-bofa/?src=A00220&yptr=yahoo) (Investor's Business Daily, 2026-12-11)
+
+### 13. LMT — Lockheed Martin (final 80)
+**Why now:** Strong trend: 6-month +21%, 3-month vs QQQ +28%
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m +6.0%, 3m +20.1%, 6m +21.2% (beats 87% of stocks)
+- 3-month return vs QQQ: +28.3%
+- Volatility 33%/yr (normal)
+- Trades $659M/day
+- News: 28 headlines in 3 days, sentiment +0.13, flags: acquisition
+- Filings (7 days): none
+- Insiders (7 days): no open-market buys or sells
+- Earnings: 2027-01-26; stop 590.45 (-3.3%, 2×ATR)
+- Top headlines:
+  - [Lockheed Martin (LMT) executive Cahill acquired 100 shares](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUU4c0g2S3c0TlBpTzB0THM4cnJjbFRCeDliZElrS2tEWkh3X0pmbWNSV04tTzM4RENYWkxsZ25iZ0RNWVFNS3F0dW1MSnVEazY4M1FKWEM0UENfeUROQ2VIOTIySkxGLUJjY1BVd3Izd3d0dlgwdURLTm5PVVpRZWR1MjVFeUNUdy1XTEFJU21mU1FCMk5kcVAxbTlSTWZhbUEycGhvb256NkkwUlE?oc=5) (Quantisnow, 2026-12-09)
+  - [Military Ground Robots Market Forecast to Grow from $4.44 Billion (2026) to $6.63 Billion by 2030, Profiling General Dynamics, Lockheed Martin, BAE Systems, Rheinmetall & 20 Other Key Players](https://finance.yahoo.com/technology/articles/military-ground-robots-market-forecast-143400349.html?.tsrc=rss) (Yahoo Finance, 2026-12-11)
+  - [Lockheed Martin Corporation (LMT) is Attracting Investor Attention: Here is What You Should Know](https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-corporation-lmt-attracting-130003082.html) (Zacks, 2026-12-11)
+
+### 14. EW — Edwards Lifesciences (final 80)
+**Why now:** Strong trend: 6-month +25%, 3-month vs QQQ +37%
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m +8.4%, 3m +19.8%, 6m +25.3% (beats 90% of stocks)
+- 3-month return vs QQQ: +36.9%
+- Volatility 24%/yr (normal)
+- Trades $397M/day
+- News: 5 headlines in 3 days, sentiment +0.12
+- Filings (7 days): none
+- Insiders (7 days): 9 sale(s) ≈ $6.8M, 3 pre-planned
+- Earnings: 2027-02-09; stop 102.40 (-3.2%, 2×ATR)
+- Top headlines:
+  - [Edwards Lifesciences Corp (EW) Stock Price and Data](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qLUQ2Zm84N2dBZWx4cWJiZXZZWFNuMEtyV3ptQ3FMY0J1bjJvS3JHWVdmaGU2SWtVUndieThZWG5rRnlCd2ZiV2NRY29yd1FqZE9zUzczS3ZLQTFVSVZvaV9ta2pyZw?oc=5) (Business Insider, 2026-12-11)
+  - [Edwards Lifesciences (NYSE:EW) VP Sells $3,027,270.00 in Stock](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDJMaW50cm0wQ3RIN093U1g1T3JxY1NIS1RiM3VzamswSnJXU2pzbnpLYWZXV01wZGYtZHROOVRCY0ZudHFiYlFlREZmajFndDM2TWQ1b0txUnRuUjd2cVVtUzBLalFaSy1YZ2U0MUdDdjdaSUt3djdVX3d4UzhDWDRCVXBKWE8xb3dpbEloZ3EydkNkUVh0MXIwejE5a2F2b0IwV2Q5bUlPbWJiWi1LdEZFaVVJZ1hlQWc?oc=5) (MarketBeat, 2026-12-11)
+  - [Edwards Lifesciences Corporate VP Bobo Sells 28,500 Shares](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGVzeUpWS3lrMUw5Zld2d3ZySkRPTGxkVHNETkpCaTltdVdPam55ZENWUHEyZUtmSW1pa0pDczlISi1fR3Uyd3lVRTJ5cGxRWU9WMUVqREQwR0phU2djOXBqSmlzc0tNeS1pX2lHWWJ3VmhSZERCYkkzYUFmME9IMi1hOWN1X2N1OG01cFU0cjRQRDZmMzV3UWFiNkVOZktlRTg5VDNNSVpSXzZUaW5SNVcxZkE4VkZ2?oc=5) (StockTitan, 2026-12-11)
+
+### 15. MRNA — Moderna (final 79)
+**Why now:** Strong trend: 6-month +434%, 3-month vs QQQ +77%
+
+Price reasons:
+- Trend: above 50-day, above 200-day, 50-day above 200-day
+- Momentum (to last week): 1m -2.0%, 3m +74.1%, 6m +434.0% (beats 81% of stocks)
+- 3-month return vs QQQ: +77.3%
+- Volatility 89%/yr (unusually high/low)
+- Trades $2,066M/day
+- News: 17 headlines in 3 days, sentiment +0.05
+- Filings (7 days): none
+- Insiders (7 days): 13 sale(s) ≈ $220.2M, 13 pre-planned
+- Earnings: 2027-02-12; stop 209.57 (-10.9%, 2×ATR)
+- Top headlines:
+  - [Moderna’s Potential $1B Flu Vaccine Gets Regulatory Recommendation For EU Approval](https://stocktwits.com/news-articles/markets/equity/moderna-s-potential-1-b-flu-vaccine-gets-regulatory-recommendation-for-eu-approval/cN580ezR9ys) (Stocktwits, 2026-12-11)
+  - [Moderna announces EU marketing authorization recommendation for mFLUSIVA: Will MRNA hold $235.5 support?](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEYzQzVHTXIyOGZJSmhJc0ZUVXYzZ1JjTmpmUnNWcThIblFKaFhFNHBZN1NsOE9uYjRfS3FwdG8zOThwaDlHWERiNVpwaUVTZ2ExVlZoUmdPbFZJTUhReTZEdGg0NnljMVUwdUd3OTRqeDhyVjdjVW02LUdjak92U2VaV01nT1lpbWYwdnV3?oc=5) (Traders Union, 2026-12-11)
+  - [European Medicines Agency's Committee for Medicinal Products for Human Use Adopts Positive Opinion Recommending Marketing Authorization of mFLUSIVA, Moderna's mRNA Seasonal Influenza Vaccine](https://finance.yahoo.com/healthcare/articles/european-medicines-agencys-committee-medicinal-153500705.html?.tsrc=rss) (Yahoo Finance, 2026-12-11)
 
 ## COLD list (15 weakest names)
 
 | # | Ticker | Name | Sector | Price | Final | Price | News | Reasons |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SKYD | Skydance | Communication Services | 6.93 | 15 | 4 | 55 | Falling trend: below its 50- and 200-day (6-month -40%); 3-month return -26% vs QQQ; Volume 2.4× normal |
-| 2 | JBL | Jabil | Information Technology | 231.06 | 17 | 5 | 67 | Falling trend: below its 50- and 200-day (6-month -31%); 3-month return -18% vs QQQ |
-| 3 | FIS | Fidelity National Information Services | Financials | 23.32 | 18 | 9 | 39 | Falling trend: below its 50- and 200-day (6-month -36%); 3-month return -31% vs QQQ; News flags: downgrade, guidance cut; New 52-week low |
-| 4 | APTV | Aptiv | Consumer Discretionary | 35.87 | 19 | 11 | 47 | Falling trend: below its 50- and 200-day (6-month -48%); 3-month return -11% vs QQQ; Negative news tone (sentiment -0.13 over 5 headlines) |
-| 5 | FLEX | Flex Ltd. | Information Technology | 66.63 | 20 | 11 | 50 | Falling trend: below its 50- and 200-day (6-month -50%); 3-month return -35% vs QQQ |
-| 6 | ARE | Alexandria Real Estate Equities | Real Estate | 37.45 | 20 | 11 | 52 | Falling trend: below its 50- and 200-day (6-month -24%); 3-month return -16% vs QQQ; New 52-week low |
-| 7 | ALB | Albemarle Corporation | Materials | 78.16 | 20 | 12 | 44 | Falling trend: below its 50- and 200-day (6-month -48%); 3-month return -25% vs QQQ; News flags: lawsuit |
-| 8 | TPL | Texas Pacific Land Corporation | Energy | 267.78 | 20 | 10 | 50 | Falling trend: below its 50- and 200-day (6-month -32%); 3-month return -18% vs QQQ |
-| 9 | FICO | Fair Isaac | Information Technology | 624.11 | 22 | 13 | 51 | Falling trend: below its 50- and 200-day (6-month -43%); 3-month return -29% vs QQQ; Insider selling: 2 unplanned sale(s) this week |
-| 10 | MTB | M&T Bank | Financials | 195.01 | 23 | 15 | 51 | Falling trend: below its 50- and 200-day (6-month -5%); 3-month return -7% vs QQQ |
-| 11 | BG | Bunge Global | Consumer Staples | 90.21 | 23 | 13 | 52 | Falling trend: below its 50- and 200-day (6-month -27%); 3-month return -16% vs QQQ |
-| 12 | DVA | DaVita | Health Care | 160.49 | 24 | 16 | 53 | Falling trend: below its 50- and 200-day (6-month -15%); 3-month return -0% vs QQQ |
-| 13 | FSLR | First Solar | Information Technology | 140.74 | 25 | 16 | 53 | Falling trend: below its 50- and 200-day (6-month -51%); 3-month return -24% vs QQQ |
-| 14 | ARM | Arm Holdings | Information Technology | 152.12 | 25 | 17 | 52 | Falling trend: below its 50- and 200-day (6-month -54%); 3-month return -35% vs QQQ |
-| 15 | RDDT | Reddit | Communication Services | 93.52 | 26 | 17 | 53 | Falling trend: below its 50- and 200-day (6-month -47%); 3-month return -33% vs QQQ |
+| 1 | SKYD | Skydance | Communication Services | 7.06 | 16 | 3 | 64 | Falling trend: below its 50- and 200-day (6-month -37%); 3-month return -28% vs QQQ |
+| 2 | JBL | Jabil | Information Technology | 233.01 | 18 | 6 | 62 | Falling trend: below its 50- and 200-day (6-month -30%); 3-month return -14% vs QQQ |
+| 3 | ARE | Alexandria Real Estate Equities | Real Estate | 37.63 | 19 | 10 | 50 | Falling trend: below its 50- and 200-day (6-month -21%); 3-month return -19% vs QQQ |
+| 4 | FIS | Fidelity National Information Services | Financials | 22.91 | 19 | 10 | 43 | Falling trend: below its 50- and 200-day (6-month -34%); 3-month return -34% vs QQQ; News flags: downgrade, guidance cut; New 52-week low |
+| 5 | ALB | Albemarle Corporation | Materials | 78.61 | 19 | 10 | 46 | Falling trend: below its 50- and 200-day (6-month -45%); 3-month return -24% vs QQQ; News flags: lawsuit |
+| 6 | APTV | Aptiv | Consumer Discretionary | 36.34 | 19 | 11 | 51 | Falling trend: below its 50- and 200-day (6-month -45%); 3-month return -10% vs QQQ |
+| 7 | DVA | DaVita | Health Care | 160.51 | 22 | 14 | 50 | Falling trend: below its 50- and 200-day (6-month -14%); 3-month return -6% vs QQQ |
+| 8 | MTB | M&T Bank | Financials | 190.81 | 23 | 14 | 50 | Falling trend: below its 50- and 200-day (6-month -6%); 3-month return -11% vs QQQ; New 52-week low |
+| 9 | FICO | Fair Isaac | Information Technology | 611.59 | 23 | 13 | 52 | Falling trend: below its 50- and 200-day (6-month -43%); 3-month return -32% vs QQQ |
+| 10 | FLEX | Flex Ltd. | Information Technology | 70.91 | 23 | 14 | 61 | Falling trend: below its 50- and 200-day (6-month -51%); 3-month return -28% vs QQQ |
+| 11 | BG | Bunge Global | Consumer Staples | 87.86 | 23 | 12 | 58 | Falling trend: below its 50- and 200-day (6-month -27%); 3-month return -19% vs QQQ |
+| 12 | TPL | Texas Pacific Land Corporation | Energy | 254.99 | 23 | 14 | 50 | Falling trend: below its 50- and 200-day (6-month -28%); 3-month return -23% vs QQQ |
+| 13 | FSLR | First Solar | Information Technology | 144.56 | 24 | 16 | 50 | Falling trend: below its 50- and 200-day (6-month -46%); 3-month return -23% vs QQQ |
+| 14 | RDDT | Reddit | Communication Services | 94.78 | 24 | 14 | 57 | Falling trend: below its 50- and 200-day (6-month -44%); 3-month return -35% vs QQQ |
+| 15 | ADM | Archer Daniels Midland | Consumer Staples | 61.86 | 26 | 17 | 60 | Falling trend: below its 50- and 200-day (6-month -17%); 3-month return -20% vs QQQ |
 
 **SKYD** headlines:
-- [How Skydance Stock Dodged Today’s Market Selloff](https://news.google.com/rss/articles/CBMihAFBVV95cUxOODI2SGlWT2ZraXhwNDlyX0w0TEdBYU44LUlQcnBhcjEzeTNFNmZGdGVsTUF1emFjY2hWZmlpMjR2VmVzZTg5cVNDdW53NFJ1NHE4SW01aUx6ZGEwQVk5WlQwdTBuMWRvZmhMQmp1MGcwd1R6V0o1a0t3U1l5dGtEeE5OVEo?oc=5) (Barron's, 2026-12-10)
-- [Skydance Stock (NYSE:SKYD) Jumps Nearly 8% as Integrated Media’s CEO Has a Big Idea for It](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaG5yUGN0S2Z6YmpHT2FVeWc1N0t2eWx1LTlYcmpBcDRlUDJWV25OckM0SDNFUmdQQ25lOWVxVncyTWhSRUVfUV8yZC1lb3lrN091U0VITDNSNDBXa1BwZlpELTY2WTRGUXpkRDBmTGJxWDNBWDVMYm5TSWdIQUhHS3dnVGZhdWJTRWVkb0NtN2F0YUQ3QzB1LS1TdWF0M2t1cmt1Yll3NndaUjNYZWlubk5lbGJQZw?oc=5) (TipRanks, 2026-12-10)
-- [Skydance (SKYD) Jumps 6.9% as Director Gerald Cardinale Buys Shares](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdXdoWjZpTmtaZzVNLTdGQmpRci01elJwV2lTQTk2M2Y0aHoyZGE2dDNyc3dtLVhxdDlrX0J5THdtdGxnYUowWnJpVnRsU3VWOEZQV2FtaThNbmluWEhZVlRJR0lVQ0pTRzQycEpxTDM4ZDBTRjBGTFl5UVJ2c0ZzU2gyRkxwSnhfYy1iN0RmaTNZY0ZJLXB4UHM1QVljaHVUenhvRA?oc=5) (GuruFocus, 2026-12-10)
+- [Skydance: Insider Buying Is A Sign Of Strong Upside To Come (Rating Upgrade) (NYSE:SKYD)](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXZmNzVTaW9FSFYtQXBxazNQSkVKTFc4YUNDRWxMOG00dnZCUGxHU1RoTm56NFJtUVd1am9kSHVQbjZzWXM2WTN3SjVwVlZ1SzRwWFdvVzNlaE9hdmI4ZnFjN08xRWY4a3ZRT2FyTkF6VU1qNUJPaE1PSkVfSXN2T3hlRGhOYVJWaWQwSTU0VlZZMUJMSHEwQzkxcXVjclNSYXpiVThhenY1NzlyeW9KTzBWS1Q?oc=5) (Seeking Alpha, 2026-12-11)
+- [Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying](https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/) (24/7 Wall St., 2026-12-11)
+- [S&P 500 Movers | Winners: SKYD, CPRT, AZO | Losers: CIEN, URI, AMAT](https://news.google.com/rss/articles/CBMitwFBVV95cUxOb1J0cjFYcnhHN1NyV0JydFRialNsdGdCX3lyZm1DNGtEMzlYZ25Lbl9UTVhDa24tWUlwb3Y2bVVaVm5jRm1vNV9DUTZFOFpURXI4MXJYQk43T3hFa0lLNW5VNDFCUDc1X2VHZUxBcmJUaHZINmppN1BSMDdYTUU5UVRpODF4S1lEMUYxSUgwVzhtcTFuN3VNRVh6YUJPYVJwWFh6MVF3bWNUbnVYWlhsMklOUGNUcFk?oc=5) (Trefis, 2026-12-11)
 
 **JBL** headlines:
 - [Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says](https://www.proactiveinvestors.com/companies/news/1103362/jabil-poised-to-beat-first-quarter-estimates-and-raise-2027-outlook-ubs-says-1103362.html) (Proactive, 2026-12-10)
-- [JBL: SEC Form DEFA14A filed by Jabil Inc.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RdC0xNTFyZlN4NW5uU3JKX3JIOWJLTDJTa2lTZ3NMU09iN0UtcFlhMURvT2RLMHNMYnUtcE1abmNjY1VRTXNfdU9XUGVSTVhZWjllcmhuUERFcnRpelZndEpKNE05NFRJOWMyRG5FUHVPZnFFd2tHSFFHcktBU0k?oc=5) (Quantisnow, 2026-12-10)
-- [New Analyst Forecast: $JBL Given $375 Price Target](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnJPQ0pSWnFoX19UY0VKc3RpQTVkMEdNbkdLR29BdDZVWGZoMVlCNlh4R1B1bFRURHF6WGk5OXNUZmh5dXFXbG1IcklKOS05N1llejhnUVE3R2FxTlo2QjEzRVRwQU9wSzRzWW1jQXZUY0t1SFYxaHM5RWNrTDI0dmxLY2pSSzlsMVdSTVZRU1RjbWc?oc=5) (Quiver Quantitative, 2026-12-10)
+- [Jabil Set to Report Q1 Earnings: Buy, Sell or Hold the Stock?](https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3BJTWlnRTNpWnNGTG85S1ZtVDNxT19xQnlCcWNlM3duS293WUZIRVA5bERya1RMNHFfRFMwclhDZExKMmRzSlpUR3VZSG9VOFhRSE92RW8tenpJZHNIZ3JSVmNzS1ZCOGNKdzg2MGd6SXdDSFZtSWNFM3VNalJJeFFzemtoY2RkMEdudW0xWHFpeG80cVpYQnd1dVl6T1c0bjBmYQ?oc=5) (Zacks Investment Research, 2026-12-11)
+- [Countdown to Jabil (JBL) Q1 Earnings: A Look at Estimates Beyond Revenue and EPS](https://finance.yahoo.com/markets/stocks/articles/countdown-jabil-jbl-q1-earnings-131513820.html) (Zacks, 2026-12-11)
+
+**ARE** headlines:
+- [Alexandria Real Estate Equities, Inc. to Hold Its Fourth Quarter and Year End 2026 Operating and Financial Results Conference Call and Webcast on January 26, 2027](https://finance.yahoo.com/real-estate/articles/alexandria-real-estate-equities-inc-133000254.html?.tsrc=rss) (Yahoo Finance, 2026-12-09)
 
 **FIS** headlines:
 - [Fidelity National Information Services (FIS) Following Lower 2026 Outlook Is It A Bargain Or Priced In](https://finance.yahoo.com/markets/stocks/articles/fidelity-national-information-services-fis-110933841.html) (Simply Wall St., 2026-12-10)
 - [Fidelity National Information downgraded at J.P. Morgan, Automatic Data Processing raised (FIS:NYSE)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVRJYkRhTEgyNXFNcUd1UVcyTDJmZzMyTDVwMFNNc3JjZW9WSVRtTG1KT3dGS1F2d2RpUHY1M2czR2wzcUJqM3MzTWxfTU4yVkQzaE45d0pQbkNrNWZBSmhiWTA5UTQzYUJDeXdwYThqQkFZaGY4WDR3ME4zZk9HQlhiY0dtOHM2Z3ZOVUhfUU1OdWE1bmp2eHFGVUM5Rkw1M2ZoM0xzaHFUNEpaMnVqM3EwejN3NXVTRVZkaG00eW90QQ?oc=5) (Seeking Alpha, 2026-12-09)
 - [Fidelity Nat'l Info downgraded by Analyst with a new price target](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDBZMGt4Ykt1VG82ZGkzbllycmFvc0xtdVJuc2VsYzA2SFhzekllbkhKdGFmUTdyZzh3eldOc3N0akpvWjFMYVZDcEJHckpxdWxUbzVRNmFkZU55aGVVeS1oWTZVYzZZblExVG5ZYWFtdDJVbkpLcDFwVHNqUmx2eGR4bllfbTRYd2dzajF6ZVNRNjRoRlBGZlFZRlU?oc=5) (Quantisnow, 2026-12-09)
 
-**APTV** headlines:
-- [North America Wire-to-Board EV Connectors Market Forecast to Grow from $212.2 Million (2024) to $1.04 Billion by 2031, Profiling Yazaki, TE Connectivity, Aptiv, Molex, Amphenol & 5 Other Key Players](https://finance.yahoo.com/technology/articles/north-america-wire-board-ev-165900264.html?.tsrc=rss) (Yahoo Finance, 2026-12-10)
-- [Robotic Cable Harnesses Market Forecast to Grow from $2.47 Billion (2026) to $3.59 Billion by 2030, Profiling Sumitomo Electric, Aptiv, Prysmian, TE Connectivity, Yazaki & 20 Other Key Players](https://finance.yahoo.com/technology/articles/robotic-cable-harnesses-market-forecast-145200857.html?.tsrc=rss) (Yahoo Finance, 2026-12-10)
-- [Aptiv PLC (APTV) Stock Drops Despite Market Gains: Important Facts to Note](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLUFQcFFadjVIcG9hcTZRX2oxZnRZR3REZjFNbU9abnpJbWNZTVA1aTZuTG04eXFLeDBrZEdtUXZKOXJtSE00WkdzZUhESUF4NVFBQ0hlZjBTSEpjRTNYS0p2ZHlDdlF2RlJKZ1kteU1LLVBHX1N1aGhDdDhKVUxXSWU5THIzeldNX19RTGtvRGlkb1JCbzJsbGZmS2t2UmJoYnVyYWsxRXVLdjRwblJTOEt5X0ZOTHlLc05ZbjB3cjMwc2ZLZDkzV0FpQXlGUEItUWRhWmxNcFB4ZjNVRXZpNA?oc=5) (NewsBreak: Local News & Alerts, 2026-12-10)
-
-**FLEX** headlines:
-- [Flex LNG (NYSE:FLNG) Reaches New 52-Week Low - What's Next?](https://news.google.com/rss/articles/CBMiswFBVV95cUxONmhVSVJJUm5GWGxuanl2b2RzcjVWZDJuZjAySG42MUNzU1dBaGFQclR2a010Qk5obFNiYUhMZ0pHWmN0SXhhakY4VzJDOHhRYlBxc0pYZlF2SXFFbDFRa3U5N3kyMzgyV2ptNTNIUjY1cUN2R1o2N3Q2SE1Oa0d1X1plY1F6dVAyMkNlLU5mTWI5NWZ5dXNQUkJQaHlPMTlOTUVKTW1NV1NaVFAtcGxZLVo4VQ?oc=5) (MarketBeat, 2026-12-10)
-- [Flex LNG stock hits 52-week low at 22.46 USD](https://news.google.com/rss/articles/CBMioAFBVV95cUxONDBfWldQMVQybldxd2NmT25oZno1Rm0xVFBvLS1JX3FZZFRwQlp4bU9VdVFEVVBXQmdkcGF6ZTdxRGJqODQycXVFNmg4WnJGNVFlWVQwc1ZFVTdoUWNFQXBoVlhHZ21DTjJEQkRlV3hpNUV1Nmk1SlZBMVk0Q2ViNWxOYUxTRkpGNnFpODZCVkNyLURLdVFqcHhDMXgxbVI0?oc=5) (Investing.com, 2026-12-10)
-- [Flex Ltd. (FLEX) Stock Chart](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TTkEzSTgtN3dDSllWWXBkWUJtN2lNaGQwdGZrV0ZUa2p5elE5MGYyQVlqYU9TaTQxMzdOZmlsOWdNTXotQnNxMkMxc3d1YW1E?oc=5) (StockTitan, 2026-12-10)
-
-**ARE** headlines:
-- [Alexandria Venture Investments Reinforces Commitment to Ensuring U.S. Leadership in Biomedical Innovation Through Its Longstanding Strategic Relationship with the Reagan-Udall Foundation for the FDA](https://finance.yahoo.com/healthcare/articles/alexandria-venture-investments-reinforces-commitment-130000978.html?.tsrc=rss) (Yahoo Finance, 2026-12-08)
-- [Alexandria Real Estate Equities, Inc. to Hold Its Fourth Quarter and Year End 2026 Operating and Financial Results Conference Call and Webcast on January 26, 2027](https://finance.yahoo.com/real-estate/articles/alexandria-real-estate-equities-inc-133000254.html?.tsrc=rss) (Yahoo Finance, 2026-12-09)
-- [Alexandria Stock Fell 11% in a Week. These 3 High-Yield REITs Are Showing Warning Signs](https://247wallst.com/investing/2026/12/08/alexandria-stock-fell-11-in-a-week-these-3-high-yield-reits-are-showing-warning-signs/) (24/7 Wall St., 2026-12-08)
-
 **ALB** headlines:
 - [Albemarle Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Albemarle (ALB)](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbURobUVibU1HTU1fUnBhZUdLWGVNUGs5SGhRLUtkNjFfbW1RY0ZBZEphVExtejZObGdHTlBaNXN6bGJvQ2I0RkZleHhBV19QLVp2ZHdDRkNxVzhWM04xbV8temxwbFZ4R3dJQngtSDczUzNWZzFhSU5lbnBaX29YTnZSekthdGk0V2NWNmVsQ1FjbHAzTUhsZW9tNGJKWWVqSmY0UnhfSFZhQXlnUEJnNXVHMkVPNFRBdmdQZmxxVlVJYW50VEZUcjVEVUY1UFpMcWcyRHhXWDgzTkhyTnNPLTVpOWpoUHM4MDd4d0NPWDY?oc=5) (PR Newswire, 2026-12-09)
-- [Project Vault Puts Albemarle Stock And Critical Minerals Shares In Focus](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjU0X0RxVVUybkFDYS0xbWNxcnMzUXh4SlhOTUhlYnV3VkJtbVlqa2hkeGN0dFJ6WmxIZXBkS0ZvbWdMUFkxR1hCSDhpSk92NHBBeUxsR3BUQ0k2VnlHalJvZUZtUnNqbUVDMFgxNXBkSi1jY0ZXUUFkZllnOVdvRlJrTnNwR1V5WWVwc1lxVDJObkpySFl1TGVha2xhamE1MEwzYUFzRlFrbEZqY1NJblRhQTRMWV9qaHRaNDhLVzR6QW1I0gHKAUFVX3lxTE13bWNRcWZaQjVkbGRmdDZhSVlmcHFKNExKT3h0R29XYlc3RS1sa2x1Y1dtOHZjX1RaVzVweG9Ya1IxbG5ZSXN3ZUwzVEduVDc3UUNEa2VwSUl2VTdWYjB4MERsV25GblFLaHlPcnAxQU9xVHlMNVFibTFGMHJiY2xCdzhOOGZSVkpXaTZPMW81c1ZLdFNRR1oyWm1vcUR1U3VqZGdtcVFrdHN5QXBlYk9xd2kxVGNEQ3VodUhaNmNoSGptblp1RTRRYXc?oc=5) (Simply Wall St, 2026-12-10)
-- [Holding Albemarle Stock? Plan On A Long Wait](https://www.trefis.com/stock/alb/articles/633761/holding-albemarle-stock-plan-on-a-long-wait/2026-12-10) (Trefis, 2026-12-10)
+- [Albemarle Officer Cynthia Lima Proposes Sale of 1,369 Shares | ALB SEC Filing - Form 144](https://news.google.com/rss/articles/CBMilAFBVV95cUxORzBlTXVKTDR0a0RGTEFVb2V1MGpiT2MyUVVQZ2NFQXcyN2o1WFZkNWtraDZ4YTNoV05RYU9OY1AtdGFKNG5rNGxHUUJYZHlFWTZhX0FEQklkZUJwVF9NSFVLR3RoWlh6cmZCUGhRUHk3d25FNHR1UGhFWWJaRnNtS0k4VW5ZVXNQNWFxaWllOXN2eThN?oc=5) (StockTitan, 2026-12-11)
+- [Should You Keep Waiting For Albemarle Stock To Come Back?](https://www.trefis.com/stock/alb/articles/634393/should-you-keep-waiting-for-albemarle-stock-to-come-back/2026-12-11) (Trefis, 2026-12-11)
+
+**APTV** headlines:
+- [Asia-Pacific Wire-to-Board EV Connectors Market Forecast to Grow from $440.1 Million (2024) to $2.46 Billion by 2031, Profiling Yazaki, Sumitomo Electric, TE Connectivity, Molex, Aptiv & 5 Other Key Players](https://finance.yahoo.com/energy/articles/asia-pacific-wire-board-ev-165000179.html?.tsrc=rss) (Yahoo Finance, 2026-12-11)
+- [North America Wire-to-Board EV Connectors Market Forecast to Grow from $212.2 Million (2024) to $1.04 Billion by 2031, Profiling Yazaki, TE Connectivity, Aptiv, Molex, Amphenol & 5 Other Key Players](https://finance.yahoo.com/technology/articles/north-america-wire-board-ev-165900264.html?.tsrc=rss) (Yahoo Finance, 2026-12-10)
+- [Robotic Cable Harnesses Market Forecast to Grow from $2.47 Billion (2026) to $3.59 Billion by 2030, Profiling Sumitomo Electric, Aptiv, Prysmian, TE Connectivity, Yazaki & 20 Other Key Players](https://finance.yahoo.com/technology/articles/robotic-cable-harnesses-market-forecast-145200857.html?.tsrc=rss) (Yahoo Finance, 2026-12-10)
+
+**DVA** headlines:
+- [Price-Driven Insight from (DVA) for Rule-Based Strategy](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnNFdks5RS05anM0VzNtc0hkS01DSFlFWDN4QXl0V0d3R0twWEZ5Q3R1UjBrMzN6czc2WlctdktGT3RfOEVoUVZtNXlPX3duMDZlU1dSaGpocGthNHF3RXNoR1BzMFdKUXNaS09HQTVBZGRpdlNlWVd6MVVPd3BBRm8tUm0xVzVwVXl0ZmpmSmQ0cE1MUElWekFYbWJ2ek5IMzJyckFtdGF0aHFtZjRNQ3hYTjhQbndSVk1mc2t5YnlzbWUtWlZHMVNkdjdTN0E?oc=5) (Stock Traders Daily, 2026-12-10)
+
+**MTB** headlines:
+- [M&T Bank (NYSE:MTB) Sets New 12-Month Low - Here's What Happened](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZF9MNnBXN0R0aC1JbGtMTW1fSVgydTM5Njc2dGd6V1ZuR1o1ME5Eb2FnMUZxVkpCblc3c2gzWHBqcmk2ZjNmcEdCTENPT3VLcUFXLVVDSTk5MC16TnJ6bHpHVGI1WW5RdW9OeHpxOXJwQl9LblN0RFhySHlBMDlJRDA1WGdsZldfZFNYSDNOYXpGSDdlWjY3ME4waXRLUlJ5YnZ1dmMyRmV0bTVRM2FsQXBDMTZjeUtNZlE?oc=5) (MarketBeat, 2026-12-11)
+- [M&T Bank Corp stock hits 52-week low at 193.58 USD](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEE2WWJVbV9LZ3lvSXRydTBpQ1JhLW5OeWlTY1drNDlrcWtlU0s5M0s2RjZNS2pLdXFDcGU0c1hkaDJvWmVZS2xZQmhOV1FoeGU3Wk9Xd0EyTUpIaS0zUmtOQzVUYW9QUl82SG9lUzVaRTJDSXF5aGNqcGxfVU9GUUhDWXdRUVRwbkZkZ3E0YnJoR0ktNnp6ZmZ1cTRIYjlvSlAxSDN1Q0Z1UUdr?oc=5) (Investing.com UK, 2026-12-11)
+- [M&T Bank Increases Prime Rate](https://news.google.com/rss/articles/CBMidkFVX3lxTE1STGtQQWd5MTVGUEM1dTk5MjhiZDBMdjUxVHA1UUZtOXlIZ1lKTWhublJkSjhmb0tlaE9FMFZhWUxiVldXM01Bb2pwZGFsZ2VxbzV4SnhGbGFwQ1Y3eURza2JWLWItSUhYMU5xQ21ybG9xcVJqZnc?oc=5) (Quantisnow, 2026-12-09)
+
+**FICO** headlines:
+- [Should You Wait Before Buying FICO Stock?](https://www.trefis.com/stock/fico/articles/634121/should-you-wait-before-buying-fico-stock/2026-12-11) (Trefis, 2026-12-11)
+- [Fair Isaac Stock: Is FICO Underperforming the Technology Sector?](https://www.barchart.com/story/news/9240733/fair-isaac-stock-is-fico-underperforming-the-technology-sector) (Barchart, 2026-12-11)
+- [9 Red Days In A Row: Fair Isaac Stock Is Down 12%](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnNzUE9kTldYaFFUQU5yajlIUXhBT0w2bXJOLUR2bGtQZGoxQjZYb09mV1pBRVQ3bURRejdFNFdQd3NVd1QyOEpBMVg1OHZldGVZN2lHSlEwblZ6Sjc5bG5VMDJTdmd5YzR1NXZuVWcySkw3SGNjZ0J3Nll2bmNjdGdfYjk1ZUQyV21WdjZEUXpQQ0Z0TWNzY2piTVlSQ0V2WndWZ3MtRUVKQlNX?oc=5) (Trefis, 2026-12-11)
+
+**FLEX** headlines:
+- [Flex stock: Axiom spin-off approved for January 4 distribution](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU21RT1VIVWhPU2VJVUdValFoc0dhYXZEazk4TnVlSmc2bzl2M1lfWUxDU2NOWjEwRmtBcW5GSmJhWW1UTURnaFZwV0d0UGJrd3ZSdG01eVNfelVsNHJjNXdhbE5hZkgxdnFSZENwUzhyaUE4VnJNSXRxQzVRaDNVbUtlUmI3bEhOMEpfb3RxRm9TUldKWXRXQWJ3U05EQ0VwNDVFRDFyQ2ZjcGt4eXFFZ0xfOXdlaTBqTVRTRmRVc0d5QQ?oc=5) (ad-hoc-news.de, 2026-12-11)
+- [Axiom Solutions International to be spun off from Flex, Nasdaq trading set for January](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVnJfcUE0S2xFcFgxamJ4QVNQcDlmLW82US1lREZvcW9fa3NyQUVWYVMxSGFXa0JTQUl0Mk43X3VMaE5BT000d3B5X1ItTDF5M09vSTk2Q3RUX0xNUG93bmowZzZKRUxOUk51cVN6NUllY0dEMjNIU1RDNE56SVN1ZU5tZW52ZWpQMzJrS3JGRGRhd0FBTklYS3kzRjhYUnVLMlFndFBUMmU0YnIzUXZXZGJPRDNDYVpzbnlOMEJTLWFTWUIyRVU0aHg5ZzBQMjh1QWJZMHJmMV9wRUVLaVpN?oc=5) (Investing.com Canada, 2026-12-11)
+- [Flex (NASDAQ:FLEX) Quoted 4.57% Higher Today: How Do Guidance and Axiom Fit In?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmFqYVZYTU5pZVBza1hMaGNxN0VxLWRKQWctSkhLamFpUnhxb1JJU29pb2QyR2JQd0I5TENQZ0ttdzBQXzJUOE5Qc1RFa2JYVTFubnRGb0hIamlyODEwTHgwRENYZl9SU1Y0cldWRkRTekVHVi1xcHNzV0VJZTRtemdsY25oVzlkQ3NGVXNDUzN5N3k2NmpOUko5ellucElVUzJJaUxRSXVmaVE?oc=5) (kalkine.ca, 2026-12-11)
+
+**BG** headlines:
+- [Bunge Global S.A. stock outperforms competitors on strong trading day](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEw2VXJ2MFdvV3R0cWNpMjNLTmM5dE81QWxqaUJWaGJqWlNVcUtuNlhXU1ppQVgwdC1jTTVYVHlyZlpBWE1mZkxKeGZyazMyaWVRby1Fc3kzQ25ITTJoYld3S3I2TDdhVWc0aktSOFJCY2tDS3ZzazhReTRTQVByeURJVjliX1VpSm11QWtaR0RrV0g5cW8wb0lHS0FmOEdQWl84ZHhaelNfMGRHRXItNFJDV3ViMnVmSVNtWm5MamZGY29lYzl1OGZXcDhnbndiNW5DdkNMNld3YjVBa1RB?oc=5) (MarketWatch, 2026-12-10)
+- [Bunge Global (NYSE:BG) Builds Supply Chain Transparency With Latest Expansion](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjZmTXN5WU1XdjhkdXFZUy1rS2t6NkI5dVNkdmpiNXdDVzdSbTFKdmlKTTlHVEpacnpIQUtsYVV2WHFoek5YOVoxZk9XVW1pSWRRU3Awbk1Sb21ES05GdXFtdVNmY2pEdFNxSWRvZlhrTVc2Z2NHVG4yb1poSUNHYkwzNnZmczNBczRwR3FPRlVkRXhOWUNIX0RFemUzVDQ4Zm85M1JMZzZUM1lodzdBYVVlLVlnZw?oc=5) (Kalkine Media, 2026-12-10)
+- [Bunge Global (NYSE:BG) Nearly Doubles Net Income As Viterra Starts To Pay Off](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjdya3VSNVhWWldVemVYWXhGVlA1SGduQy1FeFFReHM3b29JX050ZU5yamlGLVJibjdaUENxLW5xdThCYjVKOG9CZFpZajUtSl8zZXVwWjlVRDhUQ0p1MzJqTE93d05yVEs0Q3RCYkk5dms0VU84eDg1eGZuZk1TSnN5SzBiSk1mZGUzWGw0d2czbERaMTlUVTBGenlKQXZEU29OS0NkTUtsQTBZYmgyXzN3MzdFOGJqR0E?oc=5) (Kalkine Media, 2026-12-09)
 
 **TPL** headlines:
 - [Texas Pacific Land Corporation (TPL) Options Chain - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxON1A3T3pxSEs5RWMzTHJydTd3SjVmRVhMTmh5VnBNYlFwMjVUeGdwRlVHU2wtcUt3bHBKNXJveUdDRnRBZzF3cmRpd1RaVmJZQmdYUGRrekREd0pTMFNCNDdSNWlmcXUyTE5CaS1tcmN2UXhzNmFwZVQtS2FtV0R6QWdHYmJveTNVVjFKeDhXTWg?oc=5) (Yahoo! Finance Canada, 2026-12-09)
 - [Texas Pacific Land Corporation Stock Price Live, Charts & News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNm9DYVdKZkllTFNiZ3V2aVlqSzlNRVVhbkpEOU9EdmloQU1OMy1KSWIyWHBNOTVOcjQzVUFzeU9QOW1iVnRranZmSDJOTDlQdlYwZWZka3plOWMtTkZqaXZlSEVCUkJiSFVEaG14Q1lZby14cTdabnRyMko5Y1dhZ01FY1B3QzExcXFDNjhRUXI0S2M?oc=5) (The Economic Times, 2026-12-09)
 
-**FICO** headlines:
-- [What Has Changed For Fair Isaac Since Its 63% Fall](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUhweE04c0ZSenZjd3JrV0JsQzVaaGUteFFzOUtTd3pmbzduV1pHZl9teGc5ekJoVU92VHg2MWR1MFliTnBBYzNWcXl0NUFBMzI0cU5USjgtbkxSam43cWtjY0MtdGJLOTlSTkNKNVBwZVJ4YXBPQUNzeElOVFJZRzBmcGN1dUlqOG5EZG9Tb0t2WWYyZ09lbWo5Y1lxWkFRT05rTjB0eGZ3T0tkUDBSZmpRTUJkdUXSAbwBQVVfeXFMTmU1bWpMWFRGTVU0UUM1U0J2WVQzUllYTXdtU21LUHF0RmV1VVFuY3lSR3JvbWVBa2Y2UXFINHBZRy04NkpwMW5YbUlSclNkeFRTUVA3a2pCeXpKdFVBWVppQm5UemxWbldJMWY4NFRpUDl3RG9FZUl1aUhvUUtRVENKQkJ1eEVIV2tkdTR4aFNCVXkyX0QzYmVpbUpmR040UGtNY3BNYXIwSXdxb2JqVk9OcnNUSnNTb29tcE8?oc=5) (Simply Wall St, 2026-12-10)
-- [Fair Isaac Looks Fairly Valued After A 43% Drop (NYSE:FICO)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGpQcHUzY3NuN2x5dzlVNDI0dTdESlNrYUtfWlk4MEtub0hMN3JUTnhrdW1ocFExLU0xQ0FTcndHZ2ZFZ2Zrd1pZSjhRdWhTd3hXaGxlY0lFbGs2d1p6ZzU1MkZJTW9WaGkwNzIxUm9lNl9vY1VSNW41Yy1mVC0tTnlNZFlyWEE3VkZVblZrbHlzek5ENzM3b29XS08zMHZ6QVMw?oc=5) (Seeking Alpha, 2026-12-10)
-- [Fair Isaac Stock Extends An 8-Day Losing Streak To A 9.2% Loss](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMzdFbGdKQkU5VUFGWE14U0FkR29Nd2ZjMnl2TWZFZHFFSFFqaVRPSFZJSWU0a1plWU5XOFVZeldJS1BwQ0c2Y0pqZmhhbGJhRFlBejBfZVp2NGpCcktwSGY5MTlCR3N6Q1FvV2VoeEF4N0hWM2pZODQyNG9DOVBZVWxUcVV6VXNOMm9CZ3A3TGlWZGt1TmhvcFBpT1h6ZUlnLWZIM0xrRGFvQWNYY0dSQnRYdHJKQ1A5OXl2anVoSQ?oc=5) (Trefis, 2026-12-10)
-
-**MTB** headlines:
-- [M&T Bank Increases Prime Rate](https://news.google.com/rss/articles/CBMie0FVX3lxTE5rVEEzaTd5ckYwU2ZxVUY4QkY1bzV5dVhOZng3NlNDQlZaTDd5ZmljQ0dZZFQ0akVPNDZrRTMyQi1CeVVQNnpVWXhLSXAwMEZnaDFjVmFyOFFTU2ZNcU92bTROdElRRUNfMWVSYkNuUmlQUVJReUdSLW5mRQ?oc=5) (Quantisnow, 2026-12-09)
-- [M&T Bank's lending rate will reach 7.25% Thursday](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2lveWh2b3dYdTZFUThYSmltcjRYRnhnUTRkVnFXZWZiUUpPVS1qS3JXVlBkVVE5alhkNUFLTWJwUzJBT3BJMEIzSEt0QW5nZkZGaVNxeVBfbDlZa2hRYzBLT29xS25hd3U1dEpEeHVaUHBSNklYaHM1OE5HQUY2UW0tLWc?oc=5) (StockTitan, 2026-12-09)
-- [Form 4 M&T Bank Corp: Tracy S. Woodrow (Sr. Executive Vice President) For: 4 December](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEhFQ3hfaUZ6MVB6b0lCZDhwOFNHR2FkclY2MmY4azFNa1FsQjZlc3g0dmRxblRJSFZrNHFqdWkyNzZaOGlhdzFERjVSRXlSZzZXcDFtWko0bGtUU25KNnZYLXdTbmdxUER6T1dnTGUzaGxJUUI1eGxidUpQeWZYQl94N3V2dTd0YzVwT2IxTVBhZENDYjg5NFBLVS1GMWRoUzJnLS1LeExBazlWLXZCUVhSckJZX2l0ZVhoSExiMlNZWTBRX3VFbERWWjM3SVZob0xzY0d3?oc=5) (Investing.com UK, 2026-12-09)
-
-**BG** headlines:
-- [Bunge Global S.A. stock outperforms competitors on strong trading day](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEw2VXJ2MFdvV3R0cWNpMjNLTmM5dE81QWxqaUJWaGJqWlNVcUtuNlhXU1ppQVgwdC1jTTVYVHlyZlpBWE1mZkxKeGZyazMyaWVRby1Fc3kzQ25ITTJoYld3S3I2TDdhVWc0aktSOFJCY2tDS3ZzazhReTRTQVByeURJVjliX1VpSm11QWtaR0RrV0g5cW8wb0lHS0FmOEdQWl84ZHhaelNfMGRHRXItNFJDV3ViMnVmSVNtWm5MamZGY29lYzl1OGZXcDhnbndiNW5DdkNMNld3YjVBa1RB?oc=5) (MarketWatch, 2026-12-10)
-- [Bunge Global (NYSE:BG) Builds Supply Chain Transparency With Latest Expansion](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjZmTXN5WU1XdjhkdXFZUy1rS2t6NkI5dVNkdmpiNXdDVzdSbTFKdmlKTTlHVEpacnpIQUtsYVV2WHFoek5YOVoxZk9XVW1pSWRRU3Awbk1Sb21ES05GdXFtdVNmY2pEdFNxSWRvZlhrTVc2Z2NHVG4yb1poSUNHYkwzNnZmczNBczRwR3FPRlVkRXhOWUNIX0RFemUzVDQ4Zm85M1JMZzZUM1lodzdBYVVlLVlnZw?oc=5) (Kalkine Media, 2026-12-10)
-- [Why (BG) Price Action Is Critical for Tactical Trading](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ2dVX29pTy1TYkdFbjRQSExSMTFERktsbDV4Q2RvN0VHMTQ2SGdiaVVzRlVQdkJydHlVMF9MdDhTcFVVOUptcUlpNE1KdlFVeWxJcHJIc1pfZ2ljcXlsSEhPeDdxa2owX2QyelczWFg5S2ZSZHY4S1dvYmljbHFlNm95OWNlZHM1UVhPbjRvVWV0dkVkbVlqWjhKS3ZBZWRzOTA2NVBMMWoxdTZTRTJNaWlQR0RCcVdLeld1Sk9iNnJsVlZreVJ6d09vV3U?oc=5) (Stock Traders Daily, 2026-12-09)
-
-**DVA** headlines:
-- [Price-Driven Insight from (DVA) for Rule-Based Strategy](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnNFdks5RS05anM0VzNtc0hkS01DSFlFWDN4QXl0V0d3R0twWEZ5Q3R1UjBrMzN6czc2WlctdktGT3RfOEVoUVZtNXlPX3duMDZlU1dSaGpocGthNHF3RXNoR1BzMFdKUXNaS09HQTVBZGRpdlNlWVd6MVVPd3BBRm8tUm0xVzVwVXl0ZmpmSmQ0cE1MUElWekFYbWJ2ek5IMzJyckFtdGF0aHFtZjRNQ3hYTjhQbndSVk1mc2t5YnlzbWUtWlZHMVNkdjdTN0E?oc=5) (Stock Traders Daily, 2026-12-10)
-- [DaVita HealthCare (DVA) Stock Dips While Market Gains: Key Facts](https://finance.yahoo.com/markets/stocks/articles/davita-healthcare-dva-stock-dips-220002215.html) (Zacks, 2026-12-08)
-- [DaVita Inc (DVA) Stock Down 3.6% -- Now Undervalued? GF Score: 91/100](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjNkR3NrZmZudmRjQ2x5M2pPcXpPblFRMkt1VTFxck90czF3YkRWZUc1ZlZLTjN6TFdhVmR3REo1WlI5Uy1oMTlKLXRRUEFrZ2lUMlYwMXNyUnhsalM1OUdXa1QwTE5pWm05bWRYRUdtR3E5N1VYb0dwUVBaQjJNYVdWLV9jalkwWTA0YkowRDhkLTlDdG1iNGFPM1hraHc?oc=5) (GuruFocus, 2026-12-08)
-
 **FSLR** headlines:
+- [First Solar (NASDAQ:FSLR) Looks Like A Bargain After A Brutal Slide This Year](https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3M2VnVZMTBMRWNsTk1FbzFJNkNWaFNLdG9WaTQ4akZnMk1VeFgxWDJRUDRIRDJoWk9QYVluaE9BX0dQZmFoMmp5cTFOV3pSbzRBY3hRYVZCNTJrTjYyajAxMFlaWmpwWUhKSTNGcG1hc1lpUTAyTk5aYWhUdDZyeVh3aElfUm1GY0xJeGh2Mkh1TFdPclJHbThQX3FSSEw4Uzg3MFU0VE9DeVFvMi1kUDlmQlUzTUk?oc=5) (Kalkine Media, 2026-12-11)
+- [Should Sales Forecast Cut Require Action From First Solar (FSLR) Investors?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUhQM3J6NWFkMGJ3bTZ6WjdKZ0gyZGFRYUN6MVFQRGdUT1U2UlpnVnBfcnBILUVpdVhFeDV0NnBfZmZIeERpWHNmbUxsOG5kY1YtRnM2UXFGY0V2aGc3SXhoRXlqb0ktOTY5Y19TVk1fc2t2OVpyMVpDZGlhMkpfTHVId2NCZlFXZVREUVUyQXRzS2lQQWR4MDdsS0lxUmpjQzhHWHhVNlBkaFBpS0ZZVzZRcnpNcTBOWFRoWGVCNHlnNUp6a3NOV0pjS2l6c0pDSmfSAdcBQVVfeXFMTVBvYVpBeDl5R1lxUUlDZXBYNTVUQXZQZGJKXzh5VXlYQjZyRWNQQW9vOHJjVUFhWU5Hc2FmTjFtbk8zbnQ4TDB5aXhkLU5kX0lqd2dZY294TThGNlpTRW1kQUp5QWloSGlmNk1JZ0ZZVVBONzZTLTBhSmdaOEt2Zk9NSG9tRS1LeUZrN2JaU3pHZm0yQUQ0MmlkNzhRVmpLQlNrM1BGeGl3SjFDbGQtemhkTUlWLUdSc19EUC1HX3B1NW02NWpEamJ5ajF1R2xiRDdkQ044UW8?oc=5) (Simply Wall St, 2026-12-11)
 - [First Solar (FSLR) Is Considered a Good Investment by Brokers: Is That True?](https://finance.yahoo.com/markets/stocks/articles/first-solar-fslr-considered-good-133004333.html) (Zacks, 2026-12-10)
-- [Should You Buy First Solar Stock Now Or Wait?](https://www.trefis.com/stock/fslr/articles/633548/should-you-buy-first-solar-stock-now-or-wait-2/2026-12-10) (Trefis, 2026-12-10)
-- [Is There A Risk Hiding In First Solar Stock's Results?](https://www.trefis.com/stock/fslr/articles/632523/is-there-a-risk-hiding-in-first-solar-stock-s-results/2026-12-10) (Trefis, 2026-12-10)
-
-**ARM** headlines:
-- [Arm Holdings (ARM) Stock Price Prediction: 157.18 Tests Pivot Support as Analysts Keep a Buy Bias](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGVSZklndTAxLUhFMC1oUWJCTGRXblBzQjBseGh1cTlEUGpXczB4LXR4NkNjWmJuVnB0UEhLNWFKOUJiWE9KT01hU092WGhMdnJQZ0E2S0laQ0xvNl9ZUHNsNkpMVkgxdl9SaXpYWkdFOThaOHJZVTU5cmdWUWRSNFRhaDdKUXl6bEduX1kxT1BlcUlZX1R2RTFvY1U?oc=5) (Blockchain News, 2026-12-10)
-- [ARM Holdings PLC (ARM) Stock Up 5.0% and Still Undervalued -- GF Score: 95/100](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHVOUE5ELVJzUjlXbHEwU3EzeHNHdnpDQ2dqT3ZvRENob0E1QVZhMzdnZE1NZmxaZ2dtOUx5UWh3R2JMXzFlcmRBUWE2bEU2VGhqRl9fX3dvR3RhVGhQUVRENFE3MDRzMVcyNklCQVNvX1F6WVRwcTQyRUY1NDdNRGF3RzZEN2tBandEZlVMN2RDb3hqZ2VWeGVvOERiUEQ4V25KSXcxa0k2WWVE?oc=5) (GuruFocus, 2026-12-09)
-- [Arm Holdings PLC Stock (ARM) Moved Up by 3.18% on Dec 9: What Signal Does It Send?](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ2M2bzZuTFNNNk1ybU1xNWs0aTMzZ0tmbnA5azNUSGtqTWxZa1JuTGowWXNDMGlVTFc5ekw5QkI3SmwzZWlUZ3lDbHRUM2U2eVNxaFBxOW1abk1td2ZULWRxZGdHa2tNWlg0X19JbXVTeVZQYlBhaVZtaXE5R0lTTUsxX084elJ6V1E?oc=5) (TradingKey, 2026-12-09)
 
 **RDDT** headlines:
-- [Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage](https://finance.yahoo.com/media-advertising/articles/reddit-rddt-human-content-could-213100178.html) (TipRanks, 2026-12-10)
-- [Reddit (RDDT) Stock Sees Modest Fair Value Cut As Analysts Split On Growth](https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-stock-sees-modest-171227447.html) (Simply Wall St., 2026-12-09)
-- [SNAP vs RDDT: comparing balance sheets and fundamentals](https://finance.yahoo.com/markets/stocks/articles/snap-vs-rddt-comparing-balance-134945477.html) (Investing.com, 2026-12-09)
+- [Reddit: This Is The Buying Opportunity I've Been Waiting For, 'Buy' The AI Fears (Upgrade)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEM4WWlEZUJPd0QwNVFaaE5GOWxqbHpWWTR0Z0FBbzdOaGNKdFptRUduQ1FEWXV5Tm9WeTQ2Z04wSTBIeXZJUDNBUVJBV1UzRHhTcFdlTExkM1lpcUhpbUJTMVh4U2xZZnBBbl96bFZyVllibWNSdnM2LUFKbjdURUFzdmhsU2JKSzJNTGR6THJ4cUIySkt6Xzg1RHkzMjBEaHpxNGNUNC00LTcwRUxWbXFhNUpZaW1UU3Y1Sk9BSWlSZw?oc=5) (Seeking Alpha, 2026-12-11)
+- [J.P. Morgan Maintains Reddit(RDDT.US) With Hold Rating, Maintains Target Price $110](https://news.google.com/rss/articles/CBMisAFBVV95cUxNak5KZ2k0SnhLZmdad3JKT3RUME0wQjctTjlZRUsycWpqRFVKdTFNU2ZlNWpaZ2QyYmFndEJJdkU3S3R2dEJiRk1Tb2UxbTI2TVRWV0NwQ2x2UWc3Wm5UUnlWM2EyWThHa19tOTQ1QVMxa2JOQUJtRDFVRUZlTVlBdnZ2a1dqeGhBbm9HMjlGVnZUb0ZjSjRnUFBTNnZSQmhaNkJCYThhWkVBRzVSNEo1LQ?oc=5) (Moomoo, 2026-12-11)
+- [Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0NXM2NULXF3LWVJbjJMaHp0N2xRdmRzcWhDY0lTajdYWnJFT1E3ODFtNnFBdjl2V2pQRm5ieko5YmYzcEJtc2QydGQtc3AzZkNFRi0zb1VYWVh1dWdvNWduLW13Yi1GdWVXWHFZNDVkaDlKM19DWGZQaU9NQ091dGd1NkFvZ2ZodXBWdXFsa2l5ZHd3dWVZTWNKYUNyb0hrWFZZZ2QzaGdYeWJXbFplZlRJRERkS1NXZ2V4M2REQ2R0QzluVmU5Y3hSM0h6dGVHSDl0eHBsalhhaXZPQkswb2l3?oc=5) (The Globe and Mail, 2026-12-11)
+
+**ADM** headlines:
+- [Archer-Daniels-Midland Company (ADM) Stock Forecasts](https://news.google.com/rss/articles/CBMijAFBVV95cUxONmFCZE5YNFFWS3A1UHJ0UTVrWEI4VWx2aW1fY3owbEhCVm15X2RobEZ4bzNzaG9DX1pFTnBaRGswaDAwbjRwdURNQVQ1WFlMWlZNeTcwbFJqSktpZHpQcV9kXzRLV3VJbmt4MFphUzRGVGhHbW44LXNOTlQ2b2t1QUttOHpGRkVJQS1vdA?oc=5) (Yahoo! Finance Canada, 2026-12-11)
+- [Poultry Feed Market Forecast to Grow from $216.7 Billion (2026) to $302.9 Billion by 2033, Profiling Cargill, Archer Daniels Midland, Charoen Pokphand Foods, New Hope Group & 11 Other Key Players](https://finance.yahoo.com/markets/commodities/articles/poultry-feed-market-forecast-grow-164500781.html?.tsrc=rss) (Yahoo Finance, 2026-12-11)
+- [Archer Daniels Midland (ADM) Stock Moves -1.10%: What You Should Know](https://finance.yahoo.com/markets/stocks/articles/archer-daniels-midland-adm-stock-220002255.html) (Zacks, 2026-12-10)
 
 ## Market events today
 
-New 52-week highs: 0 · lows: 11 · unusual volume: 7 · gaps up ≥3%: 0 · gaps down ≥3%: 11
+New 52-week highs: 3 · lows: 15 · unusual volume: 26 · gaps up ≥3%: 8 · gaps down ≥3%: 15
 
-- New lows: FIS (-5.6% today), DECK (-4.8% today), NOW (-4.8% today), NVR (-3.8% today), KEY (-3.7% today), HBAN (-3.4% today), TFC (-3.4% today), BAC (-2.4% today), COF (-2.1% today), ARE (-1.8% today), UBER (-1.7% today)
-- Unusual volume: ADBE (3.6× normal), SKYD (2.4× normal), CIEN (2.3× normal), TKO (2.3× normal), LUV (2.2× normal), BR (2.0× normal), COF (2.0× normal)
-- Gaps down: CIEN (-6.5%), ADBE (-5.0%), CAT (-4.1%), CRWV (-3.7%), NBIS (-3.7%), DECK (-3.6%), MSTR (-3.4%), TGT (-3.4%), AMAT (-3.4%), INTC (-3.1%), LRCX (-3.0%)
+- New highs: LYV (+1.3% today), YUM (+0.7% today), AWK (-0.1% today)
+- New lows: HBAN (-6.7% today), MSTR (-6.5% today), NOW (-5.5% today), CEG (-3.1% today), RF (-2.4% today), HRL (-2.3% today), MTB (-2.1% today), KEY (-2.0% today), TFC (-1.8% today), CFG (-1.8% today), FIS (-1.8% today), PNC (-1.7% today), SYF (-1.3% today), UBER (-0.3% today), BAC (+0.0% today)
+- Unusual volume: SHOP (11.4× normal), FER (10.2× normal), HBAN (6.0× normal), RCL (5.3× normal), HONA (5.0× normal), MPC (4.9× normal), PFG (4.7× normal), DDOG (3.7× normal), CIEN (3.3× normal), PSX (3.2× normal), CARR (3.0× normal), AZO (2.6× normal), NXPI (2.5× normal), CF (2.5× normal), SPCX (2.4× normal)
+- Gaps up: UAL (+5.0%), LUV (+4.8%), DAL (+4.2%), RCL (+4.0%), NRG (+3.8%), NCLH (+3.7%), CCL (+3.3%), APP (+3.2%)
+- Gaps down: DELL (-8.4%), APA (-5.9%), EOG (-4.9%), COP (-4.6%), CVX (-4.2%), XOM (-4.0%), FANG (-4.0%), HAL (-4.0%), DVN (-4.0%), OXY (-3.8%), HBAN (-3.8%), HPE (-3.4%), PSX (-3.3%), PFG (-3.1%), TRGP (-3.1%)
 
 ## Insider & buyback activity
 
@@ -448,25 +446,24 @@ Open-market insider **buys** (Form 4 code P) in all universe stocks, last 30 day
 - 👥 Cluster buy **COHR**: ANDERSON JAMES ROBERT, Digirolomo Enrico, PAGLIUCA STEPHEN G
 - 👥 Cluster buy **ETN**: Foster David B, Johnson Gerald, RUIZ STERNADT PAULO, Trabacchin Andrea
 
-Insider **sales**: 2204 in 241 companies (≈ $3.41B), 1395 under pre-arranged 10b5-1 plans. Most sales are routine (plans, taxes, diversification) and say much less than buys.
+Insider **sales**: 2052 in 229 companies (≈ $2.96B), 1344 under pre-arranged 10b5-1 plans. Most sales are routine (plans, taxes, diversification) and say much less than buys.
 
 **Buybacks** (new or larger repurchase programs in 8-K filings, last 30 days):
 
-- NWSA News Corp (Class A): new program $1B (7.1% of market cap), filed 2026-12-10 ([8-K](https://www.sec.gov/Archives/edgar/data/1564708/000156470826000279/))
-- AVGO Broadcom: new program $20.0B (1.3% of market cap), filed 2026-12-09 ([8-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/))
-- ARE Alexandria Real Estate Equities: new program $500.0M (7.7% of market cap), filed 2026-12-07 ([8-K](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/))
-- RJF Raymond James Financial: new program $2B (6.8% of market cap), filed 2026-12-07 ([8-K](https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/))
-- HAL Halliburton: increased program $3.70B (14.8% of market cap), filed 2026-12-03 ([8-K](https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/))
+- NWSA News Corp (Class A): new program $1B (7.1% of market cap), filed 2026-12-11 ([8-K](https://www.sec.gov/Archives/edgar/data/1564708/000156470826000280/))
+- AVGO Broadcom: new program $20.0B (1.2% of market cap), filed 2026-12-09 ([8-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/))
+- ARE Alexandria Real Estate Equities: new program $500.0M (7.6% of market cap), filed 2026-12-07 ([8-K](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/))
+- RJF Raymond James Financial: new program $2B (6.9% of market cap), filed 2026-12-07 ([8-K](https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/))
+- HAL Halliburton: increased program $3.70B (16.1% of market cap), filed 2026-12-03 ([8-K](https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/))
 - KR Kroger: new program $2B (5.1% of market cap), filed 2026-12-03 ([8-K](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/))
 - FSLR First Solar: new program $150.0M (1.0% of market cap), filed 2026-11-30 ([8-K](https://www.sec.gov/Archives/edgar/data/1274494/000127449426000215/))
-- DELL Dell Technologies: increased program $25.0B (10.4% of market cap), filed 2026-11-24 ([8-K](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/))
-- MSTR MicroStrategy: increased program $4B (14.5% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/))
-- HPE Hewlett Packard Enterprise: increased program $5B (8.7% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/))
-- TPL Texas Pacific Land Corporation: increased program $500.0M (2.7% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1811074/000119312526472518/))
-- COHR Coherent Corp.: new program $2B (4.2% of market cap), filed 2026-11-19 ([8-K](https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/))
+- DELL Dell Technologies: increased program $25.0B (13.3% of market cap), filed 2026-11-24 ([8-K](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/))
+- MSTR MicroStrategy: increased program $4B (15.5% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/))
+- HPE Hewlett Packard Enterprise: increased program $5B (9.0% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/))
+- TPL Texas Pacific Land Corporation: increased program $500.0M (2.8% of market cap), filed 2026-11-23 ([8-K](https://www.sec.gov/Archives/edgar/data/1811074/000119312526472518/))
+- COHR Coherent Corp.: new program $2B (4.0% of market cap), filed 2026-11-19 ([8-K](https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/))
 - PANW Palo Alto Networks: new program $1B (0.3% of market cap), filed 2026-11-18 ([8-K](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/))
-- NVDA Nvidia: increased program $150.0B (5.0% of market cap), filed 2026-11-17 ([8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/))
-- STLD Steel Dynamics: increased program $3B (9.9% of market cap), filed 2026-11-10 ([8-K](https://www.sec.gov/Archives/edgar/data/1022671/000110465926125064/))
+- NVDA Nvidia: increased program $150.0B (4.9% of market cap), filed 2026-11-17 ([8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/))
 
 **Big funds** (13F, quarter-end holdings, **up to 45+ days old**): new or increased (+10%) positions
 
@@ -493,21 +490,21 @@ Insider **sales**: 2204 in 241 companies (≈ $3.41B), 1395 under pre-arranged 1
 
 ## History check
 
-**Similar market periods** (from 1990-10-15, 40 closest days at least 20 sessions apart, each judged only with data known that day): In 40 similar periods, QQQ rose after a month 72% of the time; median +4.3%, worst -26.5%.
+**Similar market periods** (from 1990-10-15, 40 closest days at least 20 sessions apart, each judged only with data known that day): In 40 similar periods, QQQ rose after a month 65% of the time; median +4.3%, worst -26.5%.
 
 | Asset | After | Cases | % up | Median | Average | Best | Worst |
 |---|---|---|---|---|---|---|---|
-| QQQ | 5 days | 40 | 78% | +2.4% | +2.0% | +7.7% | -11.5% |
-| QQQ | 20 days | 40 | 72% | +4.3% | +2.6% | +22.4% | -26.5% |
-| QQQ | 60 days | 40 | 72% | +9.7% | +5.5% | +63.5% | -37.4% |
-| SPY | 5 days | 40 | 88% | +1.7% | +1.9% | +7.4% | -7.4% |
-| SPY | 20 days | 40 | 72% | +3.9% | +2.4% | +13.4% | -24.1% |
-| SPY | 60 days | 40 | 72% | +6.5% | +5.0% | +28.7% | -26.4% |
-| TQQQ | 5 days | 40 | 75% | +7.1% | +5.7% | +24.0% | -32.9% |
-| TQQQ | 20 days | 40 | 72% | +12.7% | +8.3% | +79.2% | -65.9% |
-| TQQQ | 60 days | 40 | 70% | +27.3% | +21.4% | +304.7% | -81.9% |
+| QQQ | 5 days | 40 | 65% | +2.9% | +1.3% | +7.7% | -11.5% |
+| QQQ | 20 days | 40 | 65% | +4.3% | +2.0% | +19.6% | -26.5% |
+| QQQ | 60 days | 40 | 72% | +7.4% | +3.3% | +33.3% | -37.4% |
+| SPY | 5 days | 40 | 70% | +1.6% | +1.2% | +5.9% | -7.4% |
+| SPY | 20 days | 40 | 68% | +3.6% | +1.7% | +10.7% | -24.1% |
+| SPY | 60 days | 40 | 72% | +4.7% | +3.4% | +20.7% | -26.4% |
+| TQQQ | 5 days | 40 | 65% | +8.3% | +3.6% | +24.0% | -32.9% |
+| TQQQ | 20 days | 40 | 65% | +11.3% | +6.4% | +59.8% | -65.9% |
+| TQQQ | 60 days | 40 | 68% | +19.3% | +11.4% | +112.0% | -81.9% |
 
-Closest dates: 2008-09-25 (global financial crisis); 2018-11-20 (Q4 2018 rate scare); 2000-09-27 (dot-com bust); 2010-06-09 (recovery after 2008); 2006-07-17 (2003-07 bull market); 2018-12-20 (Q4 2018 rate scare); 2011-11-29 (2011 euro / US debt scare); 2000-11-02 (dot-com bust)
+Closest dates: 2000-09-27 (dot-com bust); 2018-12-10 (Q4 2018 rate scare); 2008-09-25 (global financial crisis); 2018-11-05 (Q4 2018 rate scare); 2006-07-21 (2003-07 bull market); 2005-04-28 (2003-07 bull market); 1996-07-24 (Nasdaq below its 200-day, VIX 21); 2004-08-05 (2003-07 bull market)
 (TQQQ before 2010 is a simulated 3x of the Nasdaq-100; QQQ before 1999 is the Nasdaq-100 index.)
 
 **Event base rates** (universe stocks since 2014-01-02; one event per stock per 20 sessions; return vs QQQ from the close of the day the event was known):
@@ -526,10 +523,11 @@ Insider history loaded: 51/51 quarters (9221 buys); fills in a few quarters per 
 Not measured: earnings within 5 days in a strong trend (historical earnings dates are not free).
 
 Events that apply today:
-- PANW: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
+- REGN: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
 - DIS: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
-- MRNA: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
+- PANW: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
 - BIIB: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
+- ADP: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
 - CBOE: Momentum in the top 10%: beat QQQ after 20 days in 47% of 4099 cases
 
 ## Fundamentals
@@ -538,48 +536,47 @@ From SEC XBRL filings (free companyfacts API), refreshed weekly. Growth = last q
 
 | List | Ticker | Rev y/y | Rev TTM y/y | EPS y/y | Gross margin | Op margin (trend) | Debt/Equity | FCF TTM | P/E | P/S | Quality |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| HOT | PANW | +39% | +30% | +21% | 69% | 4% (falling) | 0.1 | $4.71B | 770.4 | 29.0 | 66 |
-| HOT | DIS | +16% | +8% | +107% | n/a | 19% (rising) | 0.4 | $10.6B | 23.5 | 2.2 | 56 |
-| HOT | REGN | +36% | +19% | +35% | 35% | 29% (rising) | 0.1 | $4.85B | 22.9 | 5.8 | 77 |
-| HOT | MRNA | +29% | +13% | n/a | 28% | -116% (rising) | 0.1 | −$1.97B | n/a | 38.3 | 40 |
-| HOT | BIIB | +11% | +2% | -104% | 113% | 24% | 0.4 | $2.07B | 129.9 | 4.3 | 42 |
-| HOT | AMGN | +8% | +8% | +19% | 46% | 32% (rising) | 3.8 | $9.58B | 27.3 | 6.6 | 51 |
-| HOT | LLY | +39% | +46% | +16% | 84% | n/a | 0.7 | $30.6B | 44.5 | 14.9 | 63 |
-| HOT | PG | +4% | +4% | +1% | 50% | 23% (flat) | 0.4 | $15.3B | 26.2 | 4.6 | 45 |
-| HOT | V | +13% | +15% | n/a | n/a | 61% (rising) | 0.6 | $23.7B | n/a | 4.4 | 72 |
-| HOT | MCK | +8% | +8% | +17% | 4% | 2% (flat) | n/a | $7.11B | 27.9 | 0.3 | 32 |
-| HOT | MA | +14% | +15% | +22% | n/a | 59% (flat) | 0.0 | $16.1B | 34.7 | 2.2 | 82 |
+| HOT | REGN | +36% | +19% | +35% | 35% | 29% (rising) | 0.1 | $4.85B | 23.0 | 5.8 | 77 |
+| HOT | DIS | +16% | +8% | +107% | n/a | 19% (rising) | 0.4 | $10.6B | 23.4 | 2.2 | 56 |
+| HOT | PANW | +39% | +30% | +21% | 69% | 4% (falling) | 0.1 | $4.71B | 771.6 | 29.0 | 66 |
+| HOT | LLY | +39% | +46% | +16% | 84% | n/a | 0.7 | $30.6B | 44.6 | 15.0 | 63 |
+| HOT | AMGN | +8% | +8% | +19% | 46% | 32% (rising) | 3.8 | $9.58B | 27.4 | 6.6 | 51 |
+| HOT | BIIB | +11% | +2% | -104% | 113% | 24% | 0.4 | $2.07B | 130.1 | 4.3 | 42 |
+| HOT | ADP | +6% | +6% | +14% | 28% | n/a | 0.0 | $5.45B | 27.6 | 5.5 | 59 |
+| HOT | COST | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | 50 |
+| HOT | PG | +4% | +4% | +1% | 50% | 23% (flat) | 0.4 | $15.3B | 26.1 | 4.6 | 45 |
 | HOT | CBOE | +19% | +14% | +43% | 54% | 36% (rising) | 0.2 | $2.55B | 26.6 | 7.4 | 79 |
-| HOT | ADP | +6% | +6% | +14% | 28% | n/a | 0.0 | $5.45B | 28.0 | 5.6 | 59 |
-| HOT | GILD | +7% | +7% | -20% | 64% | -8% (falling) | 2.0 | $13.8B | n/a | 6.8 | 31 |
-| HOT | EW | +10% | +13% | +6% | 78% | 22% (falling) | 0.1 | $1.42B | 59.4 | 9.1 | 64 |
+| HOT | ULTA | +8% | +10% | +15% | 39% | 13% (flat) | 0.3 | $1.26B | 22.6 | 2.0 | 46 |
+| HOT | V | +13% | +15% | n/a | n/a | 61% (rising) | 0.6 | $23.7B | n/a | 4.4 | 72 |
+| HOT | LMT | +11% | +8% | +15% | 12% | 12% (flat) | 2.2 | $9.19B | 21.7 | 1.8 | 33 |
+| HOT | EW | +10% | +13% | +6% | 78% | 22% (falling) | 0.1 | $1.42B | 59.8 | 9.1 | 64 |
+| HOT | MRNA | +29% | +13% | n/a | 28% | -116% (rising) | 0.1 | −$1.97B | n/a | 37.7 | 40 |
 | COLD | SKYD | n/a | +2% | n/a | n/a | 4% | n/a | $486.0M | n/a | 0.3 | 26 |
-| COLD | JBL | +29% | +21% | +89% | 9% | 5% (rising) | 2.1 | $1.37B | 23.7 | 0.7 | 39 |
-| COLD | FIS | +27% | +24% | +38% | 36% | 16% (rising) | 1.0 | $4.17B | 3.5 | 0.9 | 60 |
-| COLD | APTV | +2% | +4% | n/a | n/a | 9% (rising) | 0.9 | $1.09B | 9.9 | 0.4 | 28 |
-| COLD | FLEX | +25% | +18% | +35% | 10% | 5% (flat) | 0.9 | $783.0M | 24.1 | 0.8 | 37 |
+| COLD | JBL | +29% | +21% | +89% | 9% | 5% (rising) | 2.1 | $1.37B | 23.9 | 0.7 | 39 |
 | COLD | ARE | -11% | -10% | n/a | n/a | n/a | 0.9 | $1.19B | n/a | 2.4 | 44 |
-| COLD | ALB | +19% | +24% | n/a | 26% | 10% (rising) | 0.2 | $1.44B | 18.9 | 1.5 | 62 |
-| COLD | TPL | +35% | +25% | +38% | n/a | 76% (rising) | n/a | $623.7M | 31.5 | 19.1 | 80 |
-| COLD | FICO | +27% | +27% | +28% | 37% | 50% (falling) | n/a | $1.07B | 17.1 | 5.3 | 77 |
-| COLD | MTB | +4% | +5% | +5% | n/a | n/a | 0.5 | $4.06B | 10.2 | 16.3 | 53 |
-| COLD | BG | +7% | +56% | +95% | 5% | n/a | 0.6 | −$2.66B | 15.2 | 0.2 | 55 |
+| COLD | FIS | +27% | +24% | +38% | 36% | 16% (rising) | 1.0 | $4.17B | 3.4 | 0.9 | 60 |
+| COLD | ALB | +19% | +24% | n/a | 26% | 10% (rising) | 0.2 | $1.44B | 19.0 | 1.5 | 62 |
+| COLD | APTV | +2% | +4% | n/a | n/a | 9% (rising) | 0.9 | $1.09B | 10.0 | 0.4 | 28 |
 | COLD | DVA | +5% | +6% | +67% | n/a | 15% (flat) | n/a | $1.29B | 11.9 | 0.7 | 46 |
-| COLD | FSLR | -23% | -1% | +25% | 49% | 38% (rising) | 0.0 | $232.8M | 8.1 | 3.0 | 52 |
-| COLD | ARM | +27% | +24% | -45% | 97% | 17% (flat) | n/a | $1.21B | 172.9 | 29.6 | 51 |
-| COLD | RDDT | +53% | +62% | +75% | 92% | 29% (rising) | n/a | $1.20B | 19.1 | n/a | 79 |
+| COLD | MTB | +4% | +5% | +5% | n/a | n/a | 0.5 | $4.06B | 10.0 | 15.9 | 53 |
+| COLD | FICO | +27% | +27% | +28% | 37% | 50% (falling) | n/a | $1.07B | 16.8 | 5.2 | 77 |
+| COLD | FLEX | +25% | +18% | +35% | 10% | 5% (flat) | 0.9 | $783.0M | 25.6 | 0.8 | 37 |
+| COLD | BG | +7% | +56% | +95% | 5% | n/a | 0.6 | −$2.66B | 14.8 | 0.2 | 55 |
+| COLD | TPL | +35% | +25% | +38% | n/a | 76% (rising) | n/a | $623.7M | 30.0 | 18.2 | 80 |
+| COLD | FSLR | -23% | -1% | +25% | 49% | 38% (rising) | 0.0 | $232.8M | 8.4 | 3.1 | 52 |
+| COLD | RDDT | +53% | +62% | +75% | 92% | 29% (rising) | n/a | $1.20B | 19.3 | n/a | 79 |
+| COLD | ADM | +10% | +1% | +673% | 7% | n/a | 0.3 | $346.0M | 12.1 | 0.4 | 46 |
 
 ## Earnings in the next 5 trading days (checked names)
 
-- COST (Costco): 2026-12-10 (watch)
 - ACN (Accenture): 2026-12-17 (watch)
 - JBL (Jabil): 2026-12-16 (COLD)
 
 ## Track record (live ideas, all time)
 
-- 1 days: 195 scored, hit rate 42%, avg -0.8%, vs QQQ -0.5%
-- 5 days: 175 scored, hit rate 43%, avg -2.0%, vs QQQ -0.2%
-- 20 days: 105 scored, hit rate 18%, avg -10.2%, vs QQQ -3.1%
+- 1 days: 200 scored, hit rate 42%, avg -0.7%, vs QQQ -0.5%
+- 5 days: 180 scored, hit rate 43%, avg -1.9%, vs QQQ -0.2%
+- 20 days: 110 scored, hit rate 18%, avg -9.8%, vs QQQ -2.8%
 - 60 days: 0 scored, hit rate –, avg –, vs QQQ –
 
 ## Data notes
@@ -589,6 +586,6 @@ From SEC XBRL filings (free companyfacts API), refreshed weekly. Growth = last q
 - Price score 0–100: trend, momentum (1/3/6 months, skipping the last week), 3-month strength vs QQQ, volatility (extremes score lower), liquidity; −10 points if earnings are within 5 trading days.
 - News score 0–100 (50 = neutral): VADER headline sentiment, keyword flags, attention vs normal, SEC Form 4 insider buys/sells. Only computed for the top 40 and the 15 weakest names.
 - Backtest of the price score has survivorship bias (today's index members) and no historical earnings dates; the news score cannot be backtested (no free news history).
-- Sources today: {'headlines': {'yfinance': 550, 'yahoo_rss': 1018, 'google_rss': 3105, 'stocks': 55, 'headlines': 845}, 'sec': {'ok': 55, 'requests': 152, 'missing': 0}, 'smart_money': {'requests': 35, 'errors': {}, 'filings_in_window': 2315, 'downloaded': 0, 'backlog': 0, 'index_days_missing': 4}}
+- Sources today: {'headlines': {'yfinance': 550, 'yahoo_rss': 1016, 'google_rss': 2907, 'stocks': 55, 'headlines': 836}, 'sec': {'ok': 55, 'requests': 160, 'missing': 0}, 'smart_money': {'requests': 34, 'errors': {}, 'filings_in_window': 2190, 'downloaded': 0, 'backlog': 0, 'index_days_missing': 5}}
 
 *Rule-based analysis, not financial advice. Past patterns do not guarantee future results.*

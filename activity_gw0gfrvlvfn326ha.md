@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-11T10:54:57Z. Every event in the app, newest first (693 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-11T11:16:14Z. Every event in the app, newest first (694 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-11 11:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 1.59 shares, transactions give 0.947; Fidelity · Brokerage 1: FLAPX: broker 0.381 shares, transactions give 0.334; Fidelity · Brokerage 1: FLXSX: broker 0.28 shares, transactions give 0.236; Fidelity · Brokerage 1: FXINX: broker 0.767 shares, transactions give 0.01 | {'fidelity_brokerage': {'FDFIX': 1.59, 'FITFX': 3.687, 'FLAPX': 0.381, 'FLXSX': 0.28, 'FXINX': 0.767, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_2': {}, 'fidelity_brokerage_3': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.59, 'FITFX': 3.687, 'FLAPX': 0.381, 'FLXSX': 0.28, 'FXINX': 0.767, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_2': {}, 'fidelity_brokerage_3': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-11 10:54 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.64 FDFIX at about $29.98 | 0.947 → 1.59 |
 | 2026-12-11 10:54 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.05 FLAPX at about $24.47 | 0.334 → 0.381 |
 | 2026-12-11 10:54 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.04 FLXSX at about $19.32 | 0.236 → 0.28 |

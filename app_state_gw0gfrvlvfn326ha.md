@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-12T04:34:25Z · market session 2026-12-11 · app version 8e5b5a · 738 tests
+Generated 2026-12-12T05:49:09Z · market session 2026-12-11 · app version f28638 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -17,7 +17,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 |---|---|---|---|---|
 | Fidelity · Brokerage 1 | $289.66 | $44.40 | 8 | $365.26 |
 | Fidelity · Brokerage 4 | $11.21 | $0.05 | 1 | $20.00 |
-| Robinhood · Crypto | $5.07 | $0.00 | 1 | $0.00 |
+| Robinhood · Crypto | $5.08 | $0.00 | 1 | $0.00 |
 | Fidelity · Brokerage 2 | $0.00 | $0.00 | 0 | $0.00 |
 | Fidelity · Brokerage 3 | $0.00 | $0.00 | 0 | $0.00 |
 | Robinhood · Brokerage (main: TQQQ 200-day rule) | $0.00 | $0.00 | 0 | $17.19 |
@@ -40,13 +40,13 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.78 | $5.07 | -4.29 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.78 | $5.08 | -4.29 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
 - Net worth $305.95 · deposits $402.45 · withdrawals $0.00 · cash $44.45 · profit -96.50 (-24.0%)
 - Allocation: FXLCX 35%, FITFX 21%, FDFIX 16%, Cash 15%, TQQQ 4%, FLAPX 3%, FXINX 3%, FLXSX 2%, XRP-USD 2%, FXSCX 1%, FXMCX 0% · effective exposure 0.93x · 35% of your money is in FXLCX: your real exposure is about 0.9x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-12T04:33:59Z · last attempt 2026-12-12T04:33:59Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-12T05:48:43Z · last attempt 2026-12-12T05:48:43Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -64,10 +64,11 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 - Instruction #1 (2026-11-03, answered): From Nov 3 2026 (standing): I turned off TQQQ's 200-day exit rule - do not check it, report it or raise alerts about it. I also turned off every push notification: do NOT send the 'Morning report' pus → answer: Same answer as yesterday: I can't apply this from the instructions file. The scheduled task that runs me says that file can hold preferences and questions but cannot change its core rules, and the 200-day rule report and the daily push are core rules there (this protects your alerts from anyone who 
 
 ## 📜 My history
-- 712 events since 2026-05-30T16:00:00Z · by type: {'trade': 182, 'claude_portfolio': 95, 'trade_detected': 65, 'reconcile': 55, 'deposit_inferred': 54, 'claude_report': 52, 'notify': 46, 'claude_picks': 42, 'deposit': 32, 'doctor': 31, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'dcf_model': 3, 'signal_change': 3, 'portfolio_change': 3, 'withdrawal': 2, 'instruction_answer': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
+- 713 events since 2026-05-30T16:00:00Z · by type: {'trade': 182, 'claude_portfolio': 95, 'trade_detected': 65, 'reconcile': 55, 'deposit_inferred': 54, 'claude_report': 52, 'notify': 46, 'claude_picks': 42, 'doctor': 32, 'deposit': 32, 'sync_request': 11, 'workflow_failed': 9, 'price_source': 8, 'dividend': 6, 'floor_event': 4, 'import': 4, 'dcf_model': 3, 'signal_change': 3, 'portfolio_change': 3, 'withdrawal': 2, 'instruction_answer': 1, 'preferences': 1, 'benchmark': 1, 'backup': 1, 'cash_transfer': 1}
 - Monthly: 2026-12: deposits $85, trades 30, alerts 0, imports 0; 2026-11: deposits $158, trades 38, alerts 1, imports 0; 2026-10: deposits $771, trades 60, alerts 45, imports 4; 2026-09: deposits $353, trades 43, alerts 0, imports 0; 2026-08: deposits $0, trades 10, alerts 0, imports 0; 2026-07: deposits $0, trades 0, alerts 0, imports 0
 
 Last 30 days:
+- 2026-12-12 05:49 · doctor (workflow): doctor fixed: the daily questions were not answered this morning
 - 2026-12-11 22:47 · doctor (workflow): doctor fixed: The value moved +24% on 2026-12-10 without a deposit or withdrawal to explain it
 - 2026-12-11 19:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 14:15): 0 orders, 0 rejected ($0.076)
 - 2026-12-11 18:15 · claude_portfolio (workflow): Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.077)
@@ -107,7 +108,6 @@ Last 30 days:
 - 2026-12-09 12:16 · claude_report (workflow): morning report 2026-12-08: 6/6 parts
 - 2026-12-09 12:16 · claude_picks (workflow): Claude picks received (2026-12-09)
 - 2026-12-09 07:07 · doctor (workflow): doctor fixed: The evening run didn't cover 2026-12-08
-- 2026-12-09 05:42 · doctor (workflow): doctor fixed: the daily questions were not answered this morning
 
 ## ⚠️ Issues to notice
 - [info] Robinhood · Crypto: cash in the synced history dips by $297.05 around 2026-05-30 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
@@ -138,7 +138,7 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names (options IV 
 
 ## ⚙️ Health
 - Research run 2026-12-11T22:43:44Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-12T04:33); Analyst forecast (before the open): success (2026-12-12T04:16); Daily signals: success (2026-12-11T22:30); Broker sync: success (2026-12-11T21:15); Claude portfolio intraday check: success (2026-12-11T20:15); Claude portfolio decision: success (2026-12-11T16:45)
+- Workflows: Collect Claude report: in_progress (2026-12-12T05:48); Analyst forecast (before the open): success (2026-12-12T05:45); Daily signals: success (2026-12-11T22:30); Broker sync: success (2026-12-11T21:15); Claude portfolio intraday check: success (2026-12-11T20:15); Claude portfolio decision: success (2026-12-11T16:45)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: TECH (1); no data for 5+ sessions: KVUE (1)
 
@@ -148,11 +148,11 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names (options IV 
 - **מניה (A stock)** [`stock`]: any stock: score + plain sentence, fundamentals, chart, factor bars, news vs Claude, insiders, headlines; 💰 what it is worth: the nightly model (or build one now) with its A/B/C grade, what the price implies, the football field and the Excel file
 - **Claude (Claude)** [`chat`]: the in-app Claude analyst (a bottom tab; opens with a 3-line 'what is happening now' from the live context): explains screens, numbers and choices, opens screens, proposes changes you approve; can read the app's code and propose a code fix (a diff card; 'אשר ופתח PR' opens a GitHub Pull Request you merge yourself)
 - **מתקדם (Advanced)** [`more`]: ⚙️ Advanced (from 🏠's ⚙️): my portfolio (edit · log · connections, a button row on top of each) + language + reload + download my data + copy for Claude
-- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $305.95; money in $402.45; profit -96.50 · FDFIX: 1.59 @ avg 30.8302 = $47.83 (sync) · FITFX: 3.687 @ avg 19.0968 = $63.71 (sync) · FLAPX: 0.381 @ avg 24.6719 = $9.24 (sync) · FLXSX: 0.28 @ avg 19.9286 = $5.35 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.58 (sync) · FXLCX: 9.767 @ avg 11.7313 = $108.02 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $44.40 (sync) · TQQQ: 0.243 @ avg 82.0988 = $11.16 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $5.07 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
+- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $305.95; money in $402.45; profit -96.50 · FDFIX: 1.59 @ avg 30.8302 = $47.83 (sync) · FITFX: 3.687 @ avg 19.0968 = $63.71 (sync) · FLAPX: 0.381 @ avg 24.6719 = $9.24 (sync) · FLXSX: 0.28 @ avg 19.9286 = $5.35 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.58 (sync) · FXLCX: 9.767 @ avg 11.7313 = $108.02 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $44.40 (sync) · TQQQ: 0.243 @ avg 82.0988 = $11.16 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $5.08 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'
-- **הפעילות שלי (My activity)** [`activity`]: 712 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
+- **הפעילות שלי (My activity)** [`activity`]: 713 events since 2026-05-30T16:00:00Z; filters: dates, type, ticker, source, search
   - choice ⬇️ CSV / Excel: click → downloads the filtered timeline
 - **חיבורים (Connections)** [`connections`]: research ok at 2026-12-11T22:43:44Z; TQQQ run success; data check warn
 - **השאלות היומיות לאנליסט (The analyst's daily questions)** [`questions`]: the analyst's daily questions: this morning's answers (view + confidence + tickers) next to the previous day's, 'view changed' marks, and how its ticker views did vs QQQ after 5 days

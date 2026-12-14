@@ -1,15 +1,28 @@
 # My activity
 
-Generated 2026-12-12T11:03:12Z. Every event in the app, newest first (713 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-14T11:16:19Z. Every event in the app, newest first (726 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-14 11:16 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.27 FDFIX at about $30.07 | 1.59 → 1.857 |
+| 2026-12-14 11:16 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you bought about 0.23 FITFX at about $17.27 | 3.687 → 3.914 |
+| 2026-12-14 11:16 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.02 FLAPX at about $24.17 | 0.381 → 0.405 |
+| 2026-12-14 11:16 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.02 FLXSX at about $19.09 | 0.28 → 0.302 |
+| 2026-12-14 11:16 | deposit_inferred | sync |  | inferred deposit of $29.19 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 74.26 → 29.19 |
 | 2026-12-12 05:49 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
 | 2026-12-11 22:47 | doctor | workflow |  | doctor fixed: The value moved +24% on 2026-12-10 without a deposit or withdrawal to explain it |  |
 | 2026-12-11 19:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 14:15): 0 orders, 0 rejected ($0.076) |  |
 | 2026-12-11 18:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 13:15): 0 orders, 0 rejected ($0.077) |  |
 | 2026-12-11 17:31 | deposit_inferred | sync |  | inferred deposit of $74.26 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 74.26 |
 | 2026-12-11 16:16 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.076) |  |
+| 2026-12-11 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 1.7 FLGXX @ 1.00 ($-1.70) |  |
+| 2026-12-11 16:00 | trade | sync | FLXSX | sync (Fidelity · Brokerage 1): buy 0.022 FLXSX @ 19.12 ($-0.42) |  |
+| 2026-12-11 16:00 | trade | sync | FDFIX | sync (Fidelity · Brokerage 1): buy 0.267 FDFIX @ 30.08 ($-8.03) |  |
+| 2026-12-11 16:00 | trade | sync | FITFX | sync (Fidelity · Brokerage 1): buy 0.227 FITFX @ 17.28 ($-3.92) |  |
+| 2026-12-11 16:00 | trade | sync | FLAPX | sync (Fidelity · Brokerage 1): buy 0.024 FLAPX @ 24.25 ($-0.58) |  |
+| 2026-12-11 16:00 | dividend | sync | FITFX | sync (Fidelity · Brokerage 1): dividend FITFX ($1.56) |  |
+| 2026-12-11 16:00 | dividend | sync | FXINX | sync (Fidelity · Brokerage 1): dividend FXINX ($0.14) |  |
+| 2026-12-11 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): sell 29.86 FLGXX @ 1.00 ($29.86) |  |
 | 2026-12-11 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-11 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.098) |  |
 | 2026-12-11 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-11) |  |

@@ -1,12 +1,12 @@
 # My app — current state
 
-Generated 2026-12-14T17:31:21Z · market session 2026-12-11 · app version 2a9b64 · 738 tests
+Generated 2026-12-14T21:16:15Z · market session 2026-12-11 · app version c0e7c5 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
 ## 🏠 Today (what the cards show)
 - Status light: **green** — TQQQ is OUT
-- Account value $290.35 · today +0.00 · profit vs deposits -67.03 (-18.8%) · deposited $357.38
+- Account value $290.15 · today +0.00 · profit vs deposits -67.23 (-18.8%) · deposited $357.38
 - What changed since yesterday: Top 5: in LLY, AMGN; out MRNA, BIIB
 - Claude says (2026-12-10): Data covers the session of Thursday, December 10, 2026. Run Friday Dec 11, about 7:00 AM ET (Miami time); pre-market checked with SquawkNews (to 3:15 AM ET), Yahoo Finance (4:18 AM and 6:00 AM ET) and Benzinga (5:15 AM ET). / SCORECARD WARNING: 3-month hit rate is 53% (26 of 49 daily views), below 55%. Last 4 weeks: 60% (12 of 20). / SIGNAL: OUT, UNCHANGED (rule E; entry rule D fails 3 of 4). Stop: n/a. 200-day rule: RULE BROKEN. TQQQ $44.38 vs its 200-day ≈$65.6: -32.3% (-$21.2/share). Pre-market Nasdaq-100 futures -0.8% to -1.1% (1-5 AM ET), possibly near flat by 6 AM; TQQQ likely opens about $42.9-44.5 (estimate), far below its 200-day.
 - Top 5 chips: REGN, DIS, PANW, LLY, AMGN · data check: warn
@@ -16,13 +16,13 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Account | Value | Cash | Positions | Deposits |
 |---|---|---|---|---|
 | Fidelity · Brokerage 1 | $274.46 | $16.24 | 8 | $320.19 |
-| Fidelity · Brokerage 4 | $10.92 | $0.05 | 1 | $20.00 |
-| Robinhood · Crypto | $4.97 | $0.00 | 1 | $0.00 |
+| Fidelity · Brokerage 4 | $10.76 | $0.05 | 1 | $20.00 |
+| Robinhood · Crypto | $4.93 | $0.00 | 1 | $0.00 |
 | Fidelity · Brokerage 3 | $0.00 | $0.00 | 0 | $0.00 |
 | Fidelity · Brokerage 2 | $0.00 | $0.00 | 0 | $0.00 |
 | Robinhood · Brokerage (main: TQQQ 200-day rule) | $0.00 | $0.00 | 0 | $17.19 |
 | Robinhood · IRA | $0.00 | $0.00 | 0 | $0.00 |
-| **All accounts** | **$290.35** | $16.29 | 10 | $357.38 |
+| **All accounts** | **$290.15** | $16.29 | 10 | $357.38 |
 
 | Account | Ticker | Shares | Avg cost | Price | Value | P&L | Source |
 |---|---|---|---|---|---|---|---|
@@ -35,18 +35,18 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.33 | $0.97 | -0.01 | sync |
 | Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.39 | $1.56 | -0.04 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $16.24 |  | sync |
-| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 44.72 | $10.87 | -9.08 | sync |
+| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 44.06 | $10.71 | -9.24 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.76 | $4.97 | -4.40 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.76 | $4.93 | -4.44 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
-- Net worth $290.35 · deposits $357.38 · withdrawals $0.00 · cash $16.29 · profit -67.03 (-18.8%)
+- Net worth $290.15 · deposits $357.38 · withdrawals $0.00 · cash $16.29 · profit -67.23 (-18.8%)
 - Allocation: FXLCX 37%, FITFX 23%, FDFIX 19%, Cash 6%, TQQQ 4%, FLAPX 3%, FXINX 3%, FLXSX 2%, XRP-USD 2%, FXSCX 1%, FXMCX 0% · effective exposure 1.02x · 37% of your money is in FXLCX: your real exposure is about 1.0x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-14T17:30:52Z · last attempt 2026-12-14T17:30:52Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-14T21:15:45Z · last attempt 2026-12-14T21:15:45Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -116,14 +116,14 @@ Last 30 days:
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.2% vs QQQ -15.0% after 46 trading days · 16 closed trades, 6 winners · 2 open
-- Started 2026-10-12 with $10,000 · value $9,784.19 · cash $8,783.67 · vs SPY -9.7% · QQQ -15.0% · max drawdown -2.8% · paused: False · blocked: -
+- -2.1% vs QQQ -15.4% after 46 trading days · 16 closed trades, 6 winners · 2 open
+- Started 2026-10-12 with $10,000 · value $9,786.78 · cash $8,783.67 · vs SPY -10.0% · QQQ -15.4% · max drawdown -2.8% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| MCK | 0.566926 | $1,058.34 | $1,056.83 | -0.1% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
-| LMT | 0.661855 | $604.36 | $606.44 | +0.3% | 586.0 | 640.0 | 2026-12-14 | morning_claude, app_top5 | לוקהיד: דפנסיבית מחוץ לבריאות, DCF גבוה מהמחיר ב-39%, אין דוחות עד ינואר; גודל ק |
+| MCK | 0.566926 | $1,058.34 | $1,057.98 | -0.0% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| LMT | 0.661855 | $604.36 | $609.36 | +0.8% | 586.0 | 640.0 | 2026-12-14 | morning_claude, app_top5 | לוקהיד: דפנסיבית מחוץ לבריאות, DCF גבוה מהמחיר ב-39%, אין דוחות עד ינואר; גודל ק |
 
 Closed: 16 · hit rate 38% · avg -1.8% · beat benchmark 50%
 By source: app_top5 n=16 hit 38% avg -1.8%; morning_claude n=12 hit 33% avg -1.8%
@@ -139,17 +139,17 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names with wider s
 
 ## ⚙️ Health
 - Research run 2026-12-11T22:43:44Z (ok), TQQQ run success, data check warn
-- Workflows: Broker sync: in_progress (2026-12-14T17:30); Claude portfolio intraday check: success (2026-12-14T17:15); Claude portfolio decision: success (2026-12-14T16:45); Analyst forecast (before the open): success (2026-12-14T13:45); Collect Claude report: success (2026-12-14T12:15); Daily signals: success (2026-12-12T11:54)
+- Workflows: Broker sync: in_progress (2026-12-14T21:15); Claude portfolio intraday check: success (2026-12-14T20:15); Analyst forecast (before the open): success (2026-12-14T17:45); Claude portfolio decision: success (2026-12-14T16:45); Collect Claude report: success (2026-12-14T12:15); Daily signals: success (2026-12-12T11:54)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: TECH (1); no data for 5+ sessions: KVUE (1)
 
 ## 🗺️ Screens: what each shows and the open choices
-- **היום (Today)** [`today`]: 💰 my money in ALL accounts: $290.35, today +0.00; one line per broker (Robinhood, Fidelity), up to 2 📌 lines of what touches my holdings · 🔮 the analyst's forecast for SPY / QQQ (today / this week), the last scored day, the record · 🤖 Claude's virtual portfolio: value, return, today's orders or 'no orders today'
+- **היום (Today)** [`today`]: 💰 my money in ALL accounts: $290.15, today +0.00; one line per broker (Robinhood, Fidelity), up to 2 📌 lines of what touches my holdings · 🔮 the analyst's forecast for SPY / QQQ (today / this week), the last scored day, the record · 🤖 Claude's virtual portfolio: value, return, today's orders or 'no orders today'
 - **התיק של Claude (Claude's portfolio)** [`claude_portfolio`]: the VIRTUAL $10,000 portfolio Claude trades once a day on its own judgment: value vs benchmark and QQQ, open positions with stop/target/thesis/source, closed trades with lessons, results by idea source, journal; your controls (close, block, pause, idea)
 - **מניה (A stock)** [`stock`]: any stock: score + plain sentence, fundamentals, chart, factor bars, news vs Claude, insiders, headlines; 💰 what it is worth: the nightly model (or build one now) with its A/B/C grade, what the price implies, the football field and the Excel file
 - **Claude (Claude)** [`chat`]: the in-app Claude analyst (a bottom tab; opens with a 3-line 'what is happening now' from the live context): explains screens, numbers and choices, opens screens, proposes changes you approve; can read the app's code and propose a code fix (a diff card; 'אשר ופתח PR' opens a GitHub Pull Request you merge yourself)
 - **מתקדם (Advanced)** [`more`]: ⚙️ Advanced (from 🏠's ⚙️): my portfolio (edit · log · connections, a button row on top of each) + language + reload + download my data + copy for Claude
-- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $290.35; money in $357.38; profit -67.03 · FDFIX: 1.857 @ avg 30.7216 = $55.86 (sync) · FITFX: 3.914 @ avg 18.9908 = $67.63 (sync) · FLAPX: 0.405 @ avg 24.642 = $9.82 (sync) · FLXSX: 0.302 @ avg 19.8675 = $5.77 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.58 (sync) · FXLCX: 9.767 @ avg 11.7313 = $108.02 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $16.24 (sync) · TQQQ: 0.243 @ avg 82.0988 = $10.87 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $4.97 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
+- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $290.15; money in $357.38; profit -67.23 · FDFIX: 1.857 @ avg 30.7216 = $55.86 (sync) · FITFX: 3.914 @ avg 18.9908 = $67.63 (sync) · FLAPX: 0.405 @ avg 24.642 = $9.82 (sync) · FLXSX: 0.302 @ avg 19.8675 = $5.77 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.58 (sync) · FXLCX: 9.767 @ avg 11.7313 = $108.02 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.97 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.56 (sync) · CASH:  @ avg None = $16.24 (sync) · TQQQ: 0.243 @ avg 82.0988 = $10.71 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $4.93 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'

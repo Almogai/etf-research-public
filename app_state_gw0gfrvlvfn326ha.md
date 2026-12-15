@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-15T13:27:12Z · market session 2026-12-14 · app version bbf6c5 · 738 tests
+Generated 2026-12-15T14:46:03Z · market session 2026-12-14 · app version 5f0ffd · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -28,14 +28,14 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 |---|---|---|---|---|---|---|---|
 | Fidelity · Brokerage 1 | FDFIX | 1.857 | 30.72 | 29.74 | $55.23 | -1.82 | sync |
 | Fidelity · Brokerage 1 | FITFX | 3.914 | 18.99 | 17.06 | $66.77 | -7.56 | sync |
-| Fidelity · Brokerage 1 | FLAPX | 0.405 | 24.64 | 24.01 | $9.72 | -0.26 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.302 | 19.87 | 18.93 | $5.72 | -0.28 | sync |
+| Fidelity · Brokerage 1 | FLAPX | 0.405 | 24.64 | 24.00 | $9.72 | -0.26 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.302 | 19.87 | 18.94 | $5.72 | -0.28 | sync |
 | Fidelity · Brokerage 1 | FXINX | 0.767 | 12.01 | 11.03 | $8.46 | -0.75 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 10.94 | $106.85 | -7.73 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.21 | $0.96 | -0.02 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.29 | $1.55 | -0.05 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.16 | $0.96 | -0.02 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.31 | $1.55 | -0.05 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $3.29 |  | sync |
-| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 44.06 | $10.71 | -9.24 | sync |
+| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 44.07 | $10.71 | -9.24 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
@@ -116,14 +116,14 @@ Last 30 days:
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.1% vs QQQ -15.9% after 46 trading days · 16 closed trades, 6 winners · 2 open
-- Started 2026-10-12 with $10,000 · value $9,785.61 · cash $8,783.67 · vs SPY -10.4% · QQQ -15.9% · max drawdown -2.8% · paused: False · blocked: -
+- -2.2% vs QQQ -15.2% after 47 trading days · 16 closed trades, 6 winners · 2 open
+- Started 2026-10-12 with $10,000 · value $9,784.74 · cash $8,783.67 · vs SPY -10.1% · QQQ -15.2% · max drawdown -2.8% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| MCK | 0.566926 | $1,058.34 | $1,054.81 | -0.3% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
-| LMT | 0.661855 | $604.36 | $610.31 | +1.0% | 586.0 | 640.0 | 2026-12-14 | morning_claude, app_top5 | לוקהיד: דפנסיבית מחוץ לבריאות, DCF גבוה מהמחיר ב-39%, אין דוחות עד ינואר; גודל ק |
+| MCK | 0.566926 | $1,058.34 | $1,052.32 | -0.6% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| LMT | 0.661855 | $604.36 | $611.13 | +1.1% | 586.0 | 640.0 | 2026-12-14 | morning_claude, app_top5 | לוקהיד: דפנסיבית מחוץ לבריאות, DCF גבוה מהמחיר ב-39%, אין דוחות עד ינואר; גודל ק |
 
 Closed: 16 · hit rate 38% · avg -1.8% · beat benchmark 50%
 By source: app_top5 n=16 hit 38% avg -1.8%; morning_claude n=12 hit 33% avg -1.8%
@@ -139,7 +139,7 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names with wider s
 
 ## ⚙️ Health
 - Research run 2026-12-14T22:42:50Z (ok), TQQQ run success, data check warn
-- Workflows: Broker sync: in_progress (2026-12-15T13:26); Analyst forecast (before the open): success (2026-12-15T13:05); Claude portfolio decision: success (2026-12-15T13:01); Collect Claude report: success (2026-12-15T12:15); Claude portfolio intraday check: success (2026-12-15T12:00); Daily signals: success (2026-12-14T22:30)
+- Workflows: Claude portfolio decision: in_progress (2026-12-15T14:45); Analyst forecast (before the open): success (2026-12-15T13:45); Broker sync: success (2026-12-15T13:26); Collect Claude report: success (2026-12-15T12:15); Claude portfolio intraday check: success (2026-12-15T12:00); Daily signals: success (2026-12-14T22:30)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: AES, TECH (2); no data for 5+ sessions: KVUE (1)
 

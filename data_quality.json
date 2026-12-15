@@ -1,174 +1,174 @@
 {
- "generated_utc": "2026-12-14T22:33:35Z",
- "session_date": "2026-12-14",
+ "generated_utc": "2026-12-15T22:34:12Z",
+ "session_date": "2026-12-15",
  "status": "warn",
  "reasons": [
-  "no price for the latest session: AES, TECH (2)",
-  "no data for 5+ sessions: KVUE (1)"
+  "no price for the latest session: AES (1)",
+  "no data for 5+ sessions: KVUE, TECH (2)"
  ],
  "second_source": "Nasdaq (api.nasdaq.com), else Finnhub",
  "tolerance": 0.005,
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 631.8,
-   "theirs": 631.8,
+   "ours": 626.53,
+   "theirs": 626.53,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 697.43,
-   "theirs": 697.43,
+   "ours": 688.57,
+   "theirs": 688.57,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 44.06,
-   "theirs": 44.06,
+   "ours": 42.94,
+   "theirs": 42.94,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "CHTR",
-   "ours": 174.55,
-   "theirs": 174.55,
+   "ticker": "PANW",
+   "ours": 439.64,
+   "theirs": 439.64,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MGM",
-   "ours": 32.88,
-   "theirs": 32.88,
+   "ticker": "CSGP",
+   "ours": 30.09,
+   "theirs": 30.09,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NVR",
-   "ours": 5201.7402,
-   "theirs": 5201.74,
+   "ticker": "WDAY",
+   "ours": 161.22,
+   "theirs": 161.22,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BX",
-   "ours": 110.78,
-   "theirs": 110.78,
+   "ticker": "KKR",
+   "ours": 85.04,
+   "theirs": 85.04,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "APD",
-   "ours": 291.97,
-   "theirs": 291.97,
+   "ticker": "NEE",
+   "ours": 79.2,
+   "theirs": 79.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "IBM",
-   "ours": 270.75,
-   "theirs": 270.75,
+   "ticker": "DELL",
+   "ours": 298.3,
+   "theirs": 298.3,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EQT",
-   "ours": 48.63,
-   "theirs": 48.63,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CBRE",
-   "ours": 131.84,
-   "theirs": 131.84,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MCO",
-   "ours": 468.08,
-   "theirs": 468.08,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "BF-B",
-   "ours": 28.57,
-   "theirs": 28.57,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "ALNY",
-   "ours": 168.07,
-   "theirs": 168.07,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CRWD",
-   "ours": 227.34,
-   "theirs": 227.34,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CPT",
-   "ours": 98.19,
-   "theirs": 98.19,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "ANET",
-   "ours": 189.23,
-   "theirs": 189.23,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "SJM",
-   "ours": 127.48,
-   "theirs": 127.48,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "FE",
-   "ours": 44.35,
-   "theirs": 44.35,
+   "ticker": "HRL",
+   "ours": 18.75,
+   "theirs": 18.75,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "BLK",
-   "ours": 1072.26,
-   "theirs": 1072.26,
+   "ours": 1061.13,
+   "theirs": 1061.13,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EVRG",
-   "ours": 81.31,
-   "theirs": 81.31,
+   "ticker": "JBL",
+   "ours": 237.56,
+   "theirs": 237.56,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "COHR",
-   "ours": 252.12,
-   "theirs": 252.12,
+   "ticker": "CI",
+   "ours": 249.53,
+   "theirs": 249.53,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FFIV",
-   "ours": 394.22,
-   "theirs": 394.22,
+   "ticker": "LLY",
+   "ours": 1347.48,
+   "theirs": 1347.48,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ASML",
+   "ours": 1271.99,
+   "theirs": 1271.99,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "IP",
+   "ours": 29.72,
+   "theirs": 29.72,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "COP",
+   "ours": 123.04,
+   "theirs": 123.04,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "SNDK",
+   "ours": 82.25,
+   "theirs": 82.25,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "VZ",
+   "ours": 47.8,
+   "theirs": 47.8,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "DVA",
+   "ours": 157.44,
+   "theirs": 157.44,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "TSCO",
+   "ours": 34.3,
+   "theirs": 34.3,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "NDSN",
+   "ours": 319.09,
+   "theirs": 319.09,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "LMT",
+   "ours": 588.22,
+   "theirs": 588.22,
    "diff": 0.0,
    "status": "ok"
   }
@@ -176,11 +176,11 @@
  "tqqq_verified": true,
  "problems": {
   "stale": [
-   "AES",
-   "TECH"
+   "AES"
   ],
   "stopped": [
-   "KVUE"
+   "KVUE",
+   "TECH"
   ],
   "missing_days": {},
   "big_jumps": [],

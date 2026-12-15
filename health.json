@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-14T22:42:50Z",
-  "session_date": "2026-12-14",
+  "generated_utc": "2026-12-15T22:43:30Z",
+  "session_date": "2026-12-15",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 505,
-  "started_utc": "2026-12-14T22:32:34Z",
-  "duration_secs": 615.3,
+  "headlines_collected": 642,
+  "started_utc": "2026-12-15T22:32:24Z",
+  "duration_secs": 665.4,
   "status": "ok",
-  "last_success_utc": "2026-12-14T22:42:50Z",
+  "last_success_utc": "2026-12-15T22:43:30Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 52.2
+      "secs": 101.7
     },
     "data_quality": {
       "status": "ok",
-      "secs": 8.4
+      "secs": 5.6
     },
     "screener": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 1.4
     },
     "events": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "sectors": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 6.3
     },
     "news": {
       "status": "ok",
-      "secs": 63.0
+      "secs": 65.1
     },
     "sec": {
       "status": "ok",
-      "secs": 20.7
+      "secs": 21.5
     },
     "smart_money": {
       "status": "ok",
-      "secs": 70.4
+      "secs": 72.5
     },
     "history": {
       "status": "ok",
-      "secs": 56.1
+      "secs": 57.8
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 149.2
+      "secs": 175.5
     },
     "news_score": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.6
+      "secs": 0.8
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.4
     },
     "scorecard": {
       "status": "ok",
@@ -79,7 +79,7 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 1.4
     },
     "learning": {
       "status": "skipped",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "feed": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 117.9
+      "secs": 115.6
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 44.1
+      "secs": 4.0
     },
     "options": {
       "status": "ok",
-      "secs": 8.0
+      "secs": 12.2
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.3
     },
     "macro": {
       "status": "ok",
-      "secs": 15.8
+      "secs": 16.0
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 2.7
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,7 +127,7 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 0.9
+      "secs": 2.6
     },
     "pro_review": {
       "status": "ok",
@@ -135,15 +135,15 @@
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.9
     },
     "market": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "summary": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.3
     },
     "changes": {
       "status": "ok",
@@ -157,30 +157,30 @@
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1023,
-      "google_rss": 2072,
+      "yahoo_rss": 1037,
+      "google_rss": 2364,
       "stocks": 55,
-      "headlines": 505
+      "headlines": 642
     },
     "sec": {
       "ok": 55,
-      "requests": 141,
+      "requests": 153,
       "missing": 0
     },
     "smart_money": {
-      "requests": 39,
+      "requests": 397,
       "errors": {},
-      "filings_in_window": 1905,
-      "downloaded": 0,
+      "filings_in_window": 2273,
+      "downloaded": 368,
       "backlog": 0,
-      "index_days_missing": 6
+      "index_days_missing": 1
     }
   },
   "hot_top5": [
-    "REGN",
-    "DIS",
-    "PANW",
     "LLY",
+    "PANW",
+    "DIS",
+    "REGN",
     "MA"
   ]
 }

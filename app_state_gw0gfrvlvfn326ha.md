@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-16T11:16:26Z · market session 2026-12-15 · app version 73ede4 · 738 tests
+Generated 2026-12-16T11:56:13Z · market session 2026-12-15 · app version 6ee56c · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -46,7 +46,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 
 - Net worth $274.10 · deposits $328.19 · withdrawals $0.00 · cash $3.34 · profit -54.09 (-16.5%)
 - Allocation: FXLCX 39%, FITFX 24%, FDFIX 20%, TQQQ 4%, FLAPX 4%, FXINX 3%, FLXSX 2%, XRP-USD 2%, Cash 1%, FXSCX 1%, FXMCX 0% · effective exposure 1.07x · 39% of your money is in FXLCX: your real exposure is about 1.1x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-16T11:15:48Z · last attempt 2026-12-16T11:15:48Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-16T11:55:47Z · last attempt 2026-12-16T11:55:47Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -140,7 +140,7 @@ Hypotheses / rules: [rule, n=15] Entering only low-volatility names with wider s
 
 ## ⚙️ Health
 - Research run 2026-12-15T22:43:30Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-16T11:15); Daily signals: success (2026-12-16T09:54); Broker sync: success (2026-12-16T09:29); Analyst forecast (before the open): success (2026-12-16T08:09); Claude portfolio decision: success (2026-12-16T07:47); Claude portfolio intraday check: success (2026-12-16T07:22)
+- Workflows: Collect Claude report: in_progress (2026-12-16T11:55); Daily signals: success (2026-12-16T09:54); Broker sync: success (2026-12-16T09:29); Analyst forecast (before the open): success (2026-12-16T08:09); Claude portfolio decision: success (2026-12-16T07:47); Claude portfolio intraday check: success (2026-12-16T07:22)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: AES (1); no data for 5+ sessions: KVUE, TECH (2)
 

@@ -1,6 +1,6 @@
 # My activity
 
-Generated 2026-12-16T08:08:47Z. Every event in the app, newest first (740 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-16T09:30:53Z. Every event in the app, newest first (740 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|

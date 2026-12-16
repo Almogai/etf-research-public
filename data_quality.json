@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-15T22:34:12Z",
- "session_date": "2026-12-15",
+ "generated_utc": "2026-12-16T22:33:59Z",
+ "session_date": "2026-12-16",
  "status": "warn",
  "reasons": [
   "no price for the latest session: AES (1)",
@@ -11,164 +11,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 626.53,
-   "theirs": 626.53,
+   "ours": 638.94,
+   "theirs": 638.94,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 688.57,
-   "theirs": 688.57,
+   "ours": 696.15,
+   "theirs": 696.15,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 42.94,
-   "theirs": 42.94,
+   "ours": 45.45,
+   "theirs": 45.45,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "PANW",
-   "ours": 439.64,
-   "theirs": 439.64,
+   "ticker": "CARR",
+   "ours": 49.09,
+   "theirs": 49.09,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CSGP",
-   "ours": 30.09,
-   "theirs": 30.09,
+   "ticker": "TKO",
+   "ours": 221.29,
+   "theirs": 221.29,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "WDAY",
-   "ours": 161.22,
-   "theirs": 161.22,
+   "ticker": "GEV",
+   "ours": 767.07,
+   "theirs": 767.07,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KKR",
-   "ours": 85.04,
-   "theirs": 85.04,
+   "ticker": "WY",
+   "ours": 19.28,
+   "theirs": 19.28,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NEE",
-   "ours": 79.2,
-   "theirs": 79.2,
+   "ticker": "VRT",
+   "ours": 181.13,
+   "theirs": 181.13,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DELL",
-   "ours": 298.3,
-   "theirs": 298.3,
+   "ticker": "EL",
+   "ours": 105.5,
+   "theirs": 105.5,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HRL",
-   "ours": 18.75,
-   "theirs": 18.75,
+   "ticker": "IR",
+   "ours": 82.51,
+   "theirs": 82.51,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BLK",
-   "ours": 1061.13,
-   "theirs": 1061.13,
+   "ticker": "BG",
+   "ours": 86.35,
+   "theirs": 86.35,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "JBL",
-   "ours": 237.56,
-   "theirs": 237.56,
+   "ticker": "AXON",
+   "ours": 391.28,
+   "theirs": 391.28,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CI",
-   "ours": 249.53,
-   "theirs": 249.53,
+   "ticker": "UNP",
+   "ours": 275.75,
+   "theirs": 275.75,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "LLY",
-   "ours": 1347.48,
-   "theirs": 1347.48,
+   "ticker": "ZBH",
+   "ours": 104.15,
+   "theirs": 104.15,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ASML",
-   "ours": 1271.99,
-   "theirs": 1271.99,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "IP",
-   "ours": 29.72,
-   "theirs": 29.72,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "COP",
-   "ours": 123.04,
-   "theirs": 123.04,
+   "ticker": "MMM",
+   "ours": 178.65,
+   "theirs": 178.65,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SNDK",
-   "ours": 82.25,
-   "theirs": 82.25,
+   "ours": 92.01,
+   "theirs": 92.01,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "VZ",
-   "ours": 47.8,
-   "theirs": 47.8,
+   "ticker": "MRK",
+   "ours": 134.27,
+   "theirs": 134.27,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DVA",
-   "ours": 157.44,
-   "theirs": 157.44,
+   "ticker": "AMZN",
+   "ours": 250.29,
+   "theirs": 250.29,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TSCO",
-   "ours": 34.3,
-   "theirs": 34.3,
+   "ticker": "TDG",
+   "ours": 1236.03,
+   "theirs": 1236.03,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NDSN",
-   "ours": 319.09,
-   "theirs": 319.09,
+   "ticker": "TFC",
+   "ours": 40.81,
+   "theirs": 40.81,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "LMT",
-   "ours": 588.22,
-   "theirs": 588.22,
+   "ticker": "DHR",
+   "ours": 231.24,
+   "theirs": 231.24,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "NXPI",
+   "ours": 252.66,
+   "theirs": 252.66,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "DDOG",
+   "ours": 186.3,
+   "theirs": 186.3,
    "diff": 0.0,
    "status": "ok"
   }

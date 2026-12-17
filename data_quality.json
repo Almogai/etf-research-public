@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-16T22:33:59Z",
- "session_date": "2026-12-16",
+ "generated_utc": "2026-12-17T22:34:22Z",
+ "session_date": "2026-12-17",
  "status": "warn",
  "reasons": [
   "no price for the latest session: AES (1)",
@@ -11,164 +11,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 638.94,
-   "theirs": 638.94,
+   "ours": 667.39,
+   "theirs": 667.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 696.15,
-   "theirs": 696.15,
+   "ours": 719.14,
+   "theirs": 719.14,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 45.45,
-   "theirs": 45.45,
+   "ours": 51.51,
+   "theirs": 51.51,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "CARR",
-   "ours": 49.09,
-   "theirs": 49.09,
+   "ticker": "CCI",
+   "ours": 88.11,
+   "theirs": 88.11,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TKO",
-   "ours": 221.29,
-   "theirs": 221.29,
+   "ticker": "NEE",
+   "ours": 81.33,
+   "theirs": 81.33,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GEV",
-   "ours": 767.07,
-   "theirs": 767.07,
+   "ticker": "RL",
+   "ours": 375.99,
+   "theirs": 375.99,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "WY",
-   "ours": 19.28,
-   "theirs": 19.28,
+   "ticker": "BA",
+   "ours": 152.2,
+   "theirs": 152.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "VRT",
-   "ours": 181.13,
-   "theirs": 181.13,
+   "ticker": "LULU",
+   "ours": 92.37,
+   "theirs": 92.37,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EL",
-   "ours": 105.5,
-   "theirs": 105.5,
+   "ticker": "PPG",
+   "ours": 113.99,
+   "theirs": 113.99,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "IR",
-   "ours": 82.51,
-   "theirs": 82.51,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "BG",
-   "ours": 86.35,
-   "theirs": 86.35,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "AXON",
-   "ours": 391.28,
-   "theirs": 391.28,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "UNP",
-   "ours": 275.75,
-   "theirs": 275.75,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "ZBH",
-   "ours": 104.15,
-   "theirs": 104.15,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MMM",
-   "ours": 178.65,
-   "theirs": 178.65,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "SNDK",
-   "ours": 92.01,
-   "theirs": 92.01,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MRK",
-   "ours": 134.27,
-   "theirs": 134.27,
+   "ticker": "EXR",
+   "ours": 155.23,
+   "theirs": 155.23,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "AMZN",
-   "ours": 250.29,
-   "theirs": 250.29,
+   "ours": 259.43,
+   "theirs": 259.43,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TDG",
-   "ours": 1236.03,
-   "theirs": 1236.03,
+   "ticker": "MTB",
+   "ours": 187.96,
+   "theirs": 187.96,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "TFC",
-   "ours": 40.81,
-   "theirs": 40.81,
+   "ticker": "APO",
+   "ours": 113.34,
+   "theirs": 113.34,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DHR",
-   "ours": 231.24,
-   "theirs": 231.24,
+   "ticker": "BR",
+   "ours": 190.98,
+   "theirs": 190.98,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NXPI",
-   "ours": 252.66,
-   "theirs": 252.66,
+   "ticker": "PKG",
+   "ours": 230.88,
+   "theirs": 230.88,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "DDOG",
-   "ours": 186.3,
-   "theirs": 186.3,
+   "ticker": "WRB",
+   "ours": 71.68,
+   "theirs": 71.68,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "RF",
+   "ours": 23.92,
+   "theirs": 23.92,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ZTS",
+   "ours": 78.7,
+   "theirs": 78.7,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "KO",
+   "ours": 92.79,
+   "theirs": 92.79,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "YUM",
+   "ours": 163.93,
+   "theirs": 163.93,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "HUM",
+   "ours": 429.11,
+   "theirs": 429.11,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "CPRT",
+   "ours": 32.57,
+   "theirs": 32.57,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "RJF",
+   "ours": 149.87,
+   "theirs": 149.87,
    "diff": 0.0,
    "status": "ok"
   }

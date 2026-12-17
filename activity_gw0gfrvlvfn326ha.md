@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-17T17:54:28Z. Every event in the app, newest first (751 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-17T21:16:15Z. Every event in the app, newest first (752 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-17 19:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 14:15): 0 orders, 0 rejected ($0.076) |  |
 | 2026-12-17 17:12 | deposit_inferred | sync |  | inferred deposit of $33.29 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 33.29 |
 | 2026-12-17 16:15 | claude_portfolio | workflow |  | Claude portfolio decision (intraday 11:15): 0 orders, 0 rejected ($0.078) |  |
 | 2026-12-17 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.090) |  |

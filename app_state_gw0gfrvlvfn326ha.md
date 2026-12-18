@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-18T11:16:43Z · market session 2026-12-17 · app version b69441 · 738 tests
+Generated 2026-12-18T11:56:25Z · market session 2026-12-17 · app version 5932e1 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -17,7 +17,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 |---|---|---|---|---|
 | Fidelity · Brokerage 1 | $294.97 | $33.29 | 8 | $354.29 |
 | Fidelity · Brokerage 4 | $12.57 | $0.05 | 1 | $20.00 |
-| Robinhood · Crypto | $4.95 | $0.00 | 1 | $0.00 |
+| Robinhood · Crypto | $4.94 | $0.00 | 1 | $0.00 |
 | Fidelity · Brokerage 3 | $0.00 | $0.00 | 0 | $0.00 |
 | Fidelity · Brokerage 2 | $0.00 | $0.00 | 0 | $0.00 |
 | Robinhood · Brokerage (main: TQQQ 200-day rule) | $0.00 | $0.00 | 0 | $17.19 |
@@ -40,13 +40,13 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.76 | $4.95 | -4.42 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.76 | $4.94 | -4.43 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
 - Net worth $312.48 · deposits $391.48 · withdrawals $0.00 · cash $33.34 · profit -79.00 (-20.2%)
 - Allocation: FXLCX 35%, FITFX 22%, FDFIX 18%, Cash 11%, TQQQ 4%, FLAPX 3%, FXINX 3%, FLXSX 2%, XRP-USD 2%, FXSCX 0%, FXMCX 0% · effective exposure 0.97x · 35% of your money is in FXLCX: your real exposure is about 1.0x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-18T11:15:57Z · last attempt 2026-12-18T11:15:57Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-18T11:55:59Z · last attempt 2026-12-18T11:55:59Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -138,7 +138,7 @@ Hypotheses / rules: [rule, n=17] In a stressed market (VIX above 25, QQQ below i
 
 ## ⚙️ Health
 - Research run 2026-12-17T22:42:48Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-18T11:15); Daily signals: success (2026-12-18T01:36); Broker sync: success (2026-12-18T00:31); Claude portfolio intraday check: success (2026-12-17T23:38); Analyst forecast (before the open): success (2026-12-17T21:29); Claude portfolio decision: success (2026-12-17T20:48)
+- Workflows: Collect Claude report: in_progress (2026-12-18T11:55); Daily signals: success (2026-12-18T01:36); Broker sync: success (2026-12-18T00:31); Claude portfolio intraday check: success (2026-12-17T23:38); Analyst forecast (before the open): success (2026-12-17T21:29); Claude portfolio decision: success (2026-12-17T20:48)
 - Pushes today: 0
 - Errors/warnings (3 days): no price for the latest session: AES (1); no data for 5+ sessions: KVUE, TECH (2)
 
@@ -148,7 +148,7 @@ Hypotheses / rules: [rule, n=17] In a stressed market (VIX above 25, QQQ below i
 - **מניה (A stock)** [`stock`]: any stock: score + plain sentence, fundamentals, chart, factor bars, news vs Claude, insiders, headlines; 💰 what it is worth: the nightly model (or build one now) with its A/B/C grade, what the price implies, the football field and the Excel file
 - **Claude (Claude)** [`chat`]: the in-app Claude analyst (a bottom tab; opens with a 3-line 'what is happening now' from the live context): explains screens, numbers and choices, opens screens, proposes changes you approve; can read the app's code and propose a code fix (a diff card; 'אשר ופתח PR' opens a GitHub Pull Request you merge yourself)
 - **מתקדם (Advanced)** [`more`]: ⚙️ Advanced (from 🏠's ⚙️): my portfolio (edit · log · connections, a button row on top of each) + language + reload + download my data + copy for Claude
-- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $312.48; money in $391.48; profit -79.00 · FDFIX: 1.857 @ avg 30.7216 = $56.92 (sync) · FITFX: 3.914 @ avg 18.9908 = $67.67 (sync) · FLAPX: 0.405 @ avg 24.642 = $9.87 (sync) · FLXSX: 0.302 @ avg 19.8675 = $5.82 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.57 (sync) · FXLCX: 9.767 @ avg 11.7313 = $110.27 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.98 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.57 (sync) · CASH:  @ avg None = $33.29 (sync) · TQQQ: 0.243 @ avg 82.0988 = $12.52 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $4.95 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
+- **ניהול התיק (Manage my money)** [`portfolio`]: net worth $312.48; money in $391.48; profit -79.00 · FDFIX: 1.857 @ avg 30.7216 = $56.92 (sync) · FITFX: 3.914 @ avg 18.9908 = $67.67 (sync) · FLAPX: 0.405 @ avg 24.642 = $9.87 (sync) · FLXSX: 0.302 @ avg 19.8675 = $5.82 (sync) · FXINX: 0.767 @ avg 12.0078 = $8.57 (sync) · FXLCX: 9.767 @ avg 11.7313 = $110.27 (sync) · FXMCX: 0.086 @ avg 11.3953 = $0.98 (sync) · FXSCX: 0.137 @ avg 11.6788 = $1.57 (sync) · CASH:  @ avg None = $33.29 (sync) · TQQQ: 0.243 @ avg 82.0988 = $12.52 (sync) · CASH:  @ avg None = $0.05 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync) · XRP-USD: 6.506 @ avg 1.44 = $4.94 (sync) · CASH:  @ avg None = $0.00 (sync) · CASH:  @ avg None = $0.00 (sync)
   - choice ➕ עסקה חדשה (new trade): buy/sell + ticker + shares + price → שמור עסקה → adds the trade, updates units, average cost and cash; the TQQQ rule uses its 200-day average, not the share count
   - choice ↩️ בטל את השינוי האחרון: click → restores the previous portfolio.yaml ⚠️ overwrites the current holdings
   - choice 📥 ייבוא קובץ מהברוקר: upload a CSV/XLSX/XLS → shows a preview; nothing is saved until 'אשר ושמור'

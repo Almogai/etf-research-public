@@ -1,184 +1,182 @@
 {
- "generated_utc": "2026-12-17T22:34:22Z",
- "session_date": "2026-12-17",
+ "generated_utc": "2026-12-18T22:34:28Z",
+ "session_date": "2026-12-18",
  "status": "warn",
  "reasons": [
-  "no price for the latest session: AES (1)",
-  "no data for 5+ sessions: KVUE, TECH (2)"
+  "no data for 5+ sessions: AES, KVUE, TECH (3)"
  ],
  "second_source": "Nasdaq (api.nasdaq.com), else Finnhub",
  "tolerance": 0.005,
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 667.39,
-   "theirs": 667.39,
+   "ours": 677.9,
+   "theirs": 677.9,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 719.14,
-   "theirs": 719.14,
+   "ours": 727.39,
+   "theirs": 727.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 51.51,
-   "theirs": 51.51,
+   "ours": 53.88,
+   "theirs": 53.88,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "CCI",
-   "ours": 88.11,
-   "theirs": 88.11,
+   "ticker": "QCOM",
+   "ours": 168.85,
+   "theirs": 168.85,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NEE",
-   "ours": 81.33,
-   "theirs": 81.33,
+   "ticker": "AES",
+   "ours": null,
+   "theirs": null,
+   "diff": null,
+   "status": "missing"
+  },
+  {
+   "ticker": "KKR",
+   "ours": 92.24,
+   "theirs": 92.24,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "RL",
-   "ours": 375.99,
-   "theirs": 375.99,
+   "ticker": "LHX",
+   "ours": 264.01,
+   "theirs": 264.01,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BA",
-   "ours": 152.2,
-   "theirs": 152.2,
+   "ticker": "ANET",
+   "ours": 226.2,
+   "theirs": 226.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "LULU",
-   "ours": 92.37,
-   "theirs": 92.37,
+   "ours": 90.66,
+   "theirs": 90.66,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PPG",
-   "ours": 113.99,
-   "theirs": 113.99,
+   "ticker": "TROW",
+   "ours": 94.13,
+   "theirs": 94.13,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EXR",
-   "ours": 155.23,
-   "theirs": 155.23,
+   "ticker": "V",
+   "ours": 428.21,
+   "theirs": 428.21,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AMZN",
-   "ours": 259.43,
-   "theirs": 259.43,
+   "ticker": "DXCM",
+   "ours": 79.15,
+   "theirs": 79.15,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MTB",
-   "ours": 187.96,
-   "theirs": 187.96,
+   "ticker": "IVZ",
+   "ours": 27.82,
+   "theirs": 27.82,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "APO",
-   "ours": 113.34,
-   "theirs": 113.34,
+   "ticker": "REG",
+   "ours": 72.72,
+   "theirs": 72.72,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "BR",
-   "ours": 190.98,
-   "theirs": 190.98,
+   "ticker": "WDAY",
+   "ours": 164.01,
+   "theirs": 164.01,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PKG",
-   "ours": 230.88,
-   "theirs": 230.88,
+   "ticker": "SO",
+   "ours": 91.78,
+   "theirs": 91.78,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "WRB",
-   "ours": 71.68,
-   "theirs": 71.68,
+   "ticker": "GD",
+   "ours": 367.42,
+   "theirs": 367.42,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "RF",
-   "ours": 23.92,
-   "theirs": 23.92,
+   "ticker": "AIZ",
+   "ours": 299.92,
+   "theirs": 299.92,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ZTS",
-   "ours": 78.7,
-   "theirs": 78.7,
+   "ticker": "D",
+   "ours": 65.38,
+   "theirs": 65.38,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KO",
-   "ours": 92.79,
-   "theirs": 92.79,
+   "ticker": "LOW",
+   "ours": 218.2,
+   "theirs": 218.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "YUM",
-   "ours": 163.93,
-   "theirs": 163.93,
+   "ticker": "MCK",
+   "ours": 1058.97,
+   "theirs": 1058.97,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HUM",
-   "ours": 429.11,
-   "theirs": 429.11,
+   "ticker": "EXPE",
+   "ours": 234.95,
+   "theirs": 234.95,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CPRT",
-   "ours": 32.57,
-   "theirs": 32.57,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "RJF",
-   "ours": 149.87,
-   "theirs": 149.87,
+   "ticker": "MDLZ",
+   "ours": 63.11,
+   "theirs": 63.11,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "tqqq_verified": true,
  "problems": {
-  "stale": [
-   "AES"
-  ],
+  "stale": [],
   "stopped": [
+   "AES",
    "KVUE",
    "TECH"
   ],

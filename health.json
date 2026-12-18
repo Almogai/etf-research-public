@@ -1,21 +1,21 @@
 {
-  "generated_utc": "2026-12-17T22:42:48Z",
-  "session_date": "2026-12-17",
+  "generated_utc": "2026-12-18T22:44:16Z",
+  "session_date": "2026-12-18",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 859,
-  "started_utc": "2026-12-17T22:32:25Z",
-  "duration_secs": 623.1,
+  "headlines_collected": 907,
+  "started_utc": "2026-12-18T22:32:46Z",
+  "duration_secs": 689.7,
   "status": "ok",
-  "last_success_utc": "2026-12-17T22:42:48Z",
+  "last_success_utc": "2026-12-18T22:44:16Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 84.1
+      "secs": 68.9
     },
     "data_quality": {
       "status": "ok",
@@ -23,11 +23,11 @@
     },
     "screener": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 1.4
     },
     "events": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "sectors": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 5.0
+      "secs": 3.6
     },
     "news": {
       "status": "ok",
-      "secs": 71.6
+      "secs": 64.4
     },
     "sec": {
       "status": "ok",
-      "secs": 21.3
+      "secs": 18.8
     },
     "smart_money": {
       "status": "ok",
-      "secs": 40.3
+      "secs": 57.1
     },
     "history": {
       "status": "ok",
-      "secs": 53.7
+      "secs": 51.7
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 165.4
+      "secs": 247.0
     },
     "news_score": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.6
+      "secs": 1.0
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.5
     },
     "scorecard": {
       "status": "ok",
@@ -79,11 +79,11 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.2
+      "secs": 2.0
     },
     "learning": {
-      "status": "skipped",
-      "why": "weekly (Fridays)"
+      "status": "ok",
+      "secs": 1.6
     },
     "self_learning": {
       "status": "ok",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.3
     },
     "feed": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 109.1
+      "secs": 108.7
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 3.8
+      "secs": 4.8
     },
     "options": {
       "status": "ok",
-      "secs": 10.9
+      "secs": 8.4
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.1
     },
     "macro": {
       "status": "ok",
-      "secs": 16.3
+      "secs": 9.8
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 2.6
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,15 +127,15 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 2.1
+      "secs": 1.4
     },
     "pro_review": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.6
+      "secs": 0.5
     },
     "market": {
       "status": "ok",
@@ -143,7 +143,7 @@
     },
     "summary": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.4
     },
     "changes": {
       "status": "ok",
@@ -151,36 +151,44 @@
     },
     "notify": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
+    },
+    "weekly_digest": {
+      "status": "ok",
+      "secs": 0.8
+    },
+    "weekly_review": {
+      "status": "ok",
+      "secs": 0.4
     }
   },
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1039,
-      "google_rss": 3311,
+      "yahoo_rss": 1038,
+      "google_rss": 3186,
       "stocks": 55,
-      "headlines": 859
+      "headlines": 907
     },
     "sec": {
       "ok": 55,
-      "requests": 161,
+      "requests": 149,
       "missing": 0
     },
     "smart_money": {
-      "requests": 182,
+      "requests": 276,
       "errors": {},
-      "filings_in_window": 2388,
-      "downloaded": 157,
+      "filings_in_window": 2394,
+      "downloaded": 252,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "hot_top5": [
+    "DIS",
     "PANW",
     "REGN",
-    "DIS",
     "AMGN",
-    "V"
+    "SHOP"
   ]
 }

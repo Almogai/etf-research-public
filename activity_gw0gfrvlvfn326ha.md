@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-18T21:16:24Z. Every event in the app, newest first (766 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-18T22:46:35Z. Every event in the app, newest first (767 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-18 21:18 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-18 16:45 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.60 FDFIX at about $30.64 | 1.857 → 2.455 |
 | 2026-12-18 16:45 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.05 FLAPX at about $24.20 | 0.405 → 0.455 |
 | 2026-12-18 16:45 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.04 FLXSX at about $19.07 | 0.302 → 0.345 |

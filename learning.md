@@ -1,4 +1,4 @@
-# Weekly learning — 2026-12-11
+# Weekly learning — 2026-12-18
 
 Which factors predicted returns vs QQQ over the following 5 and 20 trading days? **IC** = rank correlation between a factor and the later excess return (+0.05 is useful, 0 is nothing, negative is the wrong way). **Spread** = how much the top 20% of stocks on the factor beat the bottom 20% on average. **t** above 2 means the result was consistent.
 
@@ -6,41 +6,41 @@ Which factors predicted returns vs QQQ over the following 5 and 20 trading days?
 
 | Factor | Horizon | Samples | IC | t | IC > 0 | Top–bottom spread |
 |---|---|---|---|---|---|---|
-| trend | 5 days | 51 | -0.005 | -0.2 | 51% | -0.07% |
-| momentum | 5 days | 51 | -0.001 | -0.0 | 47% | +0.05% |
-| relative_strength | 5 days | 51 | -0.016 | -0.6 | 51% | -0.22% |
-| volatility | 5 days | 51 | -0.010 | -0.5 | 41% | -0.17% |
-| liquidity | 5 days | 51 | -0.006 | -0.3 | 51% | -0.02% |
-| price score (combined) | 5 days | 51 | -0.009 | -0.3 | 49% | -0.08% |
-| trend | 20 days | 13 | +0.012 | 0.3 | 62% | +0.67% |
-| momentum | 20 days | 13 | -0.001 | -0.0 | 54% | +1.04% |
-| relative_strength | 20 days | 13 | -0.005 | -0.1 | 54% | +0.76% |
-| volatility | 20 days | 13 | +0.026 | 0.7 | 46% | -0.39% |
-| liquidity | 20 days | 13 | -0.035 | -1.0 | 46% | -0.37% |
-| price score (combined) | 20 days | 13 | -0.001 | -0.0 | 62% | +0.75% |
+| trend | 5 days | 51 | -0.010 | -0.4 | 51% | -0.15% |
+| momentum | 5 days | 51 | -0.004 | -0.2 | 47% | -0.02% |
+| relative_strength | 5 days | 51 | -0.021 | -0.7 | 51% | -0.33% |
+| volatility | 5 days | 51 | -0.017 | -0.9 | 39% | -0.32% |
+| liquidity | 5 days | 51 | +0.003 | 0.1 | 53% | +0.15% |
+| price score (combined) | 5 days | 51 | -0.012 | -0.5 | 49% | -0.15% |
+| trend | 20 days | 13 | -0.029 | -0.5 | 46% | -1.01% |
+| momentum | 20 days | 13 | -0.035 | -0.7 | 46% | -0.93% |
+| relative_strength | 20 days | 13 | -0.044 | -0.8 | 38% | -0.97% |
+| volatility | 20 days | 13 | -0.022 | -0.5 | 31% | -1.28% |
+| liquidity | 20 days | 13 | +0.011 | 0.2 | 54% | +0.23% |
+| price score (combined) | 20 days | 13 | -0.035 | -0.6 | 46% | -1.14% |
 
-## Live ideas log (205 ideas logged)
+## Live ideas log (230 ideas logged)
 
 | Factor | Horizon | Ideas | IC |
 |---|---|---|---|
-| score | 5 days | 180 | -0.131 |
-| price_score | 5 days | 180 | +0.027 |
-| news_score | 5 days | 180 | -0.283 |
-| s_trend | 5 days | 180 | +0.018 |
-| s_momentum | 5 days | 180 | -0.027 |
-| s_relative_strength | 5 days | 180 | -0.167 |
-| s_volatility | 5 days | 180 | +0.116 |
-| s_liquidity | 5 days | 180 | +0.006 |
-| sentiment | 5 days | 180 | -0.038 |
-| score | 20 days | 110 | -0.287 |
-| price_score | 20 days | 110 | -0.110 |
-| news_score | 20 days | 110 | -0.204 |
-| s_trend | 20 days | 110 | +0.005 |
-| s_momentum | 20 days | 110 | -0.241 |
-| s_relative_strength | 20 days | 110 | -0.245 |
-| s_volatility | 20 days | 110 | +0.149 |
-| s_liquidity | 20 days | 110 | +0.203 |
-| sentiment | 20 days | 110 | -0.149 |
+| score | 5 days | 205 | -0.141 |
+| price_score | 5 days | 205 | +0.040 |
+| news_score | 5 days | 205 | -0.245 |
+| s_trend | 5 days | 205 | +0.012 |
+| s_momentum | 5 days | 205 | +0.005 |
+| s_relative_strength | 5 days | 205 | -0.180 |
+| s_volatility | 5 days | 205 | +0.080 |
+| s_liquidity | 5 days | 205 | -0.004 |
+| sentiment | 5 days | 205 | -0.008 |
+| score | 20 days | 130 | -0.289 |
+| price_score | 20 days | 130 | -0.122 |
+| news_score | 20 days | 130 | -0.223 |
+| s_trend | 20 days | 130 | +0.008 |
+| s_momentum | 20 days | 130 | -0.220 |
+| s_relative_strength | 20 days | 130 | -0.246 |
+| s_volatility | 20 days | 130 | +0.095 |
+| s_liquidity | 20 days | 130 | +0.185 |
+| sentiment | 20 days | 130 | -0.143 |
 
 ## Suggested price-score weights (NOT applied)
 
@@ -75,7 +75,7 @@ Does a stock's headline rating predict its return vs QQQ? Spearman rank correlat
 
 | Horizon | Rater | Cases | IC |
 |---|---|---|---|
-| 5 days | Claude | 570 | +0.02 |
-| 5 days | App (VADER) | 570 | +0.01 |
-| 20 days | Claude | 345 | +0.18 |
-| 20 days | App (VADER) | 345 | -0.10 |
+| 5 days | Claude | 585 | -0.00 |
+| 5 days | App (VADER) | 585 | +0.01 |
+| 20 days | Claude | 360 | +0.18 |
+| 20 days | App (VADER) | 360 | -0.09 |

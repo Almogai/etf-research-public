@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-21T12:16:16Z · market session 2026-12-18 · app version 35d598 · 738 tests
+Generated 2026-12-21T14:46:16Z · market session 2026-12-18 · app version f9655c · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -29,13 +29,13 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 1 | FDFIX | 2.714 | 30.73 | 30.99 | $84.11 | +0.71 | sync |
 | Fidelity · Brokerage 1 | FITFX | 4.185 | 18.88 | 17.30 | $72.40 | -6.61 | sync |
 | Fidelity · Brokerage 1 | FLAPX | 0.484 | 24.57 | 24.42 | $11.82 | -0.07 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.371 | 19.73 | 19.31 | $7.16 | -0.16 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.371 | 19.73 | 19.30 | $7.16 | -0.16 | sync |
 | Fidelity · Brokerage 1 | FXINX | 1.766 | 11.91 | 11.17 | $19.73 | -1.31 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 11.38 | $111.15 | -3.43 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.44 | $0.98 | +0.00 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.48 | $1.57 | -0.03 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.40 | $0.98 | +0.00 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.46 | $1.57 | -0.03 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $17.02 |  | sync |
-| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 53.88 | $13.09 | -6.86 | sync |
+| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 53.87 | $13.09 | -6.86 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
@@ -116,13 +116,13 @@ Last 30 days:
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.3% vs QQQ -9.8% after 50 trading days · 17 closed trades, 6 winners · 1 open
-- Started 2026-10-12 with $10,000 · value $9,766.15 · cash $9,165.79 · vs SPY -6.6% · QQQ -9.8% · max drawdown -2.9% · paused: False · blocked: -
+- -2.3% vs QQQ -9.9% after 51 trading days · 17 closed trades, 6 winners · 1 open
+- Started 2026-10-12 with $10,000 · value $9,770.90 · cash $9,165.79 · vs SPY -6.2% · QQQ -9.9% · max drawdown -2.9% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| MCK | 0.566926 | $1,058.34 | $1,058.97 | +0.1% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| MCK | 0.566926 | $1,058.34 | $1,067.36 | +0.9% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
 
 Closed: 17 · hit rate 35% · avg -1.9% · beat benchmark 47%
 By source: app_top5 n=17 hit 35% avg -1.9%; morning_claude n=13 hit 31% avg -2.0%
@@ -138,7 +138,7 @@ Hypotheses / rules: [rule, n=17] Stops tighter than about one week of implied vo
 
 ## ⚙️ Health
 - Research run 2026-12-18T22:44:16Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-21T12:15); Daily signals: success (2026-12-19T01:28); Broker sync: success (2026-12-19T00:27); Claude portfolio intraday check: success (2026-12-18T23:42); Analyst forecast (before the open): success (2026-12-18T21:17); Claude portfolio decision: success (2026-12-18T20:49)
+- Workflows: Claude portfolio decision: in_progress (2026-12-21T14:45); Analyst forecast (before the open): success (2026-12-21T13:45); Collect Claude report: success (2026-12-21T12:15); Daily signals: success (2026-12-19T01:28); Broker sync: success (2026-12-19T00:27); Claude portfolio intraday check: success (2026-12-18T23:42)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: AES, KVUE, TECH (3)
 

@@ -1,15 +1,34 @@
 # My activity
 
-Generated 2026-12-19T00:28:46Z. Every event in the app, newest first (767 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-21T11:16:36Z. Every event in the app, newest first (786 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-21 11:16 | doctor | workflow |  | doctor fixed: the midday question was not asked today |  |
+| 2026-12-21 11:16 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.26 FDFIX at about $31.00 | 2.455 → 2.714 |
+| 2026-12-21 11:16 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you bought about 0.27 FITFX at about $17.27 | 3.914 → 4.185 |
+| 2026-12-21 11:16 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.03 FLAPX at about $24.14 | 0.455 → 0.484 |
+| 2026-12-21 11:16 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.03 FLXSX at about $19.23 | 0.345 → 0.371 |
+| 2026-12-21 11:16 | deposit_inferred | sync |  | inferred deposit of $30.93 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 78.8 → 30.93 |
 | 2026-12-18 21:18 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-18 16:45 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you bought about 0.60 FDFIX at about $30.64 | 1.857 → 2.455 |
 | 2026-12-18 16:45 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.05 FLAPX at about $24.20 | 0.405 → 0.455 |
 | 2026-12-18 16:45 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.04 FLXSX at about $19.07 | 0.302 → 0.345 |
 | 2026-12-18 16:45 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you bought about 1.00 FXINX at about $11.84 | 0.767 → 1.766 |
 | 2026-12-18 16:45 | deposit_inferred | sync |  | inferred deposit of $78.80 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 33.29 → 78.8 |
+| 2026-12-18 16:00 | other | sync | FXLCX | sync (Fidelity · Brokerage 1): other FXLCX ($0.38) |  |
+| 2026-12-18 16:00 | trade | sync | FITFX | sync (Fidelity · Brokerage 1): buy 0.271 FITFX @ 17.30 ($-4.68) |  |
+| 2026-12-18 16:00 | trade | sync | FLXSX | sync (Fidelity · Brokerage 1): buy 0.026 FLXSX @ 19.31 ($-0.50) |  |
+| 2026-12-18 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 1.24 FLGXX @ 1.00 ($-1.24) |  |
+| 2026-12-18 16:00 | trade | sync | FLAPX | sync (Fidelity · Brokerage 1): buy 0.029 FLAPX @ 24.42 ($-0.70) |  |
+| 2026-12-18 16:00 | trade | sync | FDFIX | sync (Fidelity · Brokerage 1): buy 0.259 FDFIX @ 30.99 ($-8.03) |  |
+| 2026-12-18 16:00 | dividend | sync | FDFIX | sync (Fidelity · Brokerage 1): dividend FDFIX ($0.27) |  |
+| 2026-12-18 16:00 | dividend | sync | FXMCX | sync (Fidelity · Brokerage 1): dividend FXMCX ($0.01) |  |
+| 2026-12-18 16:00 | dividend | sync | FLAPX | sync (Fidelity · Brokerage 1): dividend FLAPX ($0.11) |  |
+| 2026-12-18 16:00 | dividend | sync | FXSCX | sync (Fidelity · Brokerage 1): dividend FXSCX ($0.01) |  |
+| 2026-12-18 16:00 | dividend | sync | FLXSX | sync (Fidelity · Brokerage 1): dividend FLXSX ($0.06) |  |
+| 2026-12-18 16:00 | dividend | sync | FXLCX | sync (Fidelity · Brokerage 1): dividend FXLCX ($0.40) |  |
+| 2026-12-18 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): sell 31.51 FLGXX @ 1.00 ($31.51) |  |
 | 2026-12-18 15:16 | claude_portfolio | workflow |  | Claude portfolio decision: 0 orders, 0 rejected ($0.094) |  |
 | 2026-12-18 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-18) |  |
 | 2026-12-18 12:16 | claude_report | workflow |  | morning report 2026-12-17: 7/7 parts |  |

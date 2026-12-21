@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-21T22:44:48Z · market session 2026-12-21 · app version 77b1f5 · 738 tests
+Generated 2026-12-21T23:46:20Z · market session 2026-12-21 · app version 958259 · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -29,11 +29,11 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 | Fidelity · Brokerage 1 | FDFIX | 2.714 | 30.73 | 30.99 | $84.11 | +0.71 | sync |
 | Fidelity · Brokerage 1 | FITFX | 4.185 | 18.88 | 17.30 | $72.40 | -6.61 | sync |
 | Fidelity · Brokerage 1 | FLAPX | 0.484 | 24.57 | 24.42 | $11.82 | -0.07 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.371 | 19.73 | 19.30 | $7.16 | -0.16 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.371 | 19.73 | 19.31 | $7.16 | -0.16 | sync |
 | Fidelity · Brokerage 1 | FXINX | 1.766 | 11.91 | 11.17 | $19.73 | -1.31 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 9.767 | 11.73 | 11.38 | $111.15 | -3.43 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.40 | $0.98 | +0.00 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.46 | $1.57 | -0.03 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.086 | 11.40 | 11.44 | $0.98 | +0.00 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.48 | $1.57 | -0.03 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $17.02 |  | sync |
 | Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 54.19 | $13.17 | -6.78 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
@@ -46,7 +46,7 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 
 - Net worth $344.06 · deposits $403.12 · withdrawals $0.00 · cash $17.07 · profit -59.06 (-14.7%)
 - Allocation: FXLCX 32%, FDFIX 24%, FITFX 21%, FXINX 6%, Cash 5%, TQQQ 4%, FLAPX 3%, FLXSX 2%, XRP-USD 1%, FXSCX 0%, FXMCX 0% · effective exposure 1.03x · 32% of your money is in FXLCX: your real exposure is about 1.0x the market.
-- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-21T22:30:57Z · last attempt 2026-12-21T22:30:57Z
+- Robinhood sync (SnapTrade, read-only): ok · last good sync 2026-12-21T23:45:44Z · last attempt 2026-12-21T23:45:44Z
 
 ## 📥 Imports (last 5)
 - 2026-10-11 14:09 · My money: holdings from import (file)
@@ -113,7 +113,7 @@ Last 30 days:
 - [info] Robinhood · Crypto: cash in the synced history dips by $297.05 around 2026-05-30 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
 - [info] Fidelity · Brokerage 4: cash in the synced history dips by $19.95 around 2026-10-05 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
 - [info] Data check warn: no data for 5+ sessions: AES, KVUE, TECH (3) — fix: ⋯ עוד → 🔌 חיבורים (fail = don't act on the TQQQ signal until the next check) (screen: connections)
-- [warn] Claude portfolio decision: 4 failed run(s) in the last 3 days — the latest run failed — fix: GitHub → Actions: open the failed run (the evening alert names the step) (screen: connections)
+- [warn] Claude portfolio decision: 5 failed run(s) in the last 3 days — the latest run failed — fix: GitHub → Actions: open the failed run (the evening alert names the step) (screen: connections)
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
@@ -139,7 +139,7 @@ Hypotheses / rules: [rule, n=17] Stops tighter than about one week of implied vo
 
 ## ⚙️ Health
 - Research run 2026-12-21T22:42:25Z (ok), TQQQ run success, data check warn
-- Workflows: Claude portfolio decision: queued (2026-12-21T22:44); Claude portfolio intraday check: success (2026-12-21T22:37); Daily signals: in_progress (2026-12-21T22:30); Analyst forecast (before the open): success (2026-12-21T21:51); Broker sync: success (2026-12-21T21:15); Collect Claude report: success (2026-12-21T21:01)
+- Workflows: Broker sync: in_progress (2026-12-21T23:44); Claude portfolio decision: failure (2026-12-21T23:15); Analyst forecast (before the open): success (2026-12-21T23:15); Claude portfolio intraday check: success (2026-12-21T22:37); Daily signals: success (2026-12-21T22:30); Collect Claude report: success (2026-12-21T21:01)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: AES, KVUE, TECH (3)
 

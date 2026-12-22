@@ -1,9 +1,12 @@
 # My activity
 
-Generated 2026-12-22T14:46:10Z. Every event in the app, newest first (799 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-22T17:31:31Z. Every event in the app, newest first (803 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-22 17:31 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 17.02 → 0.0 |
+| 2026-12-22 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
+| 2026-12-22 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-22 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-22) |  |
 | 2026-12-22 12:16 | claude_report | workflow |  | morning report 2026-12-21: 7/7 parts |  |
 | 2026-12-22 12:16 | deposit_inferred | sync |  | inferred deposit of $17.02 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 30.93 → 17.02 |
@@ -13,6 +16,7 @@ Generated 2026-12-22T14:46:10Z. Every event in the app, newest first (799 events
 | 2026-12-22 11:16 | doctor | workflow |  | doctor fixed: the midday question was not asked today |  |
 | 2026-12-21 20:28 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-21 17:45 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
+| 2026-12-21 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): sell 13.91 FLGXX @ 1.00 ($13.91) |  |
 | 2026-12-21 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
 | 2026-12-21 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-21 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-21) |  |

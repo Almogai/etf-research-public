@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-22T19:15:49Z. Every event in the app, newest first (804 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-22T21:16:18Z. Every event in the app, newest first (805 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-22 19:27 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-22 17:46 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
 | 2026-12-22 17:31 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 17.02 → 0.0 |
 | 2026-12-22 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |

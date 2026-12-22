@@ -1,29 +1,29 @@
 {
-  "generated_utc": "2026-12-21T22:42:25Z",
-  "session_date": "2026-12-21",
+  "generated_utc": "2026-12-22T22:42:22Z",
+  "session_date": "2026-12-22",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 493,
-  "started_utc": "2026-12-21T22:32:40Z",
-  "duration_secs": 585.0,
+  "headlines_collected": 585,
+  "started_utc": "2026-12-22T22:32:43Z",
+  "duration_secs": 579.3,
   "status": "ok",
-  "last_success_utc": "2026-12-21T22:42:25Z",
+  "last_success_utc": "2026-12-22T22:42:22Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 69.1
+      "secs": 68.0
     },
     "data_quality": {
       "status": "ok",
-      "secs": 31.7
+      "secs": 31.1
     },
     "screener": {
       "status": "ok",
-      "secs": 1.4
+      "secs": 1.3
     },
     "events": {
       "status": "ok",
@@ -39,23 +39,23 @@
     },
     "news": {
       "status": "ok",
-      "secs": 60.4
+      "secs": 62.9
     },
     "sec": {
       "status": "ok",
-      "secs": 32.1
+      "secs": 16.0
     },
     "smart_money": {
       "status": "ok",
-      "secs": 30.2
+      "secs": 30.5
     },
     "history": {
       "status": "ok",
-      "secs": 10.6
+      "secs": 22.5
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 237.1
+      "secs": 221.8
     },
     "news_score": {
       "status": "ok",
@@ -79,7 +79,7 @@
     },
     "track": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 2.1
     },
     "learning": {
       "status": "skipped",
@@ -91,15 +91,15 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.4
     },
     "feed": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "analyst": {
       "status": "ok",
-      "secs": 76.9
+      "secs": 85.9
     },
     "extra_sources": {
       "status": "ok",
@@ -107,7 +107,7 @@
     },
     "options": {
       "status": "ok",
-      "secs": 9.0
+      "secs": 8.9
     },
     "lookthrough": {
       "status": "ok",
@@ -115,11 +115,11 @@
     },
     "macro": {
       "status": "ok",
-      "secs": 10.0
+      "secs": 13.5
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.4
+      "secs": 2.3
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,7 +127,7 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 1.5
+      "secs": 2.0
     },
     "pro_review": {
       "status": "ok",
@@ -135,7 +135,7 @@
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.6
+      "secs": 0.4
     },
     "market": {
       "status": "ok",
@@ -157,30 +157,30 @@
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1021,
-      "google_rss": 2079,
+      "yahoo_rss": 1035,
+      "google_rss": 2326,
       "stocks": 55,
-      "headlines": 493
+      "headlines": 585
     },
     "sec": {
       "ok": 55,
-      "requests": 142,
+      "requests": 128,
       "missing": 0
     },
     "smart_money": {
-      "requests": 114,
+      "requests": 131,
       "errors": {},
-      "filings_in_window": 2149,
-      "downloaded": 90,
+      "filings_in_window": 2257,
+      "downloaded": 108,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "hot_top5": [
-    "V",
-    "PANW",
+    "SHOP",
     "REGN",
+    "PANW",
     "DIS",
-    "SHOP"
+    "V"
   ]
 }

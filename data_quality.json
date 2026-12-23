@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-22T22:34:22Z",
- "session_date": "2026-12-22",
+ "generated_utc": "2026-12-23T22:34:01Z",
+ "session_date": "2026-12-23",
  "status": "warn",
  "reasons": [
   "no data for 5+ sessions: AES, KVUE, TECH (3)"
@@ -10,164 +10,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 669.19,
-   "theirs": 669.19,
+   "ours": 677.26,
+   "theirs": 677.26,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 728.7,
-   "theirs": 728.7,
+   "ours": 734.44,
+   "theirs": 734.44,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 52.08,
-   "theirs": 52.08,
+   "ours": 53.72,
+   "theirs": 53.72,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "WSM",
-   "ours": 175.41,
-   "theirs": 175.41,
+   "ticker": "BR",
+   "ours": 196.99,
+   "theirs": 196.99,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FISV",
-   "ours": 49.21,
-   "theirs": 49.21,
+   "ticker": "CNC",
+   "ours": 63.93,
+   "theirs": 63.93,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "CHRW",
-   "ours": 145.38,
-   "theirs": 145.38,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "GRMN",
-   "ours": 277.87,
-   "theirs": 277.87,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "VRTX",
-   "ours": 517.44,
-   "theirs": 517.44,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "EBAY",
-   "ours": 101.13,
-   "theirs": 101.13,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "Q",
-   "ours": 109.35,
-   "theirs": 109.35,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CINF",
-   "ours": 178.27,
-   "theirs": 178.27,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "EQT",
-   "ours": 48.4,
-   "theirs": 48.4,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "NUE",
-   "ours": 269.43,
-   "theirs": 269.43,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "EOG",
-   "ours": 146.38,
-   "theirs": 146.38,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "VTRS",
-   "ours": 19.68,
-   "theirs": 19.68,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "HRL",
-   "ours": 18.26,
-   "theirs": 18.26,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CI",
-   "ours": 261.59,
-   "theirs": 261.59,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "ASML",
-   "ours": 1350.0,
-   "theirs": 1350.0,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "SYY",
-   "ours": 77.24,
-   "theirs": 77.24,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CME",
-   "ours": 317.25,
-   "theirs": 317.25,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "HPQ",
-   "ours": 31.78,
-   "theirs": 31.78,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "EXPE",
-   "ours": 239.17,
-   "theirs": 239.17,
+   "ticker": "CMI",
+   "ours": 452.29,
+   "theirs": 452.29,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "CRWD",
-   "ours": 253.46,
-   "theirs": 253.46,
+   "ours": 257.07,
+   "theirs": 257.07,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ESS",
+   "ours": 278.26,
+   "theirs": 278.26,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "KVUE",
+   "ours": null,
+   "theirs": null,
+   "diff": null,
+   "status": "missing"
+  },
+  {
+   "ticker": "AMD",
+   "ours": 487.62,
+   "theirs": 487.62,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "NUE",
+   "ours": 274.08,
+   "theirs": 274.08,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ASML",
+   "ours": 1365.01,
+   "theirs": 1365.01,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "MCO",
+   "ours": 481.99,
+   "theirs": 481.99,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "APO",
+   "ours": 115.67,
+   "theirs": 115.67,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "CAH",
+   "ours": 278.11,
+   "theirs": 278.11,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "WMT",
+   "ours": 123.35,
+   "theirs": 123.35,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "AMT",
+   "ours": 201.18,
+   "theirs": 201.18,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "LYB",
+   "ours": 46.8,
+   "theirs": 46.8,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "NVR",
+   "ours": 4828.5898,
+   "theirs": 4828.59,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "C",
+   "ours": 111.48,
+   "theirs": 111.48,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "FANG",
+   "ours": 172.18,
+   "theirs": 172.18,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ISRG",
+   "ours": 436.0,
+   "theirs": 436.0,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "STZ",
+   "ours": 134.63,
+   "theirs": 134.63,
    "diff": 0.0,
    "status": "ok"
   }

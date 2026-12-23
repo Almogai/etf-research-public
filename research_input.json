@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "session_date": "2026-12-22",
-  "generated_utc": "2026-12-22 22:32 UTC",
+  "session_date": "2026-12-23",
+  "generated_utc": "2026-12-23 22:32 UTC",
   "benchmark": "QQQ",
   "universe_size": 518,
   "eligible": 511,
   "regime": {
     "regime": "choppy",
     "reasons": [
-      "SPY below its 200-day (-1.0%)",
-      "QQQ below its 200-day (-2.7%)",
-      "Breadth 51% of stocks above their 200-day (bull needs \u226555%, bear <40%)",
-      "VIX 17.4 (bull needs <25, bear \u226530)"
+      "SPY below its 200-day (-0.3%)",
+      "QQQ below its 200-day (-1.5%)",
+      "Breadth 53% of stocks above their 200-day (bull needs \u226555%, bear <40%)",
+      "VIX 15.7 (bull needs <25, bear \u226530)"
     ],
-    "spy": 728.7,
-    "spy_200": 736.4322,
-    "qqq": 669.19,
-    "qqq_200": 687.8395,
-    "breadth": 0.5108,
-    "vix": 17.35
+    "spy": 734.44,
+    "spy_200": 736.4609,
+    "qqq": 677.26,
+    "qqq_200": 687.8798,
+    "breadth": 0.5342,
+    "vix": 15.68
   },
   "weights": {
     "price_score": {
@@ -40,111 +40,111 @@
     {
       "sector": "Health Care",
       "stocks": 61,
-      "avg_score": 64.6107,
-      "pct_above_200d": 0.7541,
-      "ret_1w": 0.0265,
-      "ret_1m": 0.0257,
-      "ret_3m": 0.0753,
+      "avg_score": 65.1794,
+      "pct_above_200d": 0.7705,
+      "ret_1w": 0.034,
+      "ret_1m": 0.0326,
+      "ret_3m": 0.0833,
       "view": "hot"
     },
     {
       "sector": "Consumer Staples",
       "stocks": 35,
-      "avg_score": 59.1533,
-      "pct_above_200d": 0.5714,
-      "ret_1w": 0.0039,
-      "ret_1m": -0.027,
-      "ret_3m": 0.0506,
+      "avg_score": 60.1856,
+      "pct_above_200d": 0.6286,
+      "ret_1w": 0.0111,
+      "ret_1m": -0.0214,
+      "ret_3m": 0.0654,
       "view": "hot"
     },
     {
       "sector": "Communication Services",
       "stocks": 23,
-      "avg_score": 58.4161,
+      "avg_score": 58.4168,
       "pct_above_200d": 0.4783,
-      "ret_1w": 0.0547,
-      "ret_1m": 0.114,
-      "ret_3m": 0.0285,
+      "ret_1w": 0.0508,
+      "ret_1m": 0.1414,
+      "ret_3m": 0.0441,
       "view": "hot"
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "stocks": 48,
-      "avg_score": 52.627,
-      "pct_above_200d": 0.4583,
-      "ret_1w": 0.0139,
-      "ret_1m": 0.0031,
-      "ret_3m": 0.0377,
-      "view": "neutral"
     },
     {
       "sector": "Industrials",
       "stocks": 85,
-      "avg_score": 52.1645,
-      "pct_above_200d": 0.5294,
-      "ret_1w": 0.0364,
-      "ret_1m": 0.0461,
-      "ret_3m": 0.0409,
+      "avg_score": 54.0311,
+      "pct_above_200d": 0.5765,
+      "ret_1w": 0.0463,
+      "ret_1m": 0.0539,
+      "ret_3m": 0.0535,
+      "view": "neutral"
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "stocks": 48,
+      "avg_score": 53.2395,
+      "pct_above_200d": 0.5208,
+      "ret_1w": 0.0191,
+      "ret_1m": 0.0112,
+      "ret_3m": 0.0421,
       "view": "neutral"
     },
     {
       "sector": "Real Estate",
       "stocks": 30,
-      "avg_score": 50.5088,
+      "avg_score": 51.1267,
       "pct_above_200d": 0.5333,
-      "ret_1w": 0.0204,
-      "ret_1m": 0.0469,
-      "ret_3m": 0.0328,
+      "ret_1w": 0.0312,
+      "ret_1m": 0.0585,
+      "ret_3m": 0.0463,
       "view": "neutral"
     },
     {
       "sector": "Utilities",
       "stocks": 31,
-      "avg_score": 47.7405,
-      "pct_above_200d": 0.2903,
-      "ret_1w": 0.0228,
-      "ret_1m": -0.0041,
-      "ret_3m": 0.0903,
+      "avg_score": 49.6083,
+      "pct_above_200d": 0.3226,
+      "ret_1w": 0.029,
+      "ret_1m": 0.0019,
+      "ret_3m": 0.0952,
       "view": "neutral"
     },
     {
       "sector": "Information Technology",
       "stocks": 84,
-      "avg_score": 46.7277,
+      "avg_score": 46.9862,
       "pct_above_200d": 0.4762,
-      "ret_1w": 0.0801,
-      "ret_1m": 0.1123,
-      "ret_3m": -0.0915,
+      "ret_1w": 0.0847,
+      "ret_1m": 0.1218,
+      "ret_3m": -0.0886,
       "view": "neutral"
-    },
-    {
-      "sector": "Energy",
-      "stocks": 21,
-      "avg_score": 44.7555,
-      "pct_above_200d": 0.5714,
-      "ret_1w": 0.0821,
-      "ret_1m": 0.0143,
-      "ret_3m": -0.0234,
-      "view": "cold"
     },
     {
       "sector": "Financials",
       "stocks": 76,
-      "avg_score": 44.5346,
+      "avg_score": 44.5979,
       "pct_above_200d": 0.4211,
-      "ret_1w": 0.0463,
-      "ret_1m": -0.0169,
-      "ret_3m": -0.004,
+      "ret_1w": 0.0503,
+      "ret_1m": -0.0179,
+      "ret_3m": -0.0031,
+      "view": "cold"
+    },
+    {
+      "sector": "Energy",
+      "stocks": 21,
+      "avg_score": 44.4831,
+      "pct_above_200d": 0.5714,
+      "ret_1w": 0.0856,
+      "ret_1m": 0.0167,
+      "ret_3m": -0.0192,
       "view": "cold"
     },
     {
       "sector": "Materials",
       "stocks": 24,
-      "avg_score": 40.6321,
-      "pct_above_200d": 0.3333,
-      "ret_1w": 0.0202,
-      "ret_1m": 0.0014,
-      "ret_3m": -0.046,
+      "avg_score": 41.0693,
+      "pct_above_200d": 0.375,
+      "ret_1w": 0.0292,
+      "ret_1m": 0.0088,
+      "ret_3m": -0.036,
       "view": "cold"
     }
   ],
@@ -154,49 +154,49 @@
       "ticker": "SHOP",
       "name": "Shopify",
       "sector": "Information Technology",
-      "price": 176.01,
-      "final_score": 86.6805,
-      "price_score": 96.2034,
-      "news_score": 56.1147,
+      "price": 178.48,
+      "final_score": 86.3732,
+      "price_score": 96.3618,
+      "news_score": 52.7643,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 64.0,
       "components": {
         "trend": 1.0,
         "momentum": 0.983,
-        "relative_strength": 0.9472,
-        "volatility": 0.7339,
+        "relative_strength": 0.9569,
+        "volatility": 0.7241,
         "liquidity": 0.9511
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +14.6%, 3m +29.7%, 6m +48.8% (beats 98% of stocks)",
-        "3-month return vs QQQ: +36.7%",
+        "3-month return vs QQQ: +37.0%",
         "Volatility 57%/yr (unusually high/low)",
-        "Trades $2,783M/day"
+        "Trades $2,639M/day"
       ],
       "headline_count_3d": 11,
-      "sentiment": 0.2409,
-      "attention_vs_normal": 0.8462,
+      "sentiment": 0.1081,
+      "attention_vs_normal": 0.8521,
       "news_flags": [],
       "top_headlines": [
         {
-          "title": "Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.",
-          "source": "The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOWwtT191bDlDWnhVUWJRNHVmd2k1WThHdW1VR3lqMkZhckwzcHVRUVNjTnVrY2RiaGdDNHoxQnlUeGtmYV93dllQaS1DSzdDcnRxR21SV2dON2plVGk1QklHMGFYN2RGeklvQ0xGWlA4OE40Z1VCQjNpMFdaWXVKRWx3dUlKVTdWWlVPQWk5NDJLSzFoNmdBS29WWFl6cmVua1hwaDNNcEQ1TEhPR3U4dUJ6STB5NXZpeVZRX3pJZk92a1JyeWcydDBQNVJOS1hXY2RKaXZXWGdWTURqWDc4YkdzYWlCNjBZbkdyRA?oc=5",
-          "date": "2026-12-22 18:51 UTC"
+          "title": "2027 Could Be a Breakthrough Year for Shopify Stock: Here\u2019s Why",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDFFN3FNS1hsUmxyT0xjN2JMWFFMeFVFMWxGV0xNZGdHTWZpTVdZUTFqT0E3cDRlRXpseUJFd0ZUYnJMRnFRZ1lzV2lFS2NwUFRlRmxvVDZudDA4V2VIb2hfaGpqVTd5Y0FUbTZxZTB2YXdaeDM2S0cwZmdhUHk3MEZ1cS1YYnYxMVdBUThxQQ?oc=5",
+          "date": "2026-12-23 21:40 UTC"
         },
         {
-          "title": "Strength Seen in Shopify (SHOP): Can Its 4.8% Jump Turn into More Strength?",
-          "source": "Zacks Investment Research",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaUR6dEJXSmd6WW9QQkQ0N2VPVTZIMzk5Z0NEOHUwX2ZxTXAyamZLZWlqMEIxdHp3aDNMeFFrc1loWndHSU5pZUw5aURsN1JZZVNlV2xtclM5cDlkYWotVW9BZEJkT2txUlVnTWFSZXh1eGlFYldUSGQyeGswZmpCYk5VZDFmTDdGMm01NFU2ZXFDakNOb3UyX2RSZUtDRmU3XzM2VkE1bU9jVTcwbnRj?oc=5",
-          "date": "2026-12-22 14:32 UTC"
+          "title": "BigCommerce and Shopify Backup by Optimum7 Restores Every Record a Bad Import Changed",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/articles/bigcommerce-shopify-backup-optimum7-restores-130000751.html?.tsrc=rss",
+          "date": "2026-12-23 13:00 UTC"
         },
         {
-          "title": "Shopify and 2 other high-beta stocks with Santa rally potential",
-          "source": "Investing.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-2-other-high-beta-141814738.html",
-          "date": "2026-12-22 14:18 UTC"
+          "title": "Shopify (SHOP) Stock Could Trade At A Premium On Its 125% Run",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdEF6TVdCbDZ6THliejdHSEVJQ245TnplQ1hQMi1iM2ZGa282b0VJMW1sZUhRZHVVTTBINmI2S0FhLXBuZFpkYVh3UWJURDhvLWlfUXByUHFQdGNQMkl5RDYyZEJjdkVyMldQTXVYU2pCRlYybk54UGlfWFNaNWVDVkotNkRaVHVmSVU4U3YzWWNDRFI4bVM0UFNyc1VsOTJ5cThGNlFuUmg3S2JFMnV4RnR1Z2VaOU5NZFhhNU5tUXd6QdIBxwFBVV95cUxOWjlWOWR3QkgzWnJzNkpaVU9NdEhPZnlqaklBOEswNnVNVjB2YWtzNjZCWFJiTzhBQzFOY1JzenpIVjA2aWJSUDV4dndMdG85eE5rWlRNRWhydE1VM3dRUkNpNXROOXFrNGNIOFNJSnR4OFlhb1BqTElzUldTckVBVHFuTTZJOE9kNjJLbDdpWnEyNXZtdzRDRzFHRmlRWEUzQ0h5SHZaQnd2VmNOX0didW1WNGdiYmNkd2dDYjlSS3RTc1pOeTYw?oc=5",
+          "date": "2026-12-23 05:12 UTC"
         }
       ],
       "filings_7d": [],
@@ -210,10 +210,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-10",
-      "days_to_earnings": 36,
+      "days_to_earnings": 35,
       "earnings_within_5d": false,
-      "stop": 162.5632,
-      "stop_pct": -0.0764,
+      "stop": 165.0772,
+      "stop_pct": -0.0751,
       "why_now": "Strong trend: 6-month +49%, 3-month vs QQQ +37%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -229,12 +229,12 @@
         "op_margin_trend": "rising",
         "fcf_ttm": 2661000000,
         "fcf_margin": 0.1878,
-        "pe": 107.3232,
+        "pe": 108.8293,
         "ebitda_ttm": 2097000000,
         "stale": false,
         "quality_score": 64.0,
-        "beta": 2.2445,
-        "summary": "Revenue +32% y/y, margins flat, high debt, P/E 107"
+        "beta": 2.2519,
+        "summary": "Revenue +32% y/y, margins flat, high debt, P/E 109"
       },
       "insider_30d": [],
       "insider_badges": "",
@@ -254,49 +254,49 @@
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
-      "price": 1032.1899,
-      "final_score": 85.9441,
-      "price_score": 94.7078,
-      "news_score": 55.7038,
+      "price": 1043.34,
+      "final_score": 86.1413,
+      "price_score": 94.5552,
+      "news_score": 58.1602,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 77.3,
       "components": {
         "trend": 1.0,
         "momentum": 0.9772,
-        "relative_strength": 0.9765,
+        "relative_strength": 0.9726,
         "volatility": 1.0,
-        "liquidity": 0.773
+        "liquidity": 0.7691
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +5.9%, 3m +30.6%, 6m +64.7% (beats 98% of stocks)",
-        "3-month return vs QQQ: +42.5%",
+        "3-month return vs QQQ: +42.3%",
         "Volatility 40%/yr (normal)",
-        "Trades $893M/day"
+        "Trades $881M/day"
       ],
-      "headline_count_3d": 15,
-      "sentiment": 0.211,
-      "attention_vs_normal": 0.9012,
+      "headline_count_3d": 20,
+      "sentiment": 0.2257,
+      "attention_vs_normal": 1.2053,
       "news_flags": [],
       "top_headlines": [
         {
-          "title": "Regeneron Pharmaceuticals (REGN) Stock Gets Fair Value Bump After Analyst Target Increases",
-          "source": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/regeneron-pharmaceuticals-regn-stock-gets-211222846.html",
-          "date": "2026-12-22 21:12 UTC"
-        },
-        {
-          "title": "What Regeneron Pharmaceuticals Stock's Phase 3 PNH Win Means For Shareholders",
-          "source": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/healthcare/articles/regeneron-pharmaceuticals-stocks-phase-3-200733930.html",
-          "date": "2026-12-22 20:07 UTC"
-        },
-        {
-          "title": "REGN Maintained by B of A Securities, PT Raised to $1,243",
+          "title": "REGN Maintained by Canaccord Genuity, PT Raised to $1,290",
           "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk84Q2VCMzJrSERIbkFJMUpVS3FHeVFObUVER0JWMUszandaVk5UR1B6NnppWnlqaWlwZjktc1M2ZHktSnJGRmVxUHJ4TkE5cWdLbEJCN3hoYVBUb0o3SmpZLXN3V1lWd05kMHZKczFtanpMeWZJVlZMWjNjUnVSNXJxNEVHV1NpLTNGelZ1X0tULXR1RmdoMg?oc=5",
-          "date": "2026-12-22 18:25 UTC"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjBfQjQ3Yk8wQTJqNjUyTHY4UnRHWllBbXlWc0RfYTBuN19XeUN4ZmlQMWRVRzJaUGlERW9iT3RNb3BJQjBybWVlOGozalNjc1ZFLU53OWNkeHN6dFBUaTNXZ3psQXYtbHk4N28tYk13U252YTk1cnlWdmhFZ2FRX281QzhkQ3RFMlp3N1kxRENnRFFfRjBkUA?oc=5",
+          "date": "2026-12-23 14:24 UTC"
+        },
+        {
+          "title": "REGN Shares in Focus After Positive PNH Phase 3 Data",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGV3d0d1RG9XV1NkSFhtT0E4UmRrX2x5TUlDMnZFOE1JZFFKN21HODhxbzRRNHZlNS1nY3dPb0FxTkY5Z1pxblJFVHBNQzJyN2RQQXpoNHVicUlRYmhJMURPajA3MHRPek5aRWxtNU9LV1hNZEFuTDZWRk1ieVBKRTdSU084T0Vka1Z0NW8tUVJSd1VKUEE?oc=5",
+          "date": "2026-12-23 13:06 UTC"
+        },
+        {
+          "title": "Regeneron Pharmaceuticals (REGN) Gains 0.23% as Views Improve",
+          "source": "JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3hvSlQtNUdXYmNHVGVoYU1fT1Rra2o3eEFZUS1ITk9aVnlMN2tORjJlTXdnUXdOZnJCUm1sRVkwUzV0RGR6aXBtaXlPajlTNkVCRlFEX1Y1Z2VwZ1BZNnFMaHl5R3UxTDZ2TENRdElvRk9QYVd1YVBZNHFLRENjcFJhR2VMelFsS2NoaWx0Y2tBbzVlM3lvT1V6MlZIdHlOdkI2dUxQZ0x6WG1GT2RxbmZYYlpwOE9ZeWQ1Qy13?oc=5",
+          "date": "2026-12-23 13:06 UTC"
         }
       ],
       "filings_7d": [],
@@ -310,10 +310,10 @@
       },
       "events": [],
       "earnings_date": "2027-01-29",
-      "days_to_earnings": 28,
+      "days_to_earnings": 27,
       "earnings_within_5d": false,
-      "stop": 995.7014,
-      "stop_pct": -0.0354,
+      "stop": 1007.6775,
+      "stop_pct": -0.0342,
       "why_now": "Strong trend: 6-month +65%, 3-month vs QQQ +42%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -329,15 +329,15 @@
         "debt_to_equity": 0.0593,
         "fcf_ttm": 4846000000,
         "fcf_margin": 0.2868,
-        "pe": 22.7856,
-        "ps": 5.7397,
+        "pe": 23.0318,
+        "ps": 5.8017,
         "ebitda_ttm": 5377400000,
-        "ev_ebitda": 17.7237,
+        "ev_ebitda": 17.9185,
         "debt": 1987000000,
-        "mcap": 96979519486,
+        "mcap": 98027121256,
         "stale": false,
         "quality_score": 77.3,
-        "beta": 0.4917,
+        "beta": 0.4923,
         "summary": "Revenue +36% y/y, margins rising, low debt, P/E 23"
       },
       "insider_30d": [],
@@ -355,14 +355,129 @@
     },
     {
       "rank": 3,
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "price": 134.94,
+      "final_score": 85.284,
+      "price_score": 96.1507,
+      "news_score": 47.7571,
+      "history_score": 46.9673,
+      "insider_score": 50.0,
+      "quality_score": 55.9,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.953,
+        "relative_strength": 0.9804,
+        "volatility": 1.0,
+        "liquidity": 0.8904
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m +9.0%, 3m +21.2%, 6m +29.1% (beats 95% of stocks)",
+        "3-month return vs QQQ: +43.6%",
+        "Volatility 24%/yr (normal)",
+        "Trades $1,749M/day"
+      ],
+      "headline_count_3d": 16,
+      "sentiment": 0.0084,
+      "attention_vs_normal": 1.0196,
+      "news_flags": [
+        "acquisition"
+      ],
+      "top_headlines": [
+        {
+          "title": "Walt Disney (NYSE:DIS) Stock Moved Up to Buy (B) by Weiss Ratings",
+          "source": "MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1ZXazhLdjRnU1pCWVlJUG9lb0VWWERTdEsyell5b1JzeElBVTV4RG1HU1VSMzcyOVQ5WGx2MjIyRjdkdEs3aVpwZ3lDMkwwYXRQS3UwMnNJYm9WNlBXWl9OMnA1Q2ZxMHNpZGdlUE1pbTE3bG1JTUZhOXB0c2R1QjlKX2JOaEJqZDNLcThMVzI1dzNZcVU2X2RnTGZWR3Z1WnFGNjRPaTVHcE9lUnJtcTllRXhobFdXbGxnWUpjSGs?oc=5",
+          "date": "2026-12-23 11:35 UTC"
+        },
+        {
+          "title": "Disney (DIS) at 52-Week High: $1,000 in March Is Now $1,357",
+          "source": "FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTI0dW9Sc3ZUWWlQdkU1cEdtb3NBMElOSnhQOHdDaVpwZy1CSldJU0QwYmp4UEdHS19sc2Q5WVZfMTVtWExVUFFPNWR2VUlxdDEwTXRhN0d1cjE2czhIcWhZVU1uTG1OOTJDRUJvbmYzT3VJbldjSk5pbjRYc1kxc19BZ3Nsdw?oc=5",
+          "date": "2026-12-23 21:26 UTC"
+        },
+        {
+          "title": "Disney (DIS) Joins Needham's Conviction List for 2027",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3ZFVGpoZVBLUFMtQ0J4MU1PZF9kdUZGcEU0dnl6NUhFV2d1Qm9GSERuTllDYVFHV2lYVVV5cVdpcGUzbFNnY3hkRXlEU0dsb1ZPall3S2JSY2NpcFhQa3BxbnZaV2FZbUdZaDlXQWN0aGFZS3FjSWd5YW5uMFlXMnpSUmhCRU9zOGRpZ2hEWTBTYTg?oc=5",
+          "date": "2026-12-23 14:04 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 2,
+        "planned_sells": 1,
+        "buy_value": 0,
+        "sell_value": 698436.6
+      },
+      "events": [
+        "new 52-week high"
+      ],
+      "earnings_date": "2027-02-01",
+      "days_to_earnings": 28,
+      "earnings_within_5d": false,
+      "stop": 130.6987,
+      "stop_pct": -0.0314,
+      "why_now": "New 52-week high",
+      "fundamentals": {
+        "period_end": "2026-10-03",
+        "filed": "2026-11-17",
+        "rev_yoy": 0.155,
+        "rev_ttm": 102344000000,
+        "rev_ttm_yoy": 0.0839,
+        "eps_yoy": 1.0685,
+        "eps_ttm": 5.63,
+        "op_margin": 0.1928,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 0.3985,
+        "fcf_ttm": 10572000000,
+        "fcf_margin": 0.1033,
+        "pe": 23.968,
+        "ps": 2.252,
+        "ebitda_ttm": 25333000000,
+        "ev_ebitda": 10.59,
+        "debt": 44473000000,
+        "mcap": 230481527570,
+        "stale": false,
+        "quality_score": 55.9,
+        "beta": 0.8923,
+        "summary": "Revenue +16% y/y, margins rising, low debt, P/E 24"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": [
+        {
+          "event": "high_52w",
+          "name": "New 52-week high",
+          "name_he": "\u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05e0\u05d4",
+          "n": 9662,
+          "beat": 0.4687,
+          "median": -0.0048
+        },
+        {
+          "event": "momentum_top10",
+          "name": "Momentum in the top 10%",
+          "name_he": "\u05ea\u05e0\u05d5\u05e4\u05d4 \u05d1-10% \u05d4\u05e2\u05dc\u05d9\u05d5\u05e0\u05d9\u05dd",
+          "n": 4099,
+          "beat": 0.4706,
+          "median": -0.0059
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
-      "price": 492.88,
-      "final_score": 85.0739,
+      "price": 496.6,
+      "final_score": 85.2224,
       "price_score": 95.5024,
-      "news_score": 47.2539,
-      "history_score": 47.0603,
+      "news_score": 48.4345,
+      "history_score": 46.9673,
       "insider_score": 50.0,
       "quality_score": 65.9,
       "components": {
@@ -375,37 +490,35 @@
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +36.4%, 3m +17.0%, 6m +57.1% (beats 97% of stocks)",
-        "3-month return vs QQQ: +38.6%",
+        "3-month return vs QQQ: +37.9%",
         "Volatility 66%/yr (unusually high/low)",
-        "Trades $3,764M/day"
+        "Trades $3,716M/day"
       ],
-      "headline_count_3d": 29,
-      "sentiment": 0.1472,
-      "attention_vs_normal": 1.0766,
+      "headline_count_3d": 30,
+      "sentiment": 0.1784,
+      "attention_vs_normal": 1.1087,
       "news_flags": [
         "acquisition",
-        "guidance cut",
-        "miss",
-        "upgrade"
+        "miss"
       ],
       "top_headlines": [
         {
-          "title": "Encryption Upgrades Now Run on \u201cAI Timelines,\u201d Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward",
-          "source": "TIKR",
-          "link": "https://www.tikr.com/blog/encryption-upgrades-now-run-on-ai-timelines-not-quantum-warns-a-palo-alto-executive-that-pulls-demand-forward?ref=yahoofinance&tlnk=yf-261222-mfvh6x86",
-          "date": "2026-12-22 15:21 UTC"
+          "title": "Palo Alto Networks (NASDAQ:PANW) Stock Edges Higher Today After Plan to Acquire Terra Security",
+          "source": "kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUxwTFNFT0NGNUJDdWo2Tm1NTWxhZ2JhVzJsX1hpQmlZV1FyeVBvNDIwWGlqQnBQQjlWbVB1Y3JLMm5haHVPTDBmRWpoVW9MbGNmaktfRUFlS2hwN1FEVENYenN4M0l4THlFQVA4bEg1amxFRWh2X015X2JqMXdaZlhZNG9BRlhONmQ5QXkxamlRdTRsZU93ZU4tVlJsOHFUMlNDbHlFY1VrSlN1eDdWREQ5cENSLTVPVXpqQUFPTmd0dXdr?oc=5",
+          "date": "2026-12-23 19:33 UTC"
         },
         {
-          "title": "Nadella Warns AI Cyberattacks Could Be a \u201cPermanent Tax on the World.\u201d Palo Alto Is First in Line to Collect",
-          "source": "TIKR",
-          "link": "https://www.tikr.com/blog/nadella-warns-ai-cyberattacks-could-be-a-permanent-tax-on-the-world-palo-alto-is-first-in-line-to-collect?ref=yahoofinance&tlnk=yf-261222-6pp22g32",
-          "date": "2026-12-22 13:24 UTC"
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "source": "TechCrunch",
+          "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-181210897.html",
+          "date": "2026-12-23 18:12 UTC"
         },
         {
-          "title": "Opinion: Cyber Spending Could Be Headed for \u201ca Permanent Step Change.\u201d Time to Buy Palo Alto?",
-          "source": "Yahoo Finance",
-          "link": "https://www.tikr.com/blog/opinion-cyber-spending-could-be-headed-for-a-permanent-step-change-time-to-buy-palo-alto?ref=yahoofinance&tlnk=yf-261222-prh8cfxp&.tsrc=rss",
-          "date": "2026-12-22 06:29 UTC"
+          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+          "source": "Proactive",
+          "link": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html",
+          "date": "2026-12-23 15:58 UTC"
         }
       ],
       "filings_7d": [],
@@ -419,11 +532,11 @@
       },
       "events": [],
       "earnings_date": "2027-02-16",
-      "days_to_earnings": 40,
+      "days_to_earnings": 39,
       "earnings_within_5d": false,
-      "stop": 452.4946,
-      "stop_pct": -0.0819,
-      "why_now": "News: upgrade",
+      "stop": 456.4129,
+      "stop_pct": -0.0809,
+      "why_now": "Strong trend: 6-month +57%, 3-month vs QQQ +38%",
       "fundamentals": {
         "period_end": "2026-10-31",
         "filed": "2026-11-19",
@@ -439,123 +552,28 @@
         "debt_to_equity": 0.0695,
         "fcf_ttm": 4711000000,
         "fcf_margin": 0.3784,
-        "pe": 864.7018,
-        "ps": 32.4998,
+        "pe": 871.2281,
+        "ps": 32.745,
         "ebitda_ttm": 1595000000,
-        "ev_ebitda": 253.3241,
+        "ev_ebitda": 255.2389,
         "debt": 1991500000,
-        "mcap": 404654484009,
+        "mcap": 407708605011,
         "stale": false,
         "quality_score": 65.9,
-        "beta": 1.232,
-        "summary": "Revenue +39% y/y, margins falling, low debt, P/E 865"
+        "beta": 1.2317,
+        "summary": "Revenue +39% y/y, margins falling, low debt, P/E 871"
       },
       "insider_30d": [],
       "insider_badges": "",
       "history_events": [
         {
-          "event": "momentum_top10",
-          "name": "Momentum in the top 10%",
-          "name_he": "\u05ea\u05e0\u05d5\u05e4\u05d4 \u05d1-10% \u05d4\u05e2\u05dc\u05d9\u05d5\u05e0\u05d9\u05dd",
-          "n": 4099,
-          "beat": 0.4706,
-          "median": -0.0059
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "price": 132.15,
-      "final_score": 85.0694,
-      "price_score": 95.9301,
-      "news_score": 47.3834,
-      "history_score": 47.0603,
-      "insider_score": 50.0,
-      "quality_score": 55.9,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.953,
-        "relative_strength": 0.9726,
-        "volatility": 0.9883,
-        "liquidity": 0.8904
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +9.0%, 3m +21.2%, 6m +29.1% (beats 95% of stocks)",
-        "3-month return vs QQQ: +42.3%",
-        "Volatility 23%/yr (unusually high/low)",
-        "Trades $1,731M/day"
-      ],
-      "headline_count_3d": 11,
-      "sentiment": -0.0056,
-      "attention_vs_normal": 0.6927,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Walt Disney Co. stock outperforms competitors on strong trading day",
-          "source": "MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY184RHNwOUVUYXhzYXJYWEpCZHBOWVg5QXJuSDBzejVIMkF3UEk5MjJkZENneUEwRUtUNDNwYjljM1U2X3RLbmpxcG1LalRmb0RpVkFuQnFuUUwxOWdnd2wtZUpmQ3ZGRU1WeHk0R3VEbVNaVHlieG5hc1IxaGRTbXI4RzNkNEZ5SER4dTcxenlTQV94QlRpSVBfSFh0SUZCcnhhRHdkWmlBY3lqc2ktWkhMMjNYR01nNV9tdmFQaURNQmZBRDFqbzd5UU5rUTFJcUhKT1Q0dENJMHhx?oc=5",
-          "date": "2026-12-22 21:34 UTC"
+          "event": "high_52w",
+          "name": "New 52-week high",
+          "name_he": "\u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05e0\u05d4",
+          "n": 9662,
+          "beat": 0.4687,
+          "median": -0.0048
         },
-        {
-          "title": "Morgan Stanley: Want an AI-Safe Bet? Try Disney Stock (NYSE:DIS)",
-          "source": "TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHd1cDN4cHhXaE5td0ZwNi1DaEVlOVJqQnBrSU1kX2FXYlRkT2FsVGlVb2hHYzIxaU96NmZFcEpfSlNXekZVZnB3bExEd1VvVk95SGlPc1lRVmcyVUg4MDJzWjhQR2F3U0FlcnZYMXR0YUwwczNaLTZ2NURnZjB0UHZIaGpiQzFxRmM0WERqamEtdzQ?oc=5",
-          "date": "2026-12-22 17:13 UTC"
-        },
-        {
-          "title": "Walt Disney (DIS): Irreplaceable IP Library Drives Multi-Channel Monetization Flywheel",
-          "source": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-irreplaceable-ip-165139833.html",
-          "date": "2026-12-22 16:51 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 2,
-        "planned_sells": 1,
-        "buy_value": 0,
-        "sell_value": 698436.6
-      },
-      "events": [],
-      "earnings_date": "2027-02-01",
-      "days_to_earnings": 29,
-      "earnings_within_5d": false,
-      "stop": 128.2286,
-      "stop_pct": -0.0297,
-      "why_now": "Strong trend: 6-month +29%, 3-month vs QQQ +42%",
-      "fundamentals": {
-        "period_end": "2026-10-03",
-        "filed": "2026-11-17",
-        "rev_yoy": 0.155,
-        "rev_ttm": 102344000000,
-        "rev_ttm_yoy": 0.0839,
-        "eps_yoy": 1.0685,
-        "eps_ttm": 5.63,
-        "op_margin": 0.1928,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 0.3985,
-        "fcf_ttm": 10572000000,
-        "fcf_margin": 0.1033,
-        "pe": 23.4725,
-        "ps": 2.2055,
-        "ebitda_ttm": 25333000000,
-        "ev_ebitda": 10.4019,
-        "debt": 44473000000,
-        "mcap": 225716110201,
-        "stale": false,
-        "quality_score": 55.9,
-        "beta": 0.8873,
-        "summary": "Revenue +16% y/y, margins rising, low debt, P/E 23"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": [
         {
           "event": "momentum_top10",
           "name": "Momentum in the top 10%",
@@ -571,30 +589,30 @@
       "ticker": "V",
       "name": "Visa Inc.",
       "sector": "Financials",
-      "price": 438.72,
-      "final_score": 84.553,
-      "price_score": 91.7698,
-      "news_score": 63.4167,
-      "history_score": 50.0,
+      "price": 440.76,
+      "final_score": 84.4957,
+      "price_score": 91.8989,
+      "news_score": 62.8978,
+      "history_score": 46.8744,
       "insider_score": 50.0,
       "quality_score": 71.4,
       "components": {
         "trend": 1.0,
         "momentum": 0.8389,
-        "relative_strength": 0.9217,
-        "volatility": 0.8513,
+        "relative_strength": 0.9256,
+        "volatility": 0.8611,
         "liquidity": 0.953
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m -2.0%, 3m +12.6%, 6m +25.7% (beats 84% of stocks)",
-        "3-month return vs QQQ: +34.4%",
+        "3-month return vs QQQ: +33.4%",
         "Volatility 23%/yr (unusually high/low)",
-        "Trades $2,832M/day"
+        "Trades $2,823M/day"
       ],
-      "headline_count_3d": 23,
-      "sentiment": 0.2519,
-      "attention_vs_normal": 1.1137,
+      "headline_count_3d": 18,
+      "sentiment": 0.3028,
+      "attention_vs_normal": 0.8694,
       "news_flags": [
         "acquisition",
         "upgrade"
@@ -613,10 +631,10 @@
           "date": "2026-12-21 22:16 UTC"
         },
         {
-          "title": "Visa Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
-          "source": "CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jNUJiQVFvMkRBQ25NT0Zuc3JLZXdjaS1EaUxCSl9pZHV1dW5RcENRRTFCYW5Ubi01dWcyUDhVY3JNSFg1RDJiTGJfMFYzT3VsZkxmalpuMEZFdTljTWV2YjJuR0cxdmZ0Qm5Xd3Z5dXAtY1puYnFR?oc=5",
-          "date": "2026-12-22 17:26 UTC"
+          "title": "Here\u2019s What Strengthens Visa\u2019s (V) Durable Competitive Position",
+          "source": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html",
+          "date": "2026-12-23 18:22 UTC"
         }
       ],
       "filings_7d": [],
@@ -630,10 +648,10 @@
       },
       "events": [],
       "earnings_date": "2027-01-26",
-      "days_to_earnings": 25,
+      "days_to_earnings": 24,
       "earnings_within_5d": false,
-      "stop": 427.0163,
-      "stop_pct": -0.0267,
+      "stop": 428.8061,
+      "stop_pct": -0.0271,
       "why_now": "News: upgrade",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -646,70 +664,77 @@
         "debt_to_equity": 0.5793,
         "fcf_ttm": 23728000000,
         "fcf_margin": 0.5169,
-        "ps": 4.4852,
+        "ps": 4.506,
         "ebitda_ttm": 29513000000,
-        "ev_ebitda": 7.2465,
+        "ev_ebitda": 7.2789,
         "debt": 20920000000,
-        "mcap": 205882891575,
+        "mcap": 206840228503,
         "stale": false,
         "quality_score": 71.4,
-        "beta": 0.7165,
+        "beta": 0.7194,
         "summary": "Revenue +13% y/y, margins rising, moderate debt, P/E nan"
       },
       "insider_30d": [],
       "insider_badges": "",
-      "history_events": []
+      "history_events": [
+        {
+          "event": "high_52w",
+          "name": "New 52-week high",
+          "name_he": "\u05e9\u05d9\u05d0 \u05e9\u05dc \u05e9\u05e0\u05d4",
+          "n": 9662,
+          "beat": 0.4687,
+          "median": -0.0048
+        }
+      ]
     },
     {
       "rank": 6,
       "ticker": "MA",
       "name": "Mastercard",
       "sector": "Financials",
-      "price": 669.88,
-      "final_score": 84.1554,
-      "price_score": 90.8027,
-      "news_score": 63.1368,
+      "price": 673.37,
+      "final_score": 83.883,
+      "price_score": 90.9378,
+      "news_score": 60.1989,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 82.3,
       "components": {
         "trend": 1.0,
         "momentum": 0.8239,
-        "relative_strength": 0.908,
-        "volatility": 0.9687,
+        "relative_strength": 0.91,
+        "volatility": 0.9883,
         "liquidity": 0.91
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m -3.2%, 3m +12.9%, 6m +28.0% (beats 82% of stocks)",
-        "3-month return vs QQQ: +32.5%",
+        "3-month return vs QQQ: +31.6%",
         "Volatility 23%/yr (unusually high/low)",
-        "Trades $2,018M/day"
+        "Trades $1,974M/day"
       ],
-      "headline_count_3d": 15,
-      "sentiment": 0.2906,
-      "attention_vs_normal": 0.9333,
-      "news_flags": [
-        "buyback"
-      ],
+      "headline_count_3d": 19,
+      "sentiment": 0.2871,
+      "attention_vs_normal": 1.1841,
+      "news_flags": [],
       "top_headlines": [
         {
-          "title": "Mastercard Raises Its Dividend 15% and Adds a $16 Billion Buyback. Visa Still Leads in 2026",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnJNRXkwOXhvNXp4UXlPenppWnZuUmNMQXFCQU1IRU1nR0xBVmMyX0VQdVlQQzEwYndvaUZncElYQWNCeTg2dlRuU3J2QVFHOVpGNVltbDRQUjZOd3JHa1JQMUctbUFZcE1PUnJEdHQ4V3EyOV9IVG1jMEVSWDgzTHh4aDFib2RoVnRlNkpvVGpUcG5yVEoyN2VHSEl0RnVSR0p6WHc4TE9rZk5OSWVpaWs4dTg?oc=5",
-          "date": "2026-12-21 17:48 UTC"
+          "title": "Mastercard (MA) CEO Sold $27.9M in a Week; Now $32.6M",
+          "source": "FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUNDVEU1QTFuYThMVnNVV0FiTWE3WUNvYmVVTUxxVGxtc0QzaERWUWczaVZ4ekFoOWdyekxKMGFkQ0FNYkpueWpULTExMlBYVHVqeXpvSDVZTkM4QXRRR3Noek9ELXBrYzRSRWlnXzFyd0QtOEhqRnJyMWt0eHV0dlhB?oc=5",
+          "date": "2026-12-23 19:56 UTC"
         },
         {
-          "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
-          "source": "WWD",
-          "link": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/",
-          "date": "2026-12-22 17:44 UTC"
+          "title": "U.S. Holiday Sales Jump 5.7%: Is Mastercard Positioned to Gain?",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/u-holiday-sales-jump-5-112700461.html",
+          "date": "2026-12-23 11:27 UTC"
         },
         {
-          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-          "source": "Stocktwits",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII",
-          "date": "2026-12-22 17:36 UTC"
+          "title": "ETFs Are Net Sellers of Mastercard (MA) on Dec. 21",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2dtTXBkbExhUkdzOGFwY1JHSVZCSUNFRlNWbVlaQnNwNUNDZE9MSEFRVnVsM05XVXYtR0hBZ1FUdTNmWEg4Y1U3aFFxNXV6MXpvTVZtY0FxZVFPVWJUYXlMUnBPNDQwb3VFcjVRdFhVRjRLRjRRZVAwRG1ZRW9kdzRwZmItQ01XUFh0ejFxUQ?oc=5",
+          "date": "2026-12-23 11:26 UTC"
         }
       ],
       "filings_7d": [],
@@ -723,11 +748,11 @@
       },
       "events": [],
       "earnings_date": "2027-01-28",
-      "days_to_earnings": 27,
+      "days_to_earnings": 26,
       "earnings_within_5d": false,
-      "stop": 651.7,
-      "stop_pct": -0.0271,
-      "why_now": "News: buyback",
+      "stop": 654.77,
+      "stop_pct": -0.0276,
+      "why_now": "Strong trend: 6-month +28%, 3-month vs QQQ +32%",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-10-29",
@@ -741,15 +766,15 @@
         "debt_to_equity": 0.0031,
         "fcf_ttm": 16082000000,
         "fcf_margin": 0.4432,
-        "pe": 35.0356,
-        "ps": 2.2619,
+        "pe": 35.2181,
+        "ps": 2.2737,
         "ebitda_ttm": 22497000000,
-        "ev_ebitda": 3.1984,
+        "ev_ebitda": 3.2174,
         "debt": 21000000,
-        "mcap": 82080526285,
+        "mcap": 82508155462,
         "stale": false,
         "quality_score": 82.3,
-        "beta": 0.7278,
+        "beta": 0.7307,
         "summary": "Revenue +14% y/y, margins flat, low debt, P/E 35"
       },
       "insider_30d": [],
@@ -758,153 +783,54 @@
     },
     {
       "rank": 7,
-      "ticker": "CSCO",
-      "name": "Cisco",
-      "sector": "Information Technology",
-      "price": 130.62,
-      "final_score": 82.6365,
-      "price_score": 91.3549,
-      "news_score": 51.7297,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 68.5,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.7841,
-        "relative_strength": 0.9393,
-        "volatility": 1.0,
-        "liquidity": 0.9648
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +23.8%, 3m +10.4%, 6m -0.2% (beats 78% of stocks)",
-        "3-month return vs QQQ: +36.2%",
-        "Volatility 46%/yr (normal)",
-        "Trades $3,564M/day"
-      ],
-      "headline_count_3d": 25,
-      "sentiment": 0.0888,
-      "attention_vs_normal": 0.6494,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Cisco Systems Director Garrett Gives 2,279 Shares as Gift",
-          "source": "StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDJCSGM0eWFyNS0zblpKQVpfYmdOWXVneElSOGFxQ2ZIcHI2VG5jb1JwNUZ6UU9ROEZsYXBhYkt0SmJaX2xOZ0dSRUkyNE5EU3h4TkxycDJVbjdzNEZkOFYwdEdXLTRqbm1weTVhQS04SjdWTzhqTUpqZzhKS2t6SGRyWWlaazhKaHg4cUxDSmp3SUNCWFdPdlkyaUVOT0w0T2xWb3BCbF9tZmZiNlVhSg?oc=5",
-          "date": "2026-12-22 21:44 UTC"
-        },
-        {
-          "title": "Cisco Systems, Inc. (CSCO) Stock Forecasts",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR0hYNFlqOVo2a1dNVmhSMUVVMnFJa3RYSTZGOG1vbE4zWVowQkxSZHg4aG9FdjVkRlg0Ny1LREhSaFBuM3Q5cTFTaFF3MFZINENSb0NISWh5VFZSQU1zbzh4WFVVN2VzdkxUMy1RZ1hQbV8xaG9KRkRnd2ItZmttRE5TQ0RjOUlNOWxERFNHa01iQUk?oc=5",
-          "date": "2026-12-22 18:52 UTC"
-        },
-        {
-          "title": "Did AI Infrastructure Orders Just Shift Cisco (CSCO) Investment Narrative?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNnZBTHZlTmNmWkVWZXYwVkZ5aGJTUjdEck9sSVRRQmpXanhINDhObDNRTnN3NEMzWEUzVGRfOFN5SEk2LXJmRUZldnlVamNCQWc1cElIMm1OWXpJcThoOFk4VG0wcGxEUHVyeUxMdjFER3ZLcVMwYWpQeHBQbjZCR3VhNmNzSWFlSG1NMGFMdFB4UmJJUmFwOXZyR1A3RkIwMUV3NlV6RDZ5ZGQ3Yi1aaUlkdWstaUdkOWZ2bmdaNk1GTUoxQ2U00gHMAUFVX3lxTE9vLTZCb3YtTnJPNFNodGpOd0t6NS0tYnpkTmxyQWNjYXVOUml4UWVDUGlSWjFkeFY3MEk1eUp6NHI0Z2tRRWk0ckVIWWxUMlkyRHhIYVZkWklTVVBUR3U5a3V5YlY1MVAxQ0JuQ042Ni1hd0Y3aTNJbU5NeUhKMFlmRVBjX0xuT18wMVE3Uk81eDZKOUFhREM5cEc1YURuY25rTHo0WHVQbEIyZGctQi1nalJPNWswaXNQbXBJYjVWSzRROGRsVFRTTWFCcg?oc=5",
-          "date": "2026-12-22 18:11 UTC"
-        }
-      ],
-      "filings_7d": [
-        {
-          "form": "8-K",
-          "date": "2026-12-17",
-          "items": "5.07",
-          "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/"
-        }
-      ],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-02-10",
-      "days_to_earnings": 36,
-      "earnings_within_5d": false,
-      "stop": 122.3004,
-      "stop_pct": -0.0637,
-      "why_now": "Strong trend: 6-month -0%, 3-month vs QQQ +36%",
-      "fundamentals": {
-        "period_end": "2026-10-24",
-        "filed": "2026-11-17",
-        "rev_yoy": 0.2442,
-        "rev_ttm": 66959000000,
-        "rev_ttm_yoy": 0.1605,
-        "eps_yoy": 0.5833,
-        "eps_ttm": 3.76,
-        "gross_margin": 0.6407,
-        "gross_margin_trend": "falling",
-        "op_margin": 0.2629,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 0.4142,
-        "fcf_ttm": 13733000000,
-        "fcf_margin": 0.2051,
-        "pe": 34.7394,
-        "ps": 7.6907,
-        "debt": 21375000000,
-        "mcap": 514962562544,
-        "stale": false,
-        "quality_score": 68.5,
-        "beta": 0.947,
-        "summary": "Revenue +24% y/y, margins flat, low debt, P/E 35"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 8,
       "ticker": "AMGN",
       "name": "Amgen",
       "sector": "Health Care",
-      "price": 466.96,
-      "final_score": 82.6234,
-      "price_score": 92.0892,
-      "news_score": 52.6073,
+      "price": 473.88,
+      "final_score": 83.0389,
+      "price_score": 92.4177,
+      "news_score": 53.8818,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 51.2,
       "components": {
         "trend": 1.0,
         "momentum": 0.9263,
-        "relative_strength": 0.8434,
+        "relative_strength": 0.8591,
         "volatility": 1.0,
         "liquidity": 0.8708
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +0.2%, 3m +24.0%, 6m +35.0% (beats 93% of stocks)",
-        "3-month return vs QQQ: +27.9%",
+        "3-month return vs QQQ: +28.2%",
         "Volatility 28%/yr (normal)",
-        "Trades $1,412M/day"
+        "Trades $1,421M/day"
       ],
-      "headline_count_3d": 23,
-      "sentiment": 0.1097,
-      "attention_vs_normal": 0.7924,
-      "news_flags": [],
+      "headline_count_3d": 30,
+      "sentiment": 0.1245,
+      "attention_vs_normal": 1.0391,
+      "news_flags": [
+        "FDA"
+      ],
       "top_headlines": [
         {
-          "title": "Amgen (NASDAQ:AMGN) Joins Souffl\u00e9 in siRNA Push as Its 2027 Drug Pipeline Takes Shape",
-          "source": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeUZkR0ExR0JwOVdpTEFHZFh1SEhydzk5U3lwNnNTRUdrbGdQY2xFTGxMMnBlaHl2N0ZIUFUydWZZZVY2a3hrXzhHQVM2Wm43VlBvalFKR3hlZkRkMzdKWi1iUFNCZ3c0cGxBS3YwdjEwQnVvQVBQSFNxbjBfSHBYWndZYjVPZmNkd3FsbEdiYVBqUU1heFpWc1lXQkhrMmZVWEVVbVRqMF84akNXSXk2aTRZYUs2WVI0U3pnOWJBa2xWbktL?oc=5",
-          "date": "2026-12-22 21:02 UTC"
+          "title": "FDA Approval for BKEMV issued to AMGEN INC",
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUFaRWdwTWtLV2hadTZ1T0w4VFliNkZ0cEVtQXRPcTU1SzZweDVDS0w5OEgtLTlFV3BncDJ2Q0JHLXRjMU04aFlVYTFYRWJQTkE2M1o5ZFZXMUVWWXVmdWRzQVVCUzR5ZXBRY0VaUFY0M0xlZlBBZndNVVd5dzQxcGc0Y0ZJaXhMNUhlZ1hn?oc=5",
+          "date": "2026-12-23 09:56 UTC"
         },
         {
-          "title": "Should SiRNA Partnership Require Action From Amgen (AMGN) Investors?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTRoM05Ha2RlQjcxNF9DRk5RR0RhM0xEYnNrcjc0SFNZaGROSDVtUmVoendqSi1nYzZENHRzeHljYi1Nc0lRQ2lUczlpQUxFTy1GOGJZRjl5c3ZqRkU5MldlQTRuVXprUjVrMzBHa0txcHdHWlFSNTdaTXQxektCcEtFS0duY01zcmY2TS1pbUV4VXZubXpNeGRwU2ZNNEpqbHU4blVlX25kRjdfTFM1YW9QeUtsb0dyUWxVeElkUnphQ1JVbTREY2VhZ0d0R1R6Slh3d0Z30gHbAUFVX3lxTE1aSHVVRG5tcDhoQlJmYS1OVG5vaF9PNGEyQ25NMjRzekhjTm9xeUlhWjNkNFRxdks2ejhNZkwtYnZrNmtfbnVtc3dzX2k2Sk55RGUyN0NNZmdyTXVqWHN3N1laQU54NS1VRnRJX3I5U3pwU29iWEk0bkxmUld2OXllLVpWcnlRUkRudnBqLU00UDJBQWM1Zkpzb0xwblBJNWo0cVl4WDhqUGtqamNweXZwT3k3RkVHNkY5Z3phbFpHMjFVWHFXd3JiZHhVdWhGejBfR0tDRlEyNGpnNA?oc=5",
-          "date": "2026-12-22 20:09 UTC"
+          "title": "Lilly, Pfizer, and Amgen eyeing GLP-1 headliners in 2027 (LLY)",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWRRNlZhWjRrSk1vaUhyb2l5TDk3NnJjZUh2R0d3M2l6VTdGVGpyZVVpejVQVXh2N0EtR0duSHMxQlQtajItNFJnb2RfMUk0VHhZbFRlaXFBenk3cVcxUVJfZUVrQUFUYzF0OVB5VWE2UWJ3bjVMTWpKcUc2ajJNWUgxQ2JsNTkxV2RHNFVBbjFaZw?oc=5",
+          "date": "2026-12-23 19:33 UTC"
         },
         {
-          "title": "Amgen Inks $7.1B Deal to Develop Small Interfering RNA Medicines",
-          "source": "Zacks",
-          "link": "https://finance.yahoo.com/healthcare/articles/amgen-inks-7-1b-deal-153000165.html",
-          "date": "2026-12-22 15:30 UTC"
+          "title": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+          "source": "Motley Fool",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/amgen-vs-johnson-and-johnson-which-healthcare-stock-is-a-better-buy-for-2027/",
+          "date": "2026-12-23 18:20 UTC"
         }
       ],
       "filings_7d": [
@@ -925,10 +851,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-02",
-      "days_to_earnings": 30,
+      "days_to_earnings": 29,
       "earnings_within_5d": false,
-      "stop": 451.2914,
-      "stop_pct": -0.0336,
+      "stop": 458.8457,
+      "stop_pct": -0.0317,
       "why_now": "Strong trend: 6-month +35%, 3-month vs QQQ +28%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -944,15 +870,15 @@
         "debt_to_equity": 3.763,
         "fcf_ttm": 9581000000,
         "fcf_margin": 0.2463,
-        "pe": 27.0701,
-        "ps": 6.4927,
+        "pe": 27.4713,
+        "ps": 6.5889,
         "ebitda_ttm": 15313000000,
-        "ev_ebitda": 19.1603,
+        "ev_ebitda": 19.4047,
         "debt": 54007000000,
-        "mcap": 252584024748,
+        "mcap": 256327139522,
         "stale": false,
         "quality_score": 51.2,
-        "beta": 0.3958,
+        "beta": 0.3939,
         "summary": "Revenue +8% y/y, margins rising, high debt, P/E 27"
       },
       "insider_30d": [],
@@ -969,14 +895,14 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "ticker": "MRNA",
       "name": "Moderna",
       "sector": "Health Care",
-      "price": 249.31,
-      "final_score": 81.9455,
-      "price_score": 92.5898,
-      "news_score": 47.287,
+      "price": 252.12,
+      "final_score": 82.8705,
+      "price_score": 92.5193,
+      "news_score": 54.9341,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 40.3,
@@ -985,39 +911,40 @@
         "momentum": 0.9198,
         "relative_strength": 0.9883,
         "volatility": 0.2348,
-        "liquidity": 0.9452
+        "liquidity": 0.9413
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m -2.1%, 3m +50.1%, 6m +294.6% (beats 92% of stocks)",
-        "3-month return vs QQQ: +51.4%",
+        "3-month return vs QQQ: +51.3%",
         "Volatility 86%/yr (unusually high/low)",
-        "Trades $2,632M/day"
+        "Trades $2,582M/day"
       ],
-      "headline_count_3d": 20,
-      "sentiment": -0.1436,
-      "attention_vs_normal": 0.6299,
+      "headline_count_3d": 21,
+      "sentiment": -0.0033,
+      "attention_vs_normal": 0.6669,
       "news_flags": [
-        "FDA"
+        "FDA",
+        "beat"
       ],
       "top_headlines": [
         {
-          "title": "First mRNA Cancer Therapy? Merck, Moderna Score FDA Priority Review",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDRkVEhLS28tRkcycHlLemZYZHF5Z2xmc1FDcTR3XzVXcFF6V1ZIcWZja2s5NDA4c2xFOXBLUHg5bGhCNnBtVzVwTkJJOFBJVThMWnFBdFV0TFNfcUlhSHFKRnZhbXprMjhmcHIzT0hXNGRhX3FFa2VlOVY1Zi0xNFI5NmU1UnpzdWZSYTA2NW15YTlPLWpPTUc3YWhmTXFDYWlISzFZSUNkQkRjelJPNlpnLXA?oc=5",
-          "date": "2026-12-22 16:21 UTC"
+          "title": "FDA Accepts Merck, Moderna's Filing for Personalized Cancer Therapy",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-merck-modernas-filing-151900633.html",
+          "date": "2026-12-23 15:19 UTC"
         },
         {
-          "title": "Moderna Stock in Focus as FDA Grants mRNA Melanoma Priority Review",
-          "source": "JournalArta",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzR6YTJzV3ZJMkJHQTZIZkJTNmh5TV9MdGkxdVhvSmtVZVdmT01XM00zeUgzcnZoY1FjdmZvVzJrTTZlem1mcmtjY2d4Zk1OQ0g1X0hVdVFsVWNQWnhXZjlxNV9iREtzMTdqOHo2QWtWMlBWaWQzbGxaNFJtUXVNODlHT3NNQWNPMGVUSTJoTXNCYXM?oc=5",
-          "date": "2026-12-22 14:21 UTC"
+          "title": "3 ETFs For Owning Moderna After Its FDA Cancer Vaccine Review",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/healthcare/articles/3-etfs-owning-moderna-fda-130909396.html",
+          "date": "2026-12-23 13:09 UTC"
         },
         {
-          "title": "Moderna stock wins FDA priority review for cancer vaccine",
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUS1meXJIRXdfLXVmS3M3Z3VKQmc1eTBKdkVzcU9ub2ljRWVRRElaeFZFQ2xZbXpiWUR3NDdMZmxwajRfZjVXR2dDNlhaWEJONEtsTzhWanlkR2xwdkxkUkFrZ21BTFE1am9HV3BjRWNMWE5ydWhPVHcxZnVHN2ZOUkJvVFVKNXVFTFlwd2NpRzUxS2gzNTlyaW5KdEdKT0NvV0xkUEZYVEp1cTZobUxxUnN5cC1SM2FITHBfcQ?oc=5",
-          "date": "2026-12-22 12:44 UTC"
+          "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "source": "BioPharma Dive",
+          "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+          "date": "2026-12-23 12:42 UTC"
         }
       ],
       "filings_7d": [],
@@ -1031,11 +958,11 @@
       },
       "events": [],
       "earnings_date": "2027-02-12",
-      "days_to_earnings": 38,
+      "days_to_earnings": 37,
       "earnings_within_5d": false,
-      "stop": 220.0749,
-      "stop_pct": -0.1173,
-      "why_now": "Strong trend: 6-month +295%, 3-month vs QQQ +51%",
+      "stop": 223.0767,
+      "stop_pct": -0.1152,
+      "why_now": "News: beat",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-11-06",
@@ -1050,13 +977,13 @@
         "debt_to_equity": 0.0864,
         "fcf_ttm": -1970000000,
         "fcf_margin": -0.7802,
-        "ps": 39.9509,
+        "ps": 40.4012,
         "ebitda_ttm": -2691000000,
         "debt": 591000000,
-        "mcap": 100876054289,
+        "mcap": 102013038241,
         "stale": false,
         "quality_score": 40.3,
-        "beta": 0.9937,
+        "beta": 0.9955,
         "summary": "Revenue +29% y/y, margins flat, low debt, P/E nan"
       },
       "insider_30d": [],
@@ -1073,40 +1000,151 @@
       ]
     },
     {
+      "rank": 9,
+      "ticker": "CSCO",
+      "name": "Cisco",
+      "sector": "Information Technology",
+      "price": 131.09,
+      "final_score": 82.1783,
+      "price_score": 91.4722,
+      "news_score": 47.4467,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 68.5,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.7841,
+        "relative_strength": 0.9432,
+        "volatility": 1.0,
+        "liquidity": 0.9667
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m +23.8%, 3m +10.4%, 6m -0.2% (beats 78% of stocks)",
+        "3-month return vs QQQ: +35.1%",
+        "Volatility 46%/yr (normal)",
+        "Trades $3,642M/day"
+      ],
+      "headline_count_3d": 34,
+      "sentiment": 0.0877,
+      "attention_vs_normal": 0.9297,
+      "news_flags": [
+        "guidance cut"
+      ],
+      "top_headlines": [
+        {
+          "title": "CSCO Stock Heads For Best Year Since 2003 \u2014 Cisco Product Chief Warns AI Agents Could Push Cybersecurity Into A \u2018Larger Market Than Coding\u2019",
+          "source": "Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnRIM3pOeC10aE9QTXBIR25MU3ljVmttRVA0dTFRSVQwS212WEd6M19mc1FpeXZ1M1c1Z041SEZuNjlZcFpvRFpNMU54TTZaanAzNEw0bF9sckxxVUhidE9yWUJWTTB2NTlPZ3BZRHAwUC0zbFhLWDVJSXRGM3VHeDRtaGljUmZOS2hybjAwUDRHcDctMk5Tbjl4WE9ac2M5b2h5MTZGMWZMd09RX2dqZ2p3Z0wxSTNLOXhBdW5qQ2xsbm9sRTdDTnljVDJ4Z0NVUmY5Q2V3?oc=5",
+          "date": "2026-12-23 08:28 UTC"
+        },
+        {
+          "title": "Jim Cramer Calls Cisco a Must-Own as Its AI Forecast Climbs to $9 Billion",
+          "source": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-calls-cisco-must-175147675.html",
+          "date": "2026-12-23 17:51 UTC"
+        },
+        {
+          "title": "Where Does Cisco Systems (CSCO) Value Sit As AI Demand Builds?",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/where-does-cisco-systems-csco-150912247.html",
+          "date": "2026-12-23 15:09 UTC"
+        }
+      ],
+      "filings_7d": [
+        {
+          "form": "8-K",
+          "date": "2026-12-17",
+          "items": "5.07",
+          "link": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/"
+        }
+      ],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [
+        "new 52-week high"
+      ],
+      "earnings_date": "2027-02-10",
+      "days_to_earnings": 35,
+      "earnings_within_5d": false,
+      "stop": 122.7414,
+      "stop_pct": -0.0637,
+      "why_now": "New 52-week high",
+      "fundamentals": {
+        "period_end": "2026-10-24",
+        "filed": "2026-11-17",
+        "rev_yoy": 0.2442,
+        "rev_ttm": 66959000000,
+        "rev_ttm_yoy": 0.1605,
+        "eps_yoy": 0.5833,
+        "eps_ttm": 3.76,
+        "gross_margin": 0.6407,
+        "gross_margin_trend": "falling",
+        "op_margin": 0.2629,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 0.4142,
+        "fcf_ttm": 13733000000,
+        "fcf_margin": 0.2051,
+        "pe": 34.8644,
+        "ps": 7.7184,
+        "debt": 21375000000,
+        "mcap": 516815518003,
+        "stale": false,
+        "quality_score": 68.5,
+        "beta": 0.9449,
+        "summary": "Revenue +24% y/y, margins flat, low debt, P/E 35"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
       "rank": 10,
       "ticker": "BIIB",
       "name": "Biogen",
       "sector": "Health Care",
-      "price": 298.19,
-      "final_score": 81.617,
-      "price_score": 91.5947,
-      "news_score": 50.281,
+      "price": 300.63,
+      "final_score": 81.2206,
+      "price_score": 91.6593,
+      "news_score": 46.7972,
       "history_score": 47.0603,
       "insider_score": 50.0,
       "quality_score": 41.8,
       "components": {
         "trend": 1.0,
         "momentum": 0.9896,
-        "relative_strength": 0.9843,
+        "relative_strength": 0.9824,
         "volatility": 1.0,
-        "liquidity": 0.5695
+        "liquidity": 0.5753
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +16.2%, 3m +36.3%, 6m +50.5% (beats 99% of stocks)",
-        "3-month return vs QQQ: +44.9%",
+        "3-month return vs QQQ: +44.4%",
         "Volatility 47%/yr (normal)",
-        "Trades $484M/day"
+        "Trades $481M/day"
       ],
-      "headline_count_3d": 11,
-      "sentiment": 0.0134,
-      "attention_vs_normal": 0.698,
+      "headline_count_3d": 21,
+      "sentiment": -0.0792,
+      "attention_vs_normal": 1.3481,
       "news_flags": [
         "FDA",
         "downgrade",
         "upgrade"
       ],
       "top_headlines": [
+        {
+          "title": "Key facts: Biogen\u2019s Byooviz delay deal breached EU rules; Piper raises target to $383",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZmFpQzI4TThHMVpfVHhDcWNTQ0FmZXNIRjduWmR4Nkg0bEVpMEh0b1lhWVJ0dEFmQ1FvQ1p4VzlHbThpYVloWEF5VFNnTGZZbWQ3VzZFYmYxaUJ1WlBWMW5QQjRtYXg2THRoaGFEa0lORk5fSk15QWhiU0lhN0JzVHJleENfd19TbWhuNXp3bUtFMGVtUmMwY3pUeEcweDQ2LWlSeW11bm5mcDQ5VlZDT2lKZkhRajQ3R2xzeVVqVnc4Q2x4WUEyR29RZC16MnE0ZVJENkxLVTJUSE5H?oc=5",
+          "date": "2026-12-23 08:00 UTC"
+        },
         {
           "title": "SA analyst upgrades/downgrades: ORCL, AMD, GAP, BIIB (AMD)",
           "source": "Seeking Alpha",
@@ -1118,12 +1156,6 @@
           "source": "Quantisnow",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd01QSU9qV01hUVYzWEFwcUFHV0Q5WTlhQXQzcktVS0tyYXB1clpKNkNDclA3YkdXZmhuY3F0a2JIVnNaYU1KTnVOd3hvVHZSbnEwc3ltek9zTHVLUi1fX1o0MlFqMFJ4VTZ6TmxISVU0VW5FblR6a3VvLV9aV2NrcUlJOFpHZnY1ZkZPY3pn?oc=5",
           "date": "2026-12-21 15:44 UTC"
-        },
-        {
-          "title": "Biogen: The Comeback Is Real, But The Upside Is Limited (Rating Downgrade) (NASDAQ:BIIB)",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFh0QVpBWWkzTjJDVy16ajJucVdySVlNMko0a1JyRlpkV3hiY2F3aGUxUjRZRTZvSElwa0hzMjZKUlZIdlYtVjVlZUtiSVZXYzZ0VVMzYlduNXp5NzFnZUk2NzNSWUhvdDY5cU8zMC1zQU9yWjlGSWRFcDNidE82aklwZ2E5Mk13M3pxbW4yNlFaX29kLUtYNTVkeVpqcG44Zi1lX3pxRm0wa1BNdnRESQ?oc=5",
-          "date": "2026-12-21 14:14 UTC"
         }
       ],
       "filings_7d": [],
@@ -1137,10 +1169,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-04",
-      "days_to_earnings": 32,
+      "days_to_earnings": 31,
       "earnings_within_5d": false,
-      "stop": 280.4595,
-      "stop_pct": -0.0595,
+      "stop": 283.0843,
+      "stop_pct": -0.0584,
       "why_now": "News: upgrade",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -1155,16 +1187,16 @@
         "debt_to_equity": 0.3854,
         "fcf_ttm": 2070700000,
         "fcf_margin": 0.2011,
-        "pe": 128.5302,
-        "ps": 4.2806,
+        "pe": 129.5819,
+        "ps": 4.3156,
         "ebitda_ttm": 3359300000,
-        "ev_ebitda": 14.9039,
+        "ev_ebitda": 15.0113,
         "debt": 7292000000,
-        "mcap": 44078512657,
+        "mcap": 44439194362,
         "stale": false,
         "quality_score": 41.8,
-        "beta": 0.3746,
-        "summary": "Revenue +11% y/y, margins flat, low debt, P/E 129"
+        "beta": 0.374,
+        "summary": "Revenue +11% y/y, margins flat, low debt, P/E 130"
       },
       "insider_30d": [],
       "insider_badges": "",
@@ -1184,30 +1216,30 @@
       "ticker": "IBM",
       "name": "IBM",
       "sector": "Information Technology",
-      "price": 280.76,
-      "final_score": 80.7247,
-      "price_score": 90.0243,
-      "news_score": 51.6088,
+      "price": 280.08,
+      "final_score": 81.026,
+      "price_score": 89.9011,
+      "news_score": 54.7011,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 43.5,
       "components": {
         "trend": 1.0,
         "momentum": 0.7873,
-        "relative_strength": 0.9198,
+        "relative_strength": 0.9139,
         "volatility": 1.0,
         "liquidity": 0.908
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +7.5%, 3m +12.6%, 6m -0.5% (beats 79% of stocks)",
-        "3-month return vs QQQ: +34.3%",
+        "3-month return vs QQQ: +32.4%",
         "Volatility 35%/yr (normal)",
-        "Trades $1,963M/day"
+        "Trades $1,931M/day"
       ],
-      "headline_count_3d": 7,
-      "sentiment": 0.0919,
-      "attention_vs_normal": 0.5833,
+      "headline_count_3d": 11,
+      "sentiment": 0.162,
+      "attention_vs_normal": 0.967,
       "news_flags": [
         "acquisition"
       ],
@@ -1219,16 +1251,16 @@
           "date": "2026-12-21 22:34 UTC"
         },
         {
-          "title": "Is International Business Machines (IBM) Fully Valued After Its New Shelf Registration?",
+          "title": "Does IBM (IBM) Have A Bigger Role In AI Risk And Security?",
           "source": "Simply Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-fully-170918753.html",
-          "date": "2026-12-22 17:09 UTC"
+          "link": "https://finance.yahoo.com/technology/ai/articles/does-ibm-ibm-bigger-role-181003191.html",
+          "date": "2026-12-23 18:10 UTC"
         },
         {
-          "title": "International Business Machines Corp (NYSE: IBM): 21.2x Earnings and Moderating Mainframe Demand Limit Upside Despite AI Growth",
-          "source": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZDJVUmc5enJqbExlQWp4bFppVGJTUWZlaUlPeVFqY2dWTHNYREpCV3pXMHpyeFBCZFV0eTM5U0ZkTVdFeE1wM0t5SzNHcm1QYUlTR3U5eFAtUDFnLUtFYkRMQTBtOGhMOURvbkZnY1VQUDBmSHZZN3pQeHdJZkxTWmhkTGxFZjBJRXRGLWJzUUoyUFpvT3FWSkNGcGoxVy1vS2ZaSTAtbFpqVHNmaGdad0Y3b3I4VVFaVmNVWW9Uc2w1OG04TjRNc2YtU3pNdFl0OWdqQnZBTXNZWWsyUzl4emxwU1FtcDV3MFppTE54d0ZRNG8?oc=5",
-          "date": "2026-12-22 13:40 UTC"
+          "title": "IBM (NYSE:IBM) Drives Shared AI Licensing Standards With Industry Leaders",
+          "source": "Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWVBY3ExQmkyWFh3ZDllOXRzNmlLdkxOM0QzYVVjbEJvby1acHNlOVdUUVB4ckxoZ2pYVEJQSi15R1V0Q0ZuQ1RkSWtMM0NVbXh2QTRxenRVTHhlT3Z2bGJfWWxPekR0TnJzRnlXYVJuMXF6OE9wT2VrYzFnSHNKRWxLRVZxYURReHpTYlRieG1CanhzSWVCX3lDTFQ1YXozUmRiT3A2LTlScnZ0a3VOVDI0bkdCYlU?oc=5",
+          "date": "2026-12-23 13:21 UTC"
         }
       ],
       "filings_7d": [],
@@ -1242,11 +1274,11 @@
       },
       "events": [],
       "earnings_date": "2027-01-27",
-      "days_to_earnings": 26,
+      "days_to_earnings": 25,
       "earnings_within_5d": false,
-      "stop": 263.3606,
-      "stop_pct": -0.062,
-      "why_now": "Strong trend: 6-month -1%, 3-month vs QQQ +34%",
+      "stop": 262.824,
+      "stop_pct": -0.0616,
+      "why_now": "Strong trend: 6-month -1%, 3-month vs QQQ +32%",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-10-22",
@@ -1260,13 +1292,13 @@
         "debt_to_equity": 1.7712,
         "fcf_ttm": 14656000000,
         "fcf_margin": 0.2098,
-        "pe": 23.8945,
-        "ps": 3.7979,
+        "pe": 23.8366,
+        "ps": 3.7887,
         "debt": 62944000000,
-        "mcap": 265352126441,
+        "mcap": 264709422374,
         "stale": false,
         "quality_score": 43.5,
-        "beta": 0.877,
+        "beta": 0.8774,
         "summary": "Revenue +5% y/y, margins flat, high debt, P/E 24"
       },
       "insider_30d": [],
@@ -1278,51 +1310,49 @@
       "ticker": "PG",
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
-      "price": 173.94,
-      "final_score": 80.5088,
-      "price_score": 88.8995,
-      "news_score": 56.2614,
+      "price": 175.13,
+      "final_score": 80.5215,
+      "price_score": 89.1107,
+      "news_score": 55.0935,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 45.0,
       "components": {
         "trend": 1.0,
         "momentum": 0.8669,
-        "relative_strength": 0.8865,
-        "volatility": 0.4892,
+        "relative_strength": 0.8943,
+        "volatility": 0.499,
         "liquidity": 0.8826
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m +1.2%, 3m +17.7%, 6m +14.3% (beats 87% of stocks)",
-        "3-month return vs QQQ: +31.4%",
+        "3-month return vs QQQ: +30.7%",
         "Volatility 21%/yr (unusually high/low)",
-        "Trades $1,626M/day"
+        "Trades $1,622M/day"
       ],
-      "headline_count_3d": 24,
-      "sentiment": 0.1647,
-      "attention_vs_normal": 1.2673,
-      "news_flags": [
-        "acquisition"
-      ],
+      "headline_count_3d": 21,
+      "sentiment": 0.1543,
+      "attention_vs_normal": 1.1,
+      "news_flags": [],
       "top_headlines": [
         {
-          "title": "Procter & Gamble Health Care CEO Gama Acquires Shares",
-          "source": "StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckhORFd2bWJHdFNyM1JyLTZsbVg4THBfZU1Cd1N2UExYaXduWS1vT1Vfd1U4a0s4SS13QjNraG05cWVsR29UYW5Nd0FpUFVPb2FsTkFfR0FKam9iUjRiQm10d2s1Wk9sdTBwVW1fZGNmV0hFd29GVzV0QkN1MkE5X1BJV2FETzBoVEJabGQzTDJONUd5aThoSzlOQ1hEVlNFS3g4OWlVbzJqdGY3QlE?oc=5",
-          "date": "2026-12-21 19:37 UTC"
+          "title": "Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Profiling DSM-Firmenich, IFF, Procter & Gamble & 17 Other Key Players",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/healthcare/articles/postbiotic-ferment-lysates-market-forecast-145900081.html?.tsrc=rss",
+          "date": "2026-12-23 14:59 UTC"
         },
         {
-          "title": "Procter & Gamble and Colgate-Palmolive are top sector picks at UBS (PG)",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX0hWTWZyNzVjUkF6Q1R6RUdVWVVtZlVvN0ZtZVU4YTM5a2ZnV2k3bHoxTVM5VGpUZVVicjhZTDFtYVJmdm1mVDhGNGhlZ2xaTWdiQUIzM3RSb29FdXFUOUNpeEJLNVc3MTY3RFJmQVdrZ1Jld2Q2TVJQWWNKbktWai12YWVDbE9JOGdhVklqOEkzc2JjdDUzOGo4SDlYUTl6cmd6RzdJaV9HaUptSlFSSEFHOERDbUxkNEpmRmlGZGo1eVAtblNaY1ppdW1iclA0ZXZWTHJ1cUlzVVFXeXlZTzNjYzJXOUxpMFQwdVVLSjZRNWV5NEk0MGQyM0dudw?oc=5",
-          "date": "2026-12-22 15:30 UTC"
+          "title": "Procter & Gamble (NYSE:PG) Expands AI Strategy Across Global Brands",
+          "source": "Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmU3QWU4bTBRWEpIT3MzZVJCMWJXcGc1cU45eXhsZWlzdjNFb3hxMThnVlBQMmF4RURYRHBFZ19iT0F3al9lN1pfeFZxa3JyUHpLX3YzY3l0d2tCVVVrbDFfSzg2VDF0RTJ3a1c4T21keXh6THZCT2FjdDhBS0NpVjJzSE5VY3pWNmRCUXVOalVfZ0Y2VlN4QlJtcUFwZUpfMUJ6ZzZqbkRjQQ?oc=5",
+          "date": "2026-12-23 13:39 UTC"
         },
         {
-          "title": "Procter & Gamble and Colgate-Palmolive are top sector picks at UBS",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODNCekdIMWdIaFdEV1dKWnhtTDVoLVdfc2lZMHp2a214a05JVlVGb2VHT25udVJMTHRIUjYwMG1ZUll2dTg1REljWE1rdWF0aFpfYmZJZ2h1cGd5eUxtUC12bzY0T0JqazJ4Q3RENmIwR0VXaHRWLUg4a0UxSy1aTlUzd3VnUGNYRnBDZmVDQlpGaHhFbER4dTZWRXY1ZHJ4OExHZmxvbU43S0IzNjVoS0plVnREdHBrREl5bWsyUjd4OE5PZEE?oc=5",
-          "date": "2026-12-22 15:30 UTC"
+          "title": "ETFs Are Selling Procter & Gamble (PG) on Monday",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHFMOXhXX0lWajZSSnY2SXVpVkpuTG9ENjM2NUdVd001dDlWX25lY1ZuSHBtbWZTV294amxHaDluZjFSZ2xfUDdERzJpNWdTaEd0WV8tRXNCSjVtai0yWFZIS3FPMUlkb3ZDSnhyalBSRmZrc1F4Q2NHZHZDRzNuS29MLW1wSnpZLTE4?oc=5",
+          "date": "2026-12-23 11:26 UTC"
         }
       ],
       "filings_7d": [],
@@ -1336,10 +1366,10 @@
       },
       "events": [],
       "earnings_date": "2027-01-22",
-      "days_to_earnings": 23,
+      "days_to_earnings": 22,
       "earnings_within_5d": false,
-      "stop": 170.0796,
-      "stop_pct": -0.0222,
+      "stop": 171.1995,
+      "stop_pct": -0.0224,
       "why_now": "Strong trend: 6-month +14%, 3-month vs QQQ +31%",
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -1356,15 +1386,15 @@
         "debt_to_equity": 0.4179,
         "fcf_ttm": 15340000000,
         "fcf_margin": 0.1745,
-        "pe": 26.1958,
-        "ps": 4.5853,
+        "pe": 26.375,
+        "ps": 4.6167,
         "ebitda_ttm": 23039000000,
-        "ev_ebitda": 17.8357,
+        "ev_ebitda": 17.9554,
         "debt": 23127000000,
-        "mcap": 403155205552,
+        "mcap": 405913373151,
         "stale": false,
         "quality_score": 45.0,
-        "beta": 0.172,
+        "beta": 0.1724,
         "summary": "Revenue +4% y/y, margins falling, low debt, P/E 26"
       },
       "insider_30d": [],
@@ -1373,54 +1403,143 @@
     },
     {
       "rank": 13,
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "price": 312.5,
+      "final_score": 80.0364,
+      "price_score": 87.8013,
+      "news_score": 55.2823,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 59.2,
+      "components": {
+        "trend": 1.0,
+        "momentum": 0.8395,
+        "relative_strength": 0.8924,
+        "volatility": 1.0,
+        "liquidity": 0.726
+      },
+      "price_reasons": [
+        "Trend: above 50-day, above 200-day, 50-day above 200-day",
+        "Momentum (to last week): 1m -2.4%, 3m +10.7%, 6m +37.1% (beats 84% of stocks)",
+        "3-month return vs QQQ: +30.3%",
+        "Volatility 24%/yr (normal)",
+        "Trades $729M/day"
+      ],
+      "headline_count_3d": 7,
+      "sentiment": 0.1557,
+      "attention_vs_normal": 1.1308,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "ADP (ADP) Stock May Be 9% Undervalued On Global Hiring Expansion",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adp-adp-stock-may-9-200641953.html",
+          "date": "2026-12-23 20:06 UTC"
+        },
+        {
+          "title": "Automatic Data Processing (ADP), Why Is Its Latest Update Drawing Attention?",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-why-181102745.html",
+          "date": "2026-12-23 18:11 UTC"
+        },
+        {
+          "title": "Automatic Data Processing, Inc. Market Cap \u2013 BX:ADP",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PdE1CQXBzVldRd1RxaUdfVVh3YlNLSU5Qc1czeDFUNFRXZlNiSkYyR0JIZ054ekYxbVNJeWtDZ19TaVdGa29sWTZsYnN0N1A2aExjUUtYVVVtMTJUdVVtemlUR1p0SFI4dFdCRXk4M1FER3c?oc=5",
+          "date": "2026-12-23 03:10 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-01-27",
+      "days_to_earnings": 25,
+      "earnings_within_5d": false,
+      "stop": 301.7588,
+      "stop_pct": -0.0344,
+      "why_now": "Strong trend: 6-month +37%, 3-month vs QQQ +30%",
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-30",
+        "rev_yoy": 0.061,
+        "rev_ttm": 22263000000,
+        "rev_ttm_yoy": 0.065,
+        "eps_yoy": 0.1365,
+        "eps_ttm": 11.28,
+        "gross_margin": 0.276,
+        "debt_to_equity": 0.007,
+        "fcf_ttm": 5449900000,
+        "fcf_margin": 0.2448,
+        "pe": 27.7039,
+        "ps": 5.5411,
+        "debt": 35500000,
+        "mcap": 123362322500,
+        "stale": false,
+        "quality_score": 59.2,
+        "beta": 0.4454,
+        "summary": "Revenue +6% y/y, margins flat, low debt, P/E 28"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 14,
       "ticker": "ABNB",
       "name": "Airbnb",
       "sector": "Consumer Discretionary",
-      "price": 184.61,
-      "final_score": 79.5502,
-      "price_score": 87.5067,
-      "news_score": 50.5487,
+      "price": 183.6,
+      "final_score": 79.939,
+      "price_score": 87.225,
+      "news_score": 55.2753,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 69.1,
       "components": {
         "trend": 1.0,
         "momentum": 0.771,
-        "relative_strength": 0.9432,
+        "relative_strength": 0.9315,
         "volatility": 1.0,
-        "liquidity": 0.7691
+        "liquidity": 0.7671
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
         "Momentum (to last week): 1m -3.6%, 3m +7.5%, 6m +27.6% (beats 77% of stocks)",
-        "3-month return vs QQQ: +36.5%",
+        "3-month return vs QQQ: +34.1%",
         "Volatility 40%/yr (normal)",
-        "Trades $884M/day"
+        "Trades $877M/day"
       ],
       "headline_count_3d": 14,
-      "sentiment": 0.2598,
-      "attention_vs_normal": 0.7119,
-      "news_flags": [
-        "downgrade"
-      ],
+      "sentiment": 0.2369,
+      "attention_vs_normal": 0.7424,
+      "news_flags": [],
       "top_headlines": [
         {
-          "title": "Airbnb stock: Wells Fargo keeps Overweight, cuts target",
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2d0MURWcWJQeTEzNHVySi0wbmdIZ3RWOEo4X210c0hVa3pYcTduUDBoYkxKUnU0Mi1RRWNmbUdzYlM5UWZMSDc3SDZ5RWk5SXlwbzl2LVUwc2JnLWc5a0RDVS0tSmRENnhCUGxOQThSWHFJQzk3VnJacU9oTkRnSHMwN050QkxKcmcza1FtV1Z4cjBHMVJuMXRVTlVkdkZvYTM5VFZ1UEpGY3dVQUx1dnlFQ04yWTg?oc=5",
-          "date": "2026-12-22 15:07 UTC"
-        },
-        {
-          "title": "Airbnb vs. Dick's Sporting Goods: Which Business Has the Better Revenue Trend?",
+          "title": "Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?",
           "source": "Motley Fool",
-          "link": "https://www.fool.com/coverage/charts/2026/12/22/airbnb-vs-dick-s-sporting-goods-which-business-has-the-better-revenue-trend/",
-          "date": "2026-12-22 18:50 UTC"
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/23/airbnb-vs-five-below-which-stock-is-a-better-buy-for-2027/",
+          "date": "2026-12-23 19:20 UTC"
         },
         {
-          "title": "Airbnb (ABNB)'s True Worth: A Complete Analysis of Its Market Value",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVg0UVpxcHdyQm1HNW5qUE1oSlVObEUwV1U5bGF0dHhyYkdxWjItWkdHSlE4R1YzLWxOZGs3b3BQUXlVeWtqSVZMWlM0UExEeDBfUmw4MkhuOHZXT2ZmZXpfQkpaVHZDb2UwQm4wYzZrVkxkNldWRGlGaGVYZEFjV0FmZUdWRVhDS2JXdG13LWRqd2RENFpWcWtZMzhvVVhScjdzVw?oc=5",
-          "date": "2026-12-22 15:50 UTC"
+          "title": "Airbnb CEO Brian Chesky Reports Form 144 Insider Sale of 81,087 Class A Shares",
+          "source": "Minichart",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNnY0TWFPY1BQWHdsR1VjUDRSYzRiNFcybXVISUhQWWJzcGt6S2hNbk9icHV2dE9NM0QwakNTbUlFdHRZRy14WHJ6NGthdndTNkpwNHRCU29PQlVQUHdDVDh2OUp5bG4xWHUxX3pqZTE3eHE1eG03VUxHbHpXVjQ5T2V3QkxtbE5ld3VrdXcxTEpTYWFWd1ZBMGpmT3I1amZOVDlWWFBLZUxqNWhOaFZzZWFUOXRvLWw3XzJ2Tnk2aTRfY2FjaEM2eXh6T1JZVFdLODNzSGRCMXlxM3VKYWVIa3UtZmhyVThRZmFORUttNkwzUQ?oc=5",
+          "date": "2026-12-23 12:28 UTC"
+        },
+        {
+          "title": "Airbnb (ABNB) CEO Chesky Needs $205 for the Next $246M",
+          "source": "FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15czlOVVJ2ZWpwSXlRaFRSMlpENHRGUVphaDlNS1JOVkVYbldYRDBlUk9IOE5NTEFnZldtcVJqOUdjYkVHNFQyaXJHUGpUd2J0b1ZYNUdkQkxwRWtwVVJqNDB0QThaSWZqZHdsTmRFYUt5ZmlXbHR4aDhXNndFUQ?oc=5",
+          "date": "2026-12-23 11:11 UTC"
         }
       ],
       "filings_7d": [],
@@ -1434,11 +1553,11 @@
       },
       "events": [],
       "earnings_date": "2027-02-11",
-      "days_to_earnings": 37,
+      "days_to_earnings": 36,
       "earnings_within_5d": false,
-      "stop": 176.6999,
-      "stop_pct": -0.0428,
-      "why_now": "Strong trend: 6-month +28%, 3-month vs QQQ +36%",
+      "stop": 175.8699,
+      "stop_pct": -0.0421,
+      "why_now": "Strong trend: 6-month +28%, 3-month vs QQQ +34%",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-11-05",
@@ -1455,7 +1574,7 @@
         "debt": 2371000000,
         "stale": false,
         "quality_score": 69.1,
-        "beta": 1.1518,
+        "beta": 1.1495,
         "summary": "Revenue +19% y/y, margins rising, low debt, P/E nan"
       },
       "insider_30d": [],
@@ -1463,254 +1582,53 @@
       "history_events": []
     },
     {
-      "rank": 14,
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "sector": "Industrials",
-      "price": 312.36,
-      "final_score": 79.4908,
-      "price_score": 87.8892,
-      "news_score": 50.4934,
+      "rank": 15,
+      "ticker": "MCK",
+      "name": "McKesson",
+      "sector": "Health Care",
+      "price": 1086.48,
+      "final_score": 79.7804,
+      "price_score": 88.1601,
+      "news_score": 58.5864,
       "history_score": 50.0,
       "insider_score": 50.0,
-      "quality_score": 59.2,
+      "quality_score": 31.9,
       "components": {
         "trend": 1.0,
-        "momentum": 0.8395,
-        "relative_strength": 0.8982,
+        "momentum": 0.8147,
+        "relative_strength": 0.9413,
         "volatility": 1.0,
-        "liquidity": 0.7241
+        "liquidity": 0.7319
       },
       "price_reasons": [
         "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m -2.4%, 3m +10.7%, 6m +37.1% (beats 84% of stocks)",
-        "3-month return vs QQQ: +31.8%",
-        "Volatility 24%/yr (normal)",
-        "Trades $733M/day"
+        "Momentum (to last week): 1m -5.3%, 3m +17.7%, 6m +33.1% (beats 81% of stocks)",
+        "3-month return vs QQQ: +34.9%",
+        "Volatility 27%/yr (normal)",
+        "Trades $758M/day"
       ],
-      "headline_count_3d": 4,
-      "sentiment": 0.0257,
-      "attention_vs_normal": 0.6406,
+      "headline_count_3d": 10,
+      "sentiment": 0.2609,
+      "attention_vs_normal": 1.0969,
       "news_flags": [],
       "top_headlines": [
         {
-          "title": "Automatic Data Processing, Inc. Market Cap \u2013 HAM:ADP",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LdGZ1SmtOSkJMUTlZcWJPcHVrZW1Ld1NRek9NRkNCa0hSNGlWQ3dyYXZxUHpXdnp6MnZKVUoxbUx4MThueTRacE1uanBuVDdHQXBRTnFFVzZLbC00OG51dUVRWnREYU9ySF9hUFFFS043QUNW?oc=5",
-          "date": "2026-12-22 12:12 UTC"
+          "title": "Pharmaceuticals Wholesale and Distribution - Global Strategic Business Report 2026: Secure Share of a US$2.6 Trillion Market by 2032 with McKesson, Cardinal Health, AmerisourceBergen and Alfresa",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/healthcare/articles/pharmaceuticals-wholesale-distribution-global-strategic-143600575.html?.tsrc=rss",
+          "date": "2026-12-23 14:36 UTC"
         },
         {
-          "title": "Automatic Data Processing stock expands global hiring with Remote",
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcjNtT1F2VHM0T3FBZktLYVQtbmJxWTB5RUl5STNnWmlDd0Q1MlpoSkxvVkFPcDVZNHppX3VQZnd4ZGFxdlZlOS05M0xlcHVuRjVmcDM4VTZhejNuVGowR2UwTUJFeDQxcUQ5WHB4UWhTRE9KS2EzV3RxZElaRzIzQWZmekp6bUhBZGZDcmtxSWtlblVfX0haU3NsZVc5eGxFZWxBc2tCbWwyTlc5ODVaRUNZQWdnZHh5WTdnVWpaUF8wcmxoa0lV?oc=5",
-          "date": "2026-12-22 12:02 UTC"
+          "title": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/healthcare/articles/mckesson-corporation-announces-third-quarter-130000564.html?.tsrc=rss",
+          "date": "2026-12-23 13:00 UTC"
         },
         {
-          "title": "Automatic Data Processing Inc (ADP) Stock News Today",
-          "source": "TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQjJDd1JXOTdWaDVIcGY4TmJOQTNEX0RvOGdiUWVjWThyc2x0TVBjbUwtWVFJay1CRk9RRW5oUlNSQVUyLURZVjhKSEtwYXJPUVhPR3hmem9Iay16VFB3NGJPZGZOcWJwRk5fdXVkWTI?oc=5",
-          "date": "2026-12-22 11:20 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-01-27",
-      "days_to_earnings": 26,
-      "earnings_within_5d": false,
-      "stop": 301.6329,
-      "stop_pct": -0.0343,
-      "why_now": "Strong trend: 6-month +37%, 3-month vs QQQ +32%",
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-10-30",
-        "rev_yoy": 0.061,
-        "rev_ttm": 22263000000,
-        "rev_ttm_yoy": 0.065,
-        "eps_yoy": 0.1365,
-        "eps_ttm": 11.28,
-        "gross_margin": 0.276,
-        "debt_to_equity": 0.007,
-        "fcf_ttm": 5449900000,
-        "fcf_margin": 0.2448,
-        "pe": 27.6915,
-        "ps": 5.5387,
-        "debt": 35500000,
-        "mcap": 123307050397,
-        "stale": false,
-        "quality_score": 59.2,
-        "beta": 0.4454,
-        "summary": "Revenue +6% y/y, margins flat, low debt, P/E 28"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 15,
-      "ticker": "DLTR",
-      "name": "Dollar Tree",
-      "sector": "Consumer Staples",
-      "price": 147.02,
-      "final_score": 79.4516,
-      "price_score": 87.7866,
-      "news_score": 58.2926,
-      "history_score": 47.0603,
-      "insider_score": 50.0,
-      "quality_score": 34.2,
-      "components": {
-        "trend": 1.0,
-        "momentum": 0.9413,
-        "relative_strength": 0.9804,
-        "volatility": 1.0,
-        "liquidity": 0.4462
-      },
-      "price_reasons": [
-        "Trend: above 50-day, above 200-day, 50-day above 200-day",
-        "Momentum (to last week): 1m +3.1%, 3m +26.7%, 6m +28.6% (beats 94% of stocks)",
-        "3-month return vs QQQ: +43.7%",
-        "Volatility 47%/yr (normal)",
-        "Trades $379M/day"
-      ],
-      "headline_count_3d": 7,
-      "sentiment": 0.3862,
-      "attention_vs_normal": 0.4186,
-      "news_flags": [
-        "guidance raised"
-      ],
-      "top_headlines": [
-        {
-          "title": "Dollar Tree (NASDAQ:DLTR) Lifts Its Profit Outlook as Traffic Grows and Margins Narrow",
-          "source": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTZhYWpYQjJlY3NtelhsaUUtS2kzOEtWcThrTW5iR09rVmJnaDhBcG85MmtHenA4NjF4Um5fWVBoQVp4YW04d0lPNUlZajllV0V1VFNudkFINV9yN0MzdTVXUDhFNkJqQ2F5R2tNWW1FWG1KdkZnanV1YlRfVWRhVXlWbm9NVXJxOHBCcGJ6WGxWYUdOMEZqR1ZPQ3AycTdhSGFDVmxLWFAtSjhleFJUaUdTSkl6TmptSERUSlNZUlN5VG8?oc=5",
-          "date": "2026-12-21 19:18 UTC"
-        },
-        {
-          "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
-          "source": "Zacks Investment Research",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ05ZOTZMZGJTd0VqTVFLcnVMa1dMM2tQVlhDcTdqQkhoUWZMS1prVmJ1eEFnakJ3TDdJM3BaTlNNSl9zbkF5bTFJaVFHdnpzdjl0Q0VoVzNTdUVEamxFNC1YcHBqTFAxdzJ1d3AtNGtTM3gyY2pzblpmVG41TmVYQUczZ18zQTFtalZ3a0ZNWVBFZlNjYm9maV9yQ0JOTEI3MWp1Rl93?oc=5",
-          "date": "2026-12-21 16:53 UTC"
-        },
-        {
-          "title": "Dollar Tree (DLTR)'s True Worth: A Complete Analysis of Its Market Value",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkR5dnlwSHNxT3dnbjRIU2RzNGNId1ItcVlueF9IaXNtREZqOHU2NkI5NHBJM3dBXzBxWDg2Mlc3Qk1md1hXUFhPMlZrRWNPb21yNWh3by1MSVhpUENyanhGVzJzZ2xsSmlmWE91bjRiU2dqTm85VE5Na1JSbURuMC12dG9uRERQaDU2Q3VMV2RucWJOZG0xWmZzR2Vqd1NwTGxBajNDQm4yWEU?oc=5",
-          "date": "2026-12-21 23:24 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 2,
-        "planned_sells": 0,
-        "buy_value": 0,
-        "sell_value": 616018.8846
-      },
-      "events": [],
-      "earnings_date": "2027-03-15",
-      "days_to_earnings": 59,
-      "earnings_within_5d": false,
-      "stop": 139.3143,
-      "stop_pct": -0.0524,
-      "why_now": "News: guidance raised",
-      "fundamentals": {
-        "period_end": "2026-10-31",
-        "filed": "2026-11-24",
-        "rev_yoy": 0.0689,
-        "rev_ttm": 20396100000,
-        "rev_ttm_yoy": 0.0759,
-        "eps_yoy": 0.0333,
-        "eps_ttm": 8.2,
-        "gross_margin": 0.3457,
-        "op_margin": 0.1062,
-        "op_margin_trend": "falling",
-        "debt_to_equity": 0.7013,
-        "fcf_ttm": 2197700000,
-        "fcf_margin": 0.1078,
-        "pe": 17.9293,
-        "ps": 1.3402,
-        "ebitda_ttm": 2814800000,
-        "ev_ebitda": 10.2313,
-        "debt": 2431700000,
-        "mcap": 27333888037,
-        "stale": false,
-        "quality_score": 34.2,
-        "beta": 0.5764,
-        "summary": "Revenue +7% y/y, margins falling, moderate debt, P/E 18"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": [
-        {
-          "event": "momentum_top10",
-          "name": "Momentum in the top 10%",
-          "name_he": "\u05ea\u05e0\u05d5\u05e4\u05d4 \u05d1-10% \u05d4\u05e2\u05dc\u05d9\u05d5\u05e0\u05d9\u05dd",
-          "n": 4099,
-          "beat": 0.4706,
-          "median": -0.0059
-        }
-      ]
-    }
-  ],
-  "cold": [
-    {
-      "rank": 1,
-      "ticker": "ALB",
-      "name": "Albemarle Corporation",
-      "sector": "Materials",
-      "price": 82.91,
-      "final_score": 19.7742,
-      "price_score": 10.0074,
-      "news_score": 50.6229,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 61.9,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.0515,
-        "relative_strength": 0.0607,
-        "volatility": 1.0,
-        "liquidity": 0.1292
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -17.9%, 3m -29.9%, 6m -53.6% (beats 5% of stocks)",
-        "3-month return vs QQQ: -18.8%",
-        "Volatility 40%/yr (normal)",
-        "Trades $187M/day"
-      ],
-      "headline_count_3d": 9,
-      "sentiment": 0.1014,
-      "attention_vs_normal": 1.0267,
-      "news_flags": [
-        "acquisition"
-      ],
-      "top_headlines": [
-        {
-          "title": "Too Late to Buy Albemarle (ALB) After 3.6% Rally?",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2tkSzk1RHpLS2JNVGl5eklZZ1lEMVBMV0JiVm84cFI2VFlDT1ZMRjBnak5mZ1d0SlNrNW90NzlJYzF2WWZVTGRzaTQwOERvbXpMeTBMbjhFYUU4aUozamg5SXJDenBWSU5fYS12ZzdKNzhzLThBSkR4bF9xYV85U29YU2RiLXJ5Z3Vz?oc=5",
-          "date": "2026-12-21 23:01 UTC"
-        },
-        {
-          "title": "JPMorgan Adjusts Albemarle Price Target to $83 From $140",
-          "source": "marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHpkVkNRSWZQX0ZLSmljUlowU1hLUmM4a09Pak95TUEzYkJ1MjUwd3F1OVBkVzdXVXhGZ1ZCRVpDN2VQQUVRdnd3QkpQbzJoMFZjbGRUWnIxQU1QSUhpLTluY2g1dzdJYk44YU5vaXZuUUhOdXQ3SzNDWVkyV1hEVWlFREF3akMxdUl6QVRUT3ZBMHlDMG0yNkt1UFAtb05iNmNBeUR5VGtlLUE?oc=5",
-          "date": "2026-12-22 12:29 UTC"
-        },
-        {
-          "title": "Why Albemarle (NYSE:ALB) Recovered Ground as the Market Bounced Back on Monday",
-          "source": "kalkine.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdmcm9mYUtlTnU0U3hvTklXSjBSNnZMay1zVTg5c0xPTWxmd19jeXRrMEhZdVBOb21pU0ZKdDRGbmR1UjhXYUdCbVUtTmtKV1lzQ2R0eWFTTkg0QmFENlc4aXRLSFRGX3BYcVA1RU40NUoxSU82aDZ4NXMxck1RUzQyTlZzZXBwRmktWWhsWk9xNnAwejFRTTVGd2NMclhPSGp2M1N2MGZjMms?oc=5",
-          "date": "2026-12-22 12:00 UTC"
+          "title": "McKesson Sets Fiscal Q3 2027 Earnings Release for Feb. 3",
+          "source": "StockTitan",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVNyaXRHVWt3T01LNTBHZzVsSmlycWxiNDIteXJtWlkzQktiWUJncGZ0LVJTbC1uOHI4MzBzdHh0Z2lDSmdEV1JwaC1OcXVnUV9mLWc3RURGeXpQUmJFUXBvUnlDZW5rY0dFS1BBbUJWNUdZQklOQUtrY1RnS1Y4dkp2NlZKRlJDYk9ibGtGZGtOdUFDXzBMRHFuM01UZFpQZ0JCeGI5akNqWVZTSnp0TEJ3dExDdngxMVY0SA?oc=5",
+          "date": "2026-12-23 13:00 UTC"
         }
       ],
       "filings_7d": [],
@@ -1718,59 +1636,57 @@
       "insider_7d": {
         "buys": 0,
         "sells": 1,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 108301.59
+        "planned_sells": 1,
+        "buy_value": 0,
+        "sell_value": 1240605.08
       },
       "events": [],
-      "earnings_date": "2027-02-10",
-      "days_to_earnings": 36,
+      "earnings_date": "2027-02-03",
+      "days_to_earnings": 30,
       "earnings_within_5d": false,
-      "stop": 78.3189,
-      "stop_pct": -0.0554,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -54%)",
-        "3-month return -19% vs QQQ",
-        "Insider selling: 1 unplanned sale(s) this week"
-      ],
+      "stop": 1053.1013,
+      "stop_pct": -0.0307,
+      "why_now": "Strong trend: 6-month +33%, 3-month vs QQQ +35%",
       "fundamentals": {
         "period_end": "2026-09-30",
         "filed": "2026-11-04",
-        "rev_yoy": 0.1875,
-        "rev_ttm": 6153172000,
-        "rev_ttm_yoy": 0.244,
-        "eps_ttm": 4.13,
-        "gross_margin": 0.2584,
-        "gross_margin_trend": "rising",
-        "op_margin": 0.1003,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 0.1785,
-        "fcf_ttm": 1444356000,
-        "fcf_margin": 0.2347,
-        "pe": 20.0751,
-        "ps": 1.5901,
-        "ebitda_ttm": 1262944000,
-        "ev_ebitda": 7.7751,
-        "debt": 1881352000,
-        "mcap": 9784197013,
+        "rev_yoy": 0.0757,
+        "rev_ttm": 418790000000,
+        "rev_ttm_yoy": 0.0819,
+        "eps_yoy": 0.1704,
+        "eps_ttm": 38.83,
+        "gross_margin": 0.0367,
+        "gross_margin_trend": "flat",
+        "op_margin": 0.016,
+        "op_margin_trend": "flat",
+        "fcf_ttm": 7107000000,
+        "fcf_margin": 0.017,
+        "pe": 27.9804,
+        "ps": 0.2995,
+        "ebitda_ttm": 7026000000,
+        "ev_ebitda": 18.2353,
+        "debt": 9208000000,
+        "mcap": 125441354048,
         "stale": false,
-        "quality_score": 61.9,
-        "beta": 1.5529,
-        "summary": "Revenue +19% y/y, margins rising, low debt, P/E 20"
+        "quality_score": 31.9,
+        "beta": -0.0298,
+        "summary": "Revenue +8% y/y, margins flat, high debt, P/E 28"
       },
       "insider_30d": [],
       "insider_badges": "",
       "history_events": []
-    },
+    }
+  ],
+  "cold": [
     {
-      "rank": 2,
+      "rank": 1,
       "ticker": "FIS",
       "name": "Fidelity National Information Services",
       "sector": "Financials",
-      "price": 24.55,
-      "final_score": 19.8023,
-      "price_score": 10.2534,
-      "news_score": 49.776,
+      "price": 24.6,
+      "final_score": 19.99,
+      "price_score": 10.183,
+      "news_score": 51.665,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 60.4,
@@ -1779,37 +1695,37 @@
         "momentum": 0.0424,
         "relative_strength": 0.0528,
         "volatility": 0.5871,
-        "liquidity": 0.2779
+        "liquidity": 0.274
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -20.4%, 3m -36.2%, 6m -39.8% (beats 4% of stocks)",
-        "3-month return vs QQQ: -20.2%",
+        "3-month return vs QQQ: -21.0%",
         "Volatility 63%/yr (unusually high/low)",
-        "Trades $268M/day"
+        "Trades $264M/day"
       ],
-      "headline_count_3d": 5,
-      "sentiment": -0.0086,
-      "attention_vs_normal": 0.8683,
+      "headline_count_3d": 4,
+      "sentiment": 0.0795,
+      "attention_vs_normal": 0.6977,
       "news_flags": [],
       "top_headlines": [
         {
-          "title": "Fidelity National Information Services (FIS), What Is Driving Fresh Attention Now?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeG1CSFNiWFowbnIyc2hyZGY5c2lhdmxhNktvUEdUeURVa0dpMlR5Tnl2NlRNcnJmTDloQlVPZy13bUdTRnBnX3lxWkMwbnVKX1F0a1JOaU01NkFvdFJKWDdpaWl6WVNTWmxUeDdjNjAtOW5ieTEtMEx1dExiYmRoa3l4eUY5UldqcGktSDE2RmVDUC10M05nd0lLVkg4clJiQ05rS0dFbC1zdkdpNFV5VXRjMU0zbDU5RVB6bHpjQklYTWVOYmhuNVJIRGw5LTN6MTVRM0xsOXJkVE50RExxNE9ITnoyVW00bmpVTnlMTUh1Vm5vMUFzQ0c3elDSAYICQVVfeXFMTXg3T2JraTRBVTB6RHM3eWZUMGMwQ19mMEpBMXIwamw0YWMzZC1hejZxYUJtU1YxZ0JwMjRLS0VZRTRaSXdLcGg1ZHpJejF1UXp0YkNwT2ZKczhMbDBaVEpsNG5YVFlpcXFQTVctWnpQTTV6SV9aZFFfU2Qzb3RLTXJHak90TUpmVkNJaFprSjhwVmswekFjX2E5TDBkLUQ1TW5RSVJVY0pONXBBTDc2amdxQjR0eFRhZGlma2JqNFlOU2lURVR2Yk1MeExSOXlxVEpNb2ZKRmJaRG1BTDlYVDBEM3ZzNVZJMWctN3o1NkxHSEI1VHpXaU5VZDBGRGpxQm9B?oc=5",
-          "date": "2026-12-22 21:10 UTC"
+          "title": "3 Things That Stood Out in Fidelity National Information Services' Earnings Report",
+          "source": "Motley Fool",
+          "link": "https://www.fool.com/earnings/takeaways/2026/12/23/3-things-that-stood-out-in-fidelity-national-information-services-earnings-report/",
+          "date": "2026-12-23 19:20 UTC"
         },
         {
-          "title": "FIS: Fidelity National Information Services Inc. filed SEC Form...",
-          "source": "Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY2hiZTh5dGYwWk5fM3gtdXM0R0s4a25qSWVReDM1M1JzbTZEZ3dyTmFick82UEZVc0FlZXpXY0VTRzJ4dFpZWmlPRG9pMFg3eHZqQWxNWWdVRjd4VW0xdEpKRWZVVEVJeWowSkIwaTExM3dnV245UzFvdk4ydUZ5eFVhNmFWM1lCbTJ5UFY1azFDd0dvcHpNR3l0bDhCS1k0Njc5VS1Ub2w4R2c3WktvTGFkOHU0UQ?oc=5",
-          "date": "2026-12-21 21:29 UTC"
+          "title": "Jim Cramer Would Sell Fidelity National Information Services on One Condition",
+          "source": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sell-fidelity-national-151402559.html",
+          "date": "2026-12-23 15:14 UTC"
         },
         {
-          "title": "Fidelity National Information Services appoints Peter Walker CFO",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaEJ2VzY2RlEyd3ZQN3VfS3M3RERwTzhfbEFzNFV3TTJlcVo0Y3dERVRiOGlhSWVVRExLbFZNYm9kcDJSQU82MTJsN2hHV24yS1plcUFSM3h4ZjhvZk1qVldIM1FSV2ZBR25XYm51LVlPTWc1Ym9LUW95RlBrX1pNRjM3b2RRbXZKOGM4cjFzLTBfbXprM05WS1gxc3ZkdlVVbENfRnd6N2xSR2JnQ2xvbGU2bWVLZUV1YURUOWtVLUxSV3dI?oc=5",
-          "date": "2026-12-21 21:24 UTC"
+          "title": "Fidelity National Information Services Names Peter Walker Chief Financial Officer",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWFMyZGhpa0twMEpkT2lEWmtUa3R5NFF1bXljNlRLSmVrcncxU3NOVExIWTdFbXl4RTlmZ0plb1NjYnBOVk1xR3VnTXZwc3k0SmhjNlk2YktEZ3V0aUJ1Ry01dTlhaWp4OGVoSzk2WEhTOGxRQmJjMG82b3NfWVNaWTY0Z3VXX0JPZ19oeDhNWmszVXVVS0Y3czgzY3ZMVHgxbkJzTWM5aWlvTkNPdXZ0eTZaRmw3ZEpVcmZvNXByejZUX1AtVzZqUUd2d2FGbWdhMTBhSVVQM3hWak9vcm00ek5lTnJ6a3FGX21TUE5GSjRLS3JobHdEdg?oc=5",
+          "date": "2026-12-23 00:40 UTC"
         }
       ],
       "filings_7d": [
@@ -1830,13 +1746,13 @@
       },
       "events": [],
       "earnings_date": "2027-02-23",
-      "days_to_earnings": 45,
+      "days_to_earnings": 44,
       "earnings_within_5d": false,
-      "stop": 23.1904,
-      "stop_pct": -0.0554,
+      "stop": 23.2554,
+      "stop_pct": -0.0547,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -40%)",
-        "3-month return -20% vs QQQ"
+        "3-month return -21% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -1853,16 +1769,116 @@
         "debt_to_equity": 1.0393,
         "fcf_ttm": 4174000000,
         "fcf_margin": 0.3226,
-        "pe": 3.6697,
-        "ps": 0.9781,
+        "pe": 3.6771,
+        "ps": 0.9801,
         "ebitda_ttm": 4555000000,
-        "ev_ebitda": 6.3183,
+        "ev_ebitda": 6.3239,
         "debt": 16865000000,
-        "mcap": 12654794097,
+        "mcap": 12680568199,
         "stale": false,
         "quality_score": 60.4,
-        "beta": 0.8767,
+        "beta": 0.8796,
         "summary": "Revenue +27% y/y, margins rising, moderate debt, P/E 4"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 2,
+      "ticker": "ALB",
+      "name": "Albemarle Corporation",
+      "sector": "Materials",
+      "price": 82.54,
+      "final_score": 20.1499,
+      "price_score": 9.9253,
+      "news_score": 54.0501,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 61.9,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.0515,
+        "relative_strength": 0.0568,
+        "volatility": 1.0,
+        "liquidity": 0.1292
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -17.9%, 3m -29.9%, 6m -53.6% (beats 5% of stocks)",
+        "3-month return vs QQQ: -20.1%",
+        "Volatility 40%/yr (normal)",
+        "Trades $187M/day"
+      ],
+      "headline_count_3d": 10,
+      "sentiment": 0.1184,
+      "attention_vs_normal": 1.1401,
+      "news_flags": [
+        "acquisition"
+      ],
+      "top_headlines": [
+        {
+          "title": "Too Late to Buy Albemarle (ALB) After 3.6% Rally?",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2tkSzk1RHpLS2JNVGl5eklZZ1lEMVBMV0JiVm84cFI2VFlDT1ZMRjBnak5mZ1d0SlNrNW90NzlJYzF2WWZVTGRzaTQwOERvbXpMeTBMbjhFYUU4aUozamg5SXJDenBWSU5fYS12ZzdKNzhzLThBSkR4bF9xYV85U29YU2RiLXJ5Z3Vz?oc=5",
+          "date": "2026-12-21 23:01 UTC"
+        },
+        {
+          "title": "Albemarle (ALB) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/albemarle-alb-sees-more-significant-220003530.html",
+          "date": "2026-12-22 22:00 UTC"
+        },
+        {
+          "title": "JPMorgan Adjusts Albemarle Price Target to $83 From $140",
+          "source": "marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHpkVkNRSWZQX0ZLSmljUlowU1hLUmM4a09Pak95TUEzYkJ1MjUwd3F1OVBkVzdXVXhGZ1ZCRVpDN2VQQUVRdnd3QkpQbzJoMFZjbGRUWnIxQU1QSUhpLTluY2g1dzdJYk44YU5vaXZuUUhOdXQ3SzNDWVkyV1hEVWlFREF3akMxdUl6QVRUT3ZBMHlDMG0yNkt1UFAtb05iNmNBeUR5VGtlLUE?oc=5",
+          "date": "2026-12-22 12:29 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-02-10",
+      "days_to_earnings": 35,
+      "earnings_within_5d": false,
+      "stop": 77.9832,
+      "stop_pct": -0.0552,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -54%)",
+        "3-month return -20% vs QQQ"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-04",
+        "rev_yoy": 0.1875,
+        "rev_ttm": 6153172000,
+        "rev_ttm_yoy": 0.244,
+        "eps_ttm": 4.13,
+        "gross_margin": 0.2584,
+        "gross_margin_trend": "rising",
+        "op_margin": 0.1003,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 0.1785,
+        "fcf_ttm": 1444356000,
+        "fcf_margin": 0.2347,
+        "pe": 19.9855,
+        "ps": 1.583,
+        "ebitda_ttm": 1262944000,
+        "ev_ebitda": 7.7406,
+        "debt": 1881352000,
+        "mcap": 9740533045,
+        "stale": false,
+        "quality_score": 61.9,
+        "beta": 1.5533,
+        "summary": "Revenue +19% y/y, margins rising, low debt, P/E 20"
       },
       "insider_30d": [],
       "insider_badges": "",
@@ -1873,30 +1889,30 @@
       "ticker": "APTV",
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
-      "price": 36.81,
-      "final_score": 21.2969,
-      "price_score": 12.2004,
-      "news_score": 58.6173,
+      "price": 37.31,
+      "final_score": 21.4089,
+      "price_score": 12.2825,
+      "news_score": 58.9992,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 28.0,
       "components": {
         "trend": 0.0,
         "momentum": 0.1279,
-        "relative_strength": 0.1037,
+        "relative_strength": 0.1076,
         "volatility": 1.0,
         "liquidity": 0.0685
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -11.8%, 3m -21.2%, 6m -48.0% (beats 13% of stocks)",
-        "3-month return vs QQQ: -9.9%",
+        "3-month return vs QQQ: -9.8%",
         "Volatility 39%/yr (normal)",
-        "Trades $148M/day"
+        "Trades $145M/day"
       ],
-      "headline_count_3d": 9,
-      "sentiment": 0.2067,
-      "attention_vs_normal": 1.39,
+      "headline_count_3d": 12,
+      "sentiment": 0.1634,
+      "attention_vs_normal": 1.8358,
       "news_flags": [
         "acquisition"
       ],
@@ -1908,16 +1924,16 @@
           "date": "2026-12-21 23:31 UTC"
         },
         {
-          "title": "Indie Semiconductor to Showcase Aptiv's Gen 8 Radar Family at CES 2027",
-          "source": "marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEFldVRZajJnM2V3U0FzNGxtMHd6Nmk4dUhxQVM5LVByaVo5eTNIN0c3ZWRUVXJxcExrZEs1b3VCaks1cElaNkNsVDN5UzdJQjRicmJKUm04SjktQU1IeFV4RDJ5a1UzOG5sbEQ2ZHAySXJxbFdGSXUyMm5YWU1PbGJpYmo5TEM2VGJ3Q3B2MEVqWWxtbVJ4TGpPNDlodVVyajBLX01UaFRhSW4tbU1zTkVJdFh6a25uTXVOV200ZDg?oc=5",
-          "date": "2026-12-22 14:50 UTC"
+          "title": "Key facts: Aptiv expands NVIDIA tie; indie powers Gen 8 radar; Gen 8 and PULSE win awards",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdDF1Qy00VHN6c0RzNEFGZFRybE5PTXl0WFlhZjR3VnpvU0xhdlczVXM4bG1fMFh3V1A5RWFGLVBhekdTTjlNbnRRNHY5Z3BoNWg0emc4SFVGNjU2d3FWSUIzdVI1V2FrVjBzRVhNZ2tTd2oxYUlwX3A1QVVWeHJaVFExcGZlbGJiOEVZcVVwa2pkOG9QY3RUdEdRb3ZlQ2lSR0xNbWhIRGNEYlBINU9ZOERfNWl0R0wwVUxTSDMxSXZrYzY5czRKTmhpTlpaM29XTjRXdWpPR0QtcnJfRGdYaWZB?oc=5",
+          "date": "2026-12-23 08:00 UTC"
         },
         {
-          "title": "indie Silicon Powers Aptiv's Gen 8 ADAS Radar, Bringing Next-Generation 4D Radar to Global Automakers at Scale",
-          "source": "Yahoo Finance",
-          "link": "https://finance.yahoo.com/technology/articles/indie-silicon-powers-aptivs-gen-140000891.html?.tsrc=rss",
-          "date": "2026-12-22 14:00 UTC"
+          "title": "Aptiv PLC stock underperforms Tuesday when compared to competitors",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0lIRlRqOWpDdUY0MVN0WVB3TlhTM3Bham45Mms3YjJfWjRiTXpJQnMwV2lYeS1iVjVWX2dyYWZxeXFtTHpncVJ5MFFrNXhJcmR2TUpvWGxscEJoR2JCWEFRMmMwZUVNaGU0X2RwZF9SUXVBN1ZxckJaWWo0U1YtV2x3dmRFNHVfYkxQTWNncFRQT2o1YUtQa0VKSEJTRkV3ZVA3Wml5M3FYTmNTZU04M09JN3phMjlWT3VrUEJWUm9ma2ho?oc=5",
+          "date": "2026-12-22 22:16 UTC"
         }
       ],
       "filings_7d": [],
@@ -1931,10 +1947,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-01",
-      "days_to_earnings": 29,
+      "days_to_earnings": 28,
       "earnings_within_5d": false,
-      "stop": 34.7973,
-      "stop_pct": -0.0547,
+      "stop": 35.3204,
+      "stop_pct": -0.0533,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -48%)",
         "3-month return -10% vs QQQ"
@@ -1951,15 +1967,15 @@
         "debt_to_equity": 0.8708,
         "fcf_ttm": 1087000000,
         "fcf_margin": 0.065,
-        "pe": 10.1405,
-        "ps": 0.4459,
+        "pe": 10.2782,
+        "ps": 0.4519,
         "ebitda_ttm": 2562000000,
-        "ev_ebitda": 5.6341,
+        "ev_ebitda": 5.6736,
         "debt": 7653000000,
-        "mcap": 7451451302,
+        "mcap": 7552666339,
         "stale": false,
         "quality_score": 28.0,
-        "beta": 0.8485,
+        "beta": 0.8521,
         "summary": "Revenue +2% y/y, margins rising, moderate debt, P/E 10"
       },
       "insider_30d": [],
@@ -1968,13 +1984,110 @@
     },
     {
       "rank": 4,
+      "ticker": "NVR",
+      "name": "NVR, Inc.",
+      "sector": "Consumer Discretionary",
+      "price": 4828.5898,
+      "final_score": 21.4297,
+      "price_score": 14.3215,
+      "news_score": 45.3166,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 33.9,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.135,
+        "relative_strength": 0.0783,
+        "volatility": 1.0,
+        "liquidity": 0.2035
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -15.5%, 3m -20.1%, 6m -23.2% (beats 14% of stocks)",
+        "3-month return vs QQQ: -15.5%",
+        "Volatility 37%/yr (normal)",
+        "Trades $223M/day"
+      ],
+      "headline_count_3d": 3,
+      "sentiment": -0.0911,
+      "attention_vs_normal": 1.7143,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "NVR (NYSE:NVR) Sets New 1-Year Low - Here's What Happened",
+          "source": "MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVdpTml2RGNBa2lTcnhDbGN5RXQ1ZmR4QkFUX0p0ZUZaMGtRWGNuUGc3ZWF6aEtBUmowV1dKZkZTa1g2T0pHcG5wWnljWnhPT01aVHhCM2VkaVZvSlg0cWduRjkzV1JRQUlSeEViLThtb3VrYXRBUTBUS1J4YldaWmJsQjdxb0htYVFnbGFlLWNFM2ljLWZSbG5teVZGZjRwUDhubUFwV0paMlRXdTd4RFVn?oc=5",
+          "date": "2026-12-23 16:16 UTC"
+        },
+        {
+          "title": "NVR, Inc. Market Cap \u2013 NYSE:NVR",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02Qm1fcC0wdmN6bkgzRTZJbHZGSUZrOTVjMVI0U2ZnR2dob0dfeGFMX0JyaVhBZ0ZiZjRXRElvNjBBTFVTY2lDV3hNd2NTRU5ObTZXLUZleTRBWXBQcE83YkJaUzMyck5iVVJSZHlvQ3J0M3pIVFE?oc=5",
+          "date": "2026-12-22 18:29 UTC"
+        },
+        {
+          "title": "Bear of the Day: NVR (NVR)",
+          "source": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVml4MUI2T2tzckVYYkV4bTNVSWtSNGRKOHk0NnhybnQ3OUIzRjNHWmVMT2JOSk55RkVkWEdNc0RIcExwcjNWTnB5RmlUbERZVXY3NHdzSTd6TGVIZjZrQW1mNFhGM3BSWFR0bkVwQUtCcVBJNWJpQzVRTjQ1WlA0MlpkVEVwU3Z5ODVSblMtTmRkbjYzM3E3WnA2bWl3RVdq?oc=5",
+          "date": "2026-12-22 11:56 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 0.0
+      },
+      "events": [
+        "new 52-week low"
+      ],
+      "earnings_date": "2027-01-27",
+      "days_to_earnings": 25,
+      "earnings_within_5d": false,
+      "stop": 4560.1508,
+      "stop_pct": -0.0556,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -23%)",
+        "3-month return -15% vs QQQ",
+        "Negative news tone (sentiment -0.09 over 3 headlines)",
+        "New 52-week low"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-04",
+        "rev_yoy": -0.0794,
+        "rev_ttm": 9322457000,
+        "rev_ttm_yoy": -0.1085,
+        "eps_yoy": -0.2037,
+        "eps_ttm": 362.39,
+        "debt_to_equity": 0.1747,
+        "fcf_ttm": 818245000,
+        "fcf_margin": 0.0878,
+        "pe": 13.3243,
+        "ps": 1.3704,
+        "debt": 600115000,
+        "mcap": 12775425066,
+        "stale": false,
+        "quality_score": 33.9,
+        "beta": 0.3469,
+        "summary": "Revenue -8% y/y, margins flat, low debt, P/E 13"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 5,
       "ticker": "MTB",
       "name": "M&T Bank",
       "sector": "Financials",
-      "price": 189.2,
-      "final_score": 21.686,
-      "price_score": 13.3063,
-      "news_score": 48.0558,
+      "price": 190.53,
+      "final_score": 22.4414,
+      "price_score": 13.2829,
+      "news_score": 54.097,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 53.5,
@@ -1982,40 +2095,38 @@
         "trend": 0.0,
         "momentum": 0.1644,
         "relative_strength": 0.1585,
-        "volatility": 0.2544,
-        "liquidity": 0.2016
+        "volatility": 0.2642,
+        "liquidity": 0.1977
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -16.0%, 3m -17.8%, 6m -18.1% (beats 16% of stocks)",
-        "3-month return vs QQQ: -3.9%",
+        "3-month return vs QQQ: -4.4%",
         "Volatility 19%/yr (unusually high/low)",
-        "Trades $223M/day"
+        "Trades $218M/day"
       ],
-      "headline_count_3d": 8,
-      "sentiment": 0.0993,
-      "attention_vs_normal": 1.0256,
-      "news_flags": [
-        "downgrade"
-      ],
+      "headline_count_3d": 6,
+      "sentiment": 0.178,
+      "attention_vs_normal": 0.7674,
+      "news_flags": [],
       "top_headlines": [
         {
-          "title": "M&T Bank (NYSE:MTB) Downgraded by Wall Street Zen to Sell",
-          "source": "MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNamR1Z08xVVNiUV95aXRiX21QTHVFNkJLNHdKRTZ0TFJaZHNMajk0WC10R1ZKYmtRaFJsSG52SnppLTQ2cm1OWFhyY2hreVJ4NmRURTNJbUY3a2s1VjYxZXRHSXdxUmxhWlNQbDNmQm5QOUxMWU1QNVpLODhZRU92Yi1OT3hROGpST2RyeFhHRUJFOEZjQVRuQnI3bERfRnAtOGRNam9GZFEwUDVsQ3N5N0J5SFprV0E?oc=5",
-          "date": "2026-12-20 06:23 UTC"
+          "title": "M&T Bank (MTB) Share Price Today, Live Chart and News",
+          "source": "TechGraph",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90ZjhGbThjRGxrNmdlN0REUE1vWk91aDF0dlZEMUdxVGlLSGdMblpybHJqUjZvTFdvOVNnNDhBTGowLUQxOEpPTDFmdFloaVMxMWt2Yktqbw?oc=5",
+          "date": "2026-12-23 18:46 UTC"
+        },
+        {
+          "title": "M&T Bank Corporation Market Cap \u2013 BMV:MTB",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zeDY5MG1zbzFGZThmNVNiZVlMdnFGQjBrVmZsWHlwd2xzX1l3ZGNIZmZab0duUWdaU3NobFNwWU5TdGZVOVExODdORHg0R0JQejEzMUZvc09uWGd1cnR2VV96eUV4VkdjWS1Rb3kyVGhMdEll?oc=5",
+          "date": "2026-12-22 20:15 UTC"
         },
         {
           "title": "M&T Bank Q4 2026 Earnings Date and Estimates",
           "source": "MarketBeat",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ySEVOX2paOW9OTHctamZCZE4xcVppYXU3dkhCUGJyV2xPVFdxUHVQUHVkX3FXN1hndEduWUlvbkxkMkZvNHp3clljVU5YaWFXbjYyb2dhU29pU1NneGpQS0s5V2Q3UzNTUG10R0g3RjFRMlZTUzl4VWhIMA?oc=5",
           "date": "2026-12-22 07:09 UTC"
-        },
-        {
-          "title": "M&T Bank (NYSE:MTB) Stock Price Target Cut by Truist Financial",
-          "source": "MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOTRQQUo5YmJoa3ZmUWY4ZEhmVGtpUFBmaWZMUEJ0VENWcUVoMTBJdm1EeE16dGktY3FoeXN1X3AtU0RJMDhsek1VRWxCbXNhUlBXR3VpRFd5aFBlcWZGT0tnaG9Wb1JDVm9EM21WRkJsYnVETnJpWkZYeENhcEYtVUtWekpKd2RBQ3N2NGpkemp3UjFZVnZvcURKbldsR3R3aDMxNTh0SVBQWWZUOG5EUXl2NDNBaHRZVFk3V0pR?oc=5",
-          "date": "2026-12-21 18:05 UTC"
         }
       ],
       "filings_7d": [],
@@ -2029,14 +2140,13 @@
       },
       "events": [],
       "earnings_date": "2027-01-19",
-      "days_to_earnings": 20,
+      "days_to_earnings": 19,
       "earnings_within_5d": false,
-      "stop": 182.5463,
-      "stop_pct": -0.0352,
+      "stop": 183.9107,
+      "stop_pct": -0.0347,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -18%)",
-        "3-month return -4% vs QQQ",
-        "News flags: downgrade"
+        "3-month return -4% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2049,13 +2159,13 @@
         "debt_to_equity": 0.4847,
         "fcf_ttm": 4057000000,
         "fcf_margin": 2.3615,
-        "pe": 9.8799,
-        "ps": 15.7962,
+        "pe": 9.9493,
+        "ps": 15.9072,
         "debt": 13648000000,
-        "mcap": 27137794286,
+        "mcap": 27328562344,
         "stale": false,
         "quality_score": 53.5,
-        "beta": 0.7769,
+        "beta": 0.7773,
         "summary": "Revenue +4% y/y, margins flat, low debt, P/E 10"
       },
       "insider_30d": [],
@@ -2063,221 +2173,53 @@
       "history_events": []
     },
     {
-      "rank": 5,
-      "ticker": "NVR",
-      "name": "NVR, Inc.",
-      "sector": "Consumer Discretionary",
-      "price": 4804.8799,
-      "final_score": 22.115,
-      "price_score": 14.433,
-      "news_score": 50.0,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 33.9,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.135,
-        "relative_strength": 0.0802,
-        "volatility": 1.0,
-        "liquidity": 0.2074
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -15.5%, 3m -20.1%, 6m -23.2% (beats 14% of stocks)",
-        "3-month return vs QQQ: -14.9%",
-        "Volatility 37%/yr (normal)",
-        "Trades $226M/day"
-      ],
-      "headline_count_3d": 2,
-      "sentiment": 0.0,
-      "attention_vs_normal": 1.2,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "NVR, Inc. Market Cap \u2013 NYSE:NVR",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02Qm1fcC0wdmN6bkgzRTZJbHZGSUZrOTVjMVI0U2ZnR2dob0dfeGFMX0JyaVhBZ0ZiZjRXRElvNjBBTFVTY2lDV3hNd2NTRU5ObTZXLUZleTRBWXBQcE83YkJaUzMyck5iVVJSZHlvQ3J0M3pIVFE?oc=5",
-          "date": "2026-12-22 18:29 UTC"
-        },
-        {
-          "title": "Bear of the Day: NVR (NVR)",
-          "source": "Zacks Investment Research",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BVEJCUXJjckNBZ0ZHRmtfNWcyU2VLa0JkaGU4dDFnZ1lGcTgzT3VIc0RuTzlTWFdWVkduV1c5TW9pQlB2aVI1TEdDQlg1Wnh1akhudHRiMHBKRUp1dXpTbmdWTUl6cGliTHpKdWlxRTlXZw?oc=5",
-          "date": "2026-12-21 09:31 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-01-27",
-      "days_to_earnings": 26,
-      "earnings_within_5d": false,
-      "stop": 4537.2905,
-      "stop_pct": -0.0557,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -23%)",
-        "3-month return -15% vs QQQ"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-11-04",
-        "rev_yoy": -0.0794,
-        "rev_ttm": 9322457000,
-        "rev_ttm_yoy": -0.1085,
-        "eps_yoy": -0.2037,
-        "eps_ttm": 362.39,
-        "debt_to_equity": 0.1747,
-        "fcf_ttm": 818245000,
-        "fcf_margin": 0.0878,
-        "pe": 13.2589,
-        "ps": 1.3637,
-        "debt": 600115000,
-        "mcap": 12712693535,
-        "stale": false,
-        "quality_score": 33.9,
-        "beta": 0.3475,
-        "summary": "Revenue -8% y/y, margins flat, low debt, P/E 13"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
       "rank": 6,
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities",
-      "sector": "Real Estate",
-      "price": 38.85,
-      "final_score": 22.3332,
-      "price_score": 15.3569,
-      "news_score": 43.402,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 44.0,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.1774,
-        "relative_strength": 0.0763,
-        "volatility": 1.0,
-        "liquidity": 0.1898
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -10.2%, 3m -25.4%, 6m -21.8% (beats 18% of stocks)",
-        "3-month return vs QQQ: -15.9%",
-        "Volatility 43%/yr (normal)",
-        "Trades $218M/day"
-      ],
-      "headline_count_3d": 1,
-      "sentiment": -0.2732,
-      "attention_vs_normal": 0.1835,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Alexandria Real Estate Equities (NYSE:ARE) Stock Price Target Cut by Royal Bank Of Canada",
-          "source": "MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaTIxN3liLU0yQVQ5b3VXdVBEdUpSa1dtYm12TkgtTnQ5aVVJbjYwSVR3b1dYNW83eFJ3VjhpMXh2bldBV1lMSThYemRjZ2ZtTWtOWjhTVW9rR1ZYZkktODJMU2MteDRESWZkZURNQ01WckR0cko0a3ZFNVlzMmhDN1VPUmpLcHhpUGRGNk4wSFdzQlJnQXdNeXBUblhUR0llLWNTUXcyWV84djVhT1ZMb0NxLTVZajJ3czUxTll3SVJSV1RwcV83UkNkTS1kTHlpTnZPcndkUWFSUUJTVDVGWVFMOA?oc=5",
-          "date": "2026-12-21 14:57 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 3,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 2101933.9
-      },
-      "events": [],
-      "earnings_date": "2027-01-25",
-      "days_to_earnings": 24,
-      "earnings_within_5d": false,
-      "stop": 36.5022,
-      "stop_pct": -0.0604,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -22%)",
-        "3-month return -16% vs QQQ",
-        "Negative news tone (sentiment -0.27 over 1 headlines)",
-        "Insider selling: 3 unplanned sale(s) this week"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-10-26",
-        "rev_yoy": -0.1074,
-        "rev_ttm": 2759402000,
-        "rev_ttm_yoy": -0.0986,
-        "eps_ttm": -8.42,
-        "debt_to_equity": 0.871,
-        "fcf_ttm": 1187788000,
-        "fcf_margin": 0.4305,
-        "ps": 2.452,
-        "debt": 12896996000,
-        "mcap": 6766140793,
-        "stale": false,
-        "quality_score": 44.0,
-        "beta": 0.67,
-        "summary": "Revenue -11% y/y, margins flat, moderate debt, P/E nan"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 7,
       "ticker": "BG",
       "name": "Bunge Global",
       "sector": "Consumer Staples",
-      "price": 87.86,
-      "final_score": 22.661,
-      "price_score": 11.7065,
-      "news_score": 53.8685,
+      "price": 87.41,
+      "final_score": 22.6111,
+      "price_score": 11.6244,
+      "news_score": 53.9714,
       "history_score": 50.0,
       "insider_score": 85.0,
       "quality_score": 55.2,
       "components": {
         "trend": 0.0,
         "momentum": 0.1207,
-        "relative_strength": 0.0959,
+        "relative_strength": 0.092,
         "volatility": 1.0,
         "liquidity": 0.0626
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -14.5%, 3m -25.8%, 6m -26.8% (beats 12% of stocks)",
-        "3-month return vs QQQ: -12.2%",
+        "3-month return vs QQQ: -13.7%",
         "Volatility 34%/yr (normal)",
         "Trades $143M/day"
       ],
-      "headline_count_3d": 3,
-      "sentiment": -0.0754,
-      "attention_vs_normal": 0.4444,
+      "headline_count_3d": 6,
+      "sentiment": -0.0377,
+      "attention_vs_normal": 0.9091,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "\"Bunge Reports,\" and Three Directors Report Back",
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUdXU3VveVAwNl9XakNZczFkMFZJTkRzZUx1TFI5dDNTTEgxeG9LbFliMTkzcDdxVkFxM2QyTXN1UElmbm5ZenRaTzJqcDY1Q3BGdDd5d0ZvQlNyQUhHUjBhU253ZXZkRFFYai1TRjUxTml2VW1BRTNGbnF1WWNIR3ZXR1FPdDdQdGFQU1BhTDNPUjJHUFRTTVBZTGJXU3ZPMXhjNnA4SklvSVJO?oc=5",
+          "date": "2026-12-22 23:45 UTC"
+        },
+        {
+          "title": "Big Gold Inc. (BG) Plans Private Placement of Up to $500K",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG1ob0hiLWJaRmt1SnU1OHFRZzBLTDZzRWE4MjJBNDMyRmNRWHl4OXhoclJha2MtZGNsSWpQUWtKLUphLXRveUh0WWR4TVRYSUxGYzJRMEhYR1gybHhnNktvQWxoNjVMOTYxenVmSVRMeVp6aW1vSFpMNUdKMGhWNUs1amNjajVCaFdBblJPSndBenpmVmxiRzNQY1VFdThocU9mdGllaUxsckFWSFdMU3JBMUpGdw?oc=5",
+          "date": "2026-12-22 23:10 UTC"
+        },
         {
           "title": "Bunge Limited Market Cap \u2013 NYSE:BG",
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qSzlrbHhTOW90VnZ0ZXJDRTBId3hKWHhoRFc0WkJMQkhXa1hEbkxObC00ZHkteFc4SER1d3RkalhINHRNZTRlUk83cTc1N0VZQktYcjJ1N3hMZk5xeWhMRXdJQmFtdHNtUHhlMW0yRm80bVAt?oc=5",
           "date": "2026-12-22 14:21 UTC"
-        },
-        {
-          "title": "Is Bunge Global Stock Underperforming the Nasdaq?",
-          "source": "Barchart",
-          "link": "https://www.barchart.com/story/news/9393262/is-bunge-global-stock-underperforming-the-nasdaq",
-          "date": "2026-12-22 12:57 UTC"
-        },
-        {
-          "title": "Big Gold Inc. (BG) Signs LOI for Newfoundland Gold Property",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1F1ano3ZkxLU2FOWUx2QTJaQ3RvQ3lFMGJVajludkVHNGFIdnpiOUdUR1hrbjNCeFp4bld6a0JoT3JqR2R2dXBYWUM1SkN1anpHbzF4ODg3UHQtVV9TVGUzb18xM2lYcDl1UGFaekVpSlBmaGNDZ3VvZGgzOWhKWFZsZVFuNndxSEJQRTdFdmJOLVlYWXhGeUc3WXhSNDU5bkdIbEt3UWY3VTMxRm9SaXBiYjFVUy0yX0E?oc=5",
-          "date": "2026-12-21 12:30 UTC"
         }
       ],
       "filings_7d": [],
@@ -2291,14 +2233,13 @@
       },
       "events": [],
       "earnings_date": "2027-02-03",
-      "days_to_earnings": 31,
+      "days_to_earnings": 30,
       "earnings_within_5d": false,
-      "stop": 84.5686,
-      "stop_pct": -0.0375,
+      "stop": 84.1025,
+      "stop_pct": -0.0378,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -27%)",
-        "3-month return -12% vs QQQ",
-        "Negative news tone (sentiment -0.08 over 3 headlines)"
+        "3-month return -14% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2313,13 +2254,13 @@
         "debt_to_equity": 0.6305,
         "fcf_ttm": -2656000000,
         "fcf_margin": -0.0284,
-        "pe": 14.7664,
-        "ps": 0.1806,
+        "pe": 14.6908,
+        "ps": 0.1797,
         "debt": 10275000000,
-        "mcap": 16881752980,
+        "mcap": 16795288863,
         "stale": false,
         "quality_score": 55.2,
-        "beta": 0.2144,
+        "beta": 0.2145,
         "summary": "Revenue +7% y/y, margins flat, moderate debt, P/E 15"
       },
       "insider_30d": [
@@ -2370,74 +2311,346 @@
       "history_events": []
     },
     {
-      "rank": 8,
-      "ticker": "FICO",
-      "name": "Fair Isaac",
+      "rank": 7,
+      "ticker": "FSLR",
+      "name": "First Solar",
       "sector": "Information Technology",
-      "price": 626.79,
-      "final_score": 22.7997,
-      "price_score": 13.348,
-      "news_score": 50.1134,
+      "price": 150.71,
+      "final_score": 22.6614,
+      "price_score": 15.3888,
+      "news_score": 43.7264,
       "history_score": 50.0,
       "insider_score": 50.0,
-      "quality_score": 76.9,
+      "quality_score": 51.5,
       "components": {
         "trend": 0.0,
-        "momentum": 0.062,
-        "relative_strength": 0.0509,
-        "volatility": 0.3131,
-        "liquidity": 0.4912
+        "momentum": 0.0489,
+        "relative_strength": 0.0881,
+        "volatility": 0.91,
+        "liquidity": 0.4247
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -15.3%, 3m -38.5%, 6m -48.6% (beats 6% of stocks)",
-        "3-month return vs QQQ: -21.2%",
-        "Volatility 79%/yr (unusually high/low)",
-        "Trades $414M/day"
+        "Momentum (to last week): 1m -19.4%, 3m -27.7%, 6m -47.7% (beats 5% of stocks)",
+        "3-month return vs QQQ: -14.2%",
+        "Volatility 52%/yr (unusually high/low)",
+        "Trades $361M/day"
       ],
-      "headline_count_3d": 14,
-      "sentiment": 0.0896,
-      "attention_vs_normal": 0.9718,
-      "news_flags": [],
+      "headline_count_3d": 7,
+      "sentiment": -0.0534,
+      "attention_vs_normal": 0.7955,
+      "news_flags": [
+        "miss"
+      ],
       "top_headlines": [
         {
-          "title": "Fair Isaac's (NYSE: FICO) US$10 Mortgage Bundle Enters A High-Stakes Debt Reduction Battle",
-          "source": "Foreign Policy Journal",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0xTWElzTEdGVC1WdXQ5Zm9MeUZ2emZpLTY0VEZrRDhYb3lLTFRYdEtyZ2NtMDRiU0JDRVpzRlkzNTFjU0ZpQXkwYVF6TkE0UWlZd1N1UzhaUEpkMWxJMEd3RmRFbVpaOFF1Z1plaWpJR0hERnlYNHJPQmFOelV6QkdrQmdQSnV5ZU56RmFuaDZRNktnWEJTTllvVl9iR0tRSXBYXzlsdEQ5TGxXdjBsZmZfdFFVeDhQRTNseklKcFJuT1FsaE9tdFBVOUJMMG8?oc=5",
-          "date": "2026-12-22 17:33 UTC"
+          "title": "What First Solar (FSLR) Investors Missed Before The Fall",
+          "source": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/first-solar-fslr-investors-missed-061011148.html",
+          "date": "2026-12-23 06:10 UTC"
         },
         {
-          "title": "VIAV,AXGN,ANGX,JBL,ELUT,SBAC,TLSI,PRTA,ZVIA,FICO | Stock Prices | Quote Comparison - Yahoo Finance",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ19KSWhuMmxQd0V0ZXFJRzl1ZjBfX0RFYWNsUjRnS254NllBcU9tR2FiUUp4Vlp3bk9KNTNVQVNVNmFkRHRpSWJLNlkzX0RvS1ZIeW01VDZFaUZ2OE9IcnI5bm9odlE5bUNDandrN01FNHBNSWd1OUFyMjRjNTJiZk1rSzNvNWxCaG4zOXhn?oc=5",
-          "date": "2026-12-22 16:34 UTC"
+          "title": "How Solid Is First Solar's 58% Margin?",
+          "source": "Trefis",
+          "link": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23",
+          "date": "2026-12-23 21:43 UTC"
         },
         {
-          "title": "Ouch! FICO Stock Is Having a Worse Year Than It Had in 2008",
-          "source": "24/7 Wall St.",
-          "link": "https://247wallst.com/investing/2026/12/22/ouch-fico-stock-is-having-a-worse-year-than-it-had-in-2008/",
-          "date": "2026-12-22 14:52 UTC"
+          "title": "First Solar stock price prediction: Path to $146.4 support as downside risk builds",
+          "source": "Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFNDTjFlZTVwOGFCU2JQSlQ5cmdmOGJzSEdVT3FlcWhPNjY4bnFhUTJZbkhlV0VjMWhrUkZxaUxxMGxBcEhCWU1Rb3VDbU9WcWhZdHEwTjM1c0pDaFgtenJkMjBra3h5bWVYWnhqbFhTbE4wWjFGMXJmN2FuRE8tb29xZm81bHNVOTRJ?oc=5",
+          "date": "2026-12-23 17:31 UTC"
         }
       ],
       "filings_7d": [],
       "sec_checked": true,
       "insider_7d": {
         "buys": 0,
-        "sells": 1,
+        "sells": 0,
         "planned_sells": 0,
         "buy_value": 0.0,
-        "sell_value": 2434637.37
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-02-23",
+      "days_to_earnings": 44,
+      "earnings_within_5d": false,
+      "stop": 140.735,
+      "stop_pct": -0.0662,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -48%)",
+        "3-month return -14% vs QQQ",
+        "Negative news tone (sentiment -0.05 over 7 headlines)",
+        "News flags: miss"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-29",
+        "rev_yoy": -0.2282,
+        "rev_ttm": 5014151000,
+        "rev_ttm_yoy": -0.0072,
+        "eps_yoy": 0.25,
+        "eps_ttm": 17.28,
+        "gross_margin": 0.4925,
+        "gross_margin_trend": "rising",
+        "op_margin": 0.3769,
+        "op_margin_trend": "rising",
+        "debt_to_equity": 0.0403,
+        "fcf_ttm": 232790000,
+        "fcf_margin": 0.0464,
+        "pe": 8.7216,
+        "ps": 3.2306,
+        "ebitda_ttm": 2481668000,
+        "ev_ebitda": 6.0687,
+        "debt": 438000000,
+        "mcap": 16198484989,
+        "stale": false,
+        "quality_score": 51.5,
+        "beta": 1.1555,
+        "summary": "Revenue -23% y/y, margins rising, low debt, P/E 9"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 8,
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "sector": "Real Estate",
+      "price": 39.4,
+      "final_score": 22.8308,
+      "price_score": 15.3217,
+      "news_score": 47.5,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 44.0,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.1774,
+        "relative_strength": 0.0763,
+        "volatility": 1.0,
+        "liquidity": 0.1879
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -10.2%, 3m -25.4%, 6m -21.8% (beats 18% of stocks)",
+        "3-month return vs QQQ: -15.7%",
+        "Volatility 43%/yr (normal)",
+        "Trades $216M/day"
+      ],
+      "headline_count_3d": 1,
+      "sentiment": 0.0,
+      "attention_vs_normal": 0.1909,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "(ARE) Strategic Investment Guide (ARE:CA)",
+          "source": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXF6YzJIMmo5VE1HRU8wLUFWWEhvZXVkalM3VFJPRFZRV2Q2RHFDSFNwVk1VeEIxdnNtV1k2dHFrOXVadUtucE9kcHBnOVB3Y0pqTGE4bExxOS1YLTVlMEFmbE5MTjRaTUhQdjZaMGtKMjN4aVlVMXVBNVFEUVFySGMyeTZsRTVPLXlvNmlkckFlUQ?oc=5",
+          "date": "2026-12-23 17:11 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 3,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 2101933.9
+      },
+      "events": [],
+      "earnings_date": "2027-01-25",
+      "days_to_earnings": 23,
+      "earnings_within_5d": false,
+      "stop": 37.0889,
+      "stop_pct": -0.0587,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -22%)",
+        "3-month return -16% vs QQQ",
+        "Insider selling: 3 unplanned sale(s) this week"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-26",
+        "rev_yoy": -0.1074,
+        "rev_ttm": 2759402000,
+        "rev_ttm_yoy": -0.0986,
+        "eps_ttm": -8.42,
+        "debt_to_equity": 0.871,
+        "fcf_ttm": 1187788000,
+        "fcf_margin": 0.4305,
+        "ps": 2.4867,
+        "debt": 12896996000,
+        "mcap": 6861929679,
+        "stale": false,
+        "quality_score": 44.0,
+        "beta": 0.6738,
+        "summary": "Revenue -11% y/y, margins flat, moderate debt, P/E nan"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 9,
+      "ticker": "ADM",
+      "name": "Archer Daniels Midland",
+      "sector": "Consumer Staples",
+      "price": 61.35,
+      "final_score": 23.0279,
+      "price_score": 15.0933,
+      "news_score": 50.0,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 45.5,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.1272,
+        "relative_strength": 0.0646,
+        "volatility": 1.0,
+        "liquidity": 0.2759
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -15.6%, 3m -27.6%, 6m -20.7% (beats 13% of stocks)",
+        "3-month return vs QQQ: -17.8%",
+        "Volatility 26%/yr (normal)",
+        "Trades $265M/day"
+      ],
+      "headline_count_3d": 2,
+      "sentiment": 0.0,
+      "attention_vs_normal": 0.3182,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "Archer-Daniels-Midland Company Market Cap \u2013 BIVA:ADM",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kcWhRdlh5a19TWDVfSWNwQlR6T1lyVGVtY0VTcWp0T1RfYTJZTVEwSUNPaE04bTFGdlJZZjJqaURXWVRMREpzZ3NlX2JLUWlIamtCeDQ3QTFTWFF6VlJ4UUR1bUx6el9PeDlRamt4bFRxZlVsSXc?oc=5",
+          "date": "2026-12-22 13:05 UTC"
+        },
+        {
+          "title": "Archer-daniels-midland Stock Price Forecast. Should You Buy ADM?",
+          "source": "StockInvest.us",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05enpkMUtLTDhFSzZVV0hiTmVZc2ltUHYzcTZtR1NLS3VNZHNPQXM3RWRPX2lPZHdidzZ1ZTNNbThhZFN5MDNR?oc=5",
+          "date": "2026-12-21 08:00 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 0.0
+      },
+      "events": [],
+      "earnings_date": "2027-02-02",
+      "days_to_earnings": 29,
+      "earnings_within_5d": false,
+      "stop": 59.3207,
+      "stop_pct": -0.0331,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -21%)",
+        "3-month return -18% vs QQQ"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-03",
+        "rev_yoy": 0.0964,
+        "rev_ttm": 84062000000,
+        "rev_ttm_yoy": 0.0102,
+        "eps_yoy": 6.7273,
+        "eps_ttm": 5.13,
+        "gross_margin": 0.0744,
+        "gross_margin_trend": "rising",
+        "debt_to_equity": 0.3191,
+        "fcf_ttm": 346000000,
+        "fcf_margin": 0.0041,
+        "pe": 11.9591,
+        "ps": 0.3473,
+        "debt": 7612000000,
+        "mcap": 29197641703,
+        "stale": false,
+        "quality_score": 45.5,
+        "beta": 0.4061,
+        "summary": "Revenue +10% y/y, margins rising, low debt, P/E 12"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": []
+    },
+    {
+      "rank": 10,
+      "ticker": "FICO",
+      "name": "Fair Isaac",
+      "sector": "Information Technology",
+      "price": 625.23,
+      "final_score": 23.3902,
+      "price_score": 13.3599,
+      "news_score": 54.6545,
+      "history_score": 50.0,
+      "insider_score": 50.0,
+      "quality_score": 76.9,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.062,
+        "relative_strength": 0.047,
+        "volatility": 0.3033,
+        "liquidity": 0.499
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -15.3%, 3m -38.5%, 6m -48.6% (beats 6% of stocks)",
+        "3-month return vs QQQ: -22.3%",
+        "Volatility 79%/yr (unusually high/low)",
+        "Trades $415M/day"
+      ],
+      "headline_count_3d": 19,
+      "sentiment": 0.1807,
+      "attention_vs_normal": 1.32,
+      "news_flags": [],
+      "top_headlines": [
+        {
+          "title": "Mortgage Scoring Policy Shift Weighed on Fair Isaac Corp. (FICO)",
+          "source": "Insider Monkey",
+          "link": "https://finance.yahoo.com/real-estate/articles/mortgage-scoring-policy-shift-weighed-191443583.html",
+          "date": "2026-12-23 19:14 UTC"
+        },
+        {
+          "title": "Did Fund Exit Concerns Just Shift Fair Isaac (FICO) Stock Narrative?",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWtOLVNPb0w5Q2NSc1FTVjVHNVdNNWVHQ0lHMjl2LXZReGlVcWlaZmc5R1NRMFdOTkhmaFNwZ3QtdWdNT2d0UFNYQ0o0akZPajJYVk5wZHZ4dE4yLXowVzNHY1NuTThVelJsSE9Zd2ZMUFJ3LTdqaXVpUHgxd0hIMmtsdHFaYnFPNVNMd3pjbGFLTTU3a2dMeUh5OGsxRTliUmVZQThXbHd2V0FYT0FJTWQwWXpvUk9EbC0yek5aUy1kYXJzMkHSAcsBQVVfeXFMUGFLWGs4RnBaeEFGcV9FZ3hVVGhUWGxDMnNTMGY1aE5SS0dzMHdRTFlYYmd4N0VJckJ0M2VtQ1RDbGRGeUY0Nnc5M2xoMXBwZDBrN2ROZXdYbkdYclEydXB2dWg4YzV1S25FcEo1b0c2NlBkZUt1TUNIazF2bzlXMk5yRXlLdHNwQ1VXZWhERUo5VGZWeEJjXzRfX3gxd3RIdDRnMEZJMGJMQ0dzazVDZWxteXMtWFJnaENQZGdzeGVrSU1ZdXhjTlQ5cnM?oc=5",
+          "date": "2026-12-23 01:10 UTC"
+        },
+        {
+          "title": "Fair Isaac director David A. Rey sells $2.02M in company stock",
+          "source": "Investing.com Australia",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHBnSDNxRHlZQ3lGMjlVRENKbmxoc2IyTUFrdkpLX3FQaS1GSUhiQWJFMkJOSEFLMzRBX2xQd2Z4cXlxVl9DbTB5WGZjZG9JekMtR1dZdjJxRWx5ZzVSMmVMM2xtTkktSnQ0S2taeEw4ZWh6NXFPR0RxeUFDWmNJR21GanRaRl9OTGsyR0dSS0lkQkpJWEo1VmRyMTlmRjRoNWprV2lXUExveWhMOFc1TnNTTzVlWm52VXpaUg?oc=5",
+          "date": "2026-12-22 23:57 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 2,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 4450800.6492
       },
       "events": [],
       "earnings_date": "2027-01-27",
-      "days_to_earnings": 26,
+      "days_to_earnings": 25,
       "earnings_within_5d": false,
-      "stop": 582.5882,
-      "stop_pct": -0.0705,
+      "stop": 580.9414,
+      "stop_pct": -0.0708,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -49%)",
-        "3-month return -21% vs QQQ",
-        "Insider selling: 1 unplanned sale(s) this week"
+        "3-month return -22% vs QQQ",
+        "Insider selling: 2 unplanned sale(s) this week"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2452,15 +2665,15 @@
         "op_margin_trend": "falling",
         "fcf_ttm": 1069925000,
         "fcf_margin": 0.4221,
-        "pe": 17.2195,
-        "ps": 5.2868,
+        "pe": 17.1766,
+        "ps": 5.2736,
         "ebitda_ttm": 1282412000,
-        "ev_ebitda": 14.3814,
+        "ev_ebitda": 14.3554,
         "debt": 5259104000,
-        "mcap": 13401352018,
+        "mcap": 13367997821,
         "stale": false,
         "quality_score": 76.9,
-        "beta": 0.9137,
+        "beta": 0.9122,
         "summary": "Revenue +27% y/y, margins falling, high debt, P/E 17"
       },
       "insider_30d": [],
@@ -2468,34 +2681,34 @@
       "history_events": []
     },
     {
-      "rank": 9,
+      "rank": 11,
       "ticker": "GL",
       "name": "Globe Life",
       "sector": "Financials",
-      "price": 140.58,
-      "final_score": 23.3044,
-      "price_score": 14.7465,
-      "news_score": 52.6021,
+      "price": 141.79,
+      "final_score": 23.43,
+      "price_score": 14.7054,
+      "news_score": 53.8295,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 51.5,
       "components": {
         "trend": 0.0,
         "momentum": 0.2224,
-        "relative_strength": 0.1213,
+        "relative_strength": 0.1194,
         "volatility": 1.0,
         "liquidity": 0.0254
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -11.7%, 3m -17.8%, 6m -15.8% (beats 22% of stocks)",
-        "3-month return vs QQQ: -7.7%",
+        "3-month return vs QQQ: -8.0%",
         "Volatility 25%/yr (normal)",
-        "Trades $107M/day"
+        "Trades $104M/day"
       ],
-      "headline_count_3d": 4,
-      "sentiment": 0.1735,
-      "attention_vs_normal": 0.48,
+      "headline_count_3d": 2,
+      "sentiment": 0.2553,
+      "attention_vs_normal": 0.2759,
       "news_flags": [],
       "top_headlines": [
         {
@@ -2509,12 +2722,6 @@
           "source": "MarketWatch",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbUtXamFZa1RhYzk1bmEyU2xUOFZsRFcwakRYUUtGMXRQLVFHZ01COEtWNDgxZE1NQ0hsbkZTQUhVQXV1UVVOT1h4Nm1PV3VobDBaVW0tdjVOUi0tejFEY0ExOXBFUGxGeUVudVYyT21aRmJ4T3lZdWREQ0NHMjM1TW5NVGYzQUdGNzlkUzZJaWh6VndMcEtORXNPN1FMMXhrblN5NjNFa2VpcTZ3YlZiVVRLM1BIMmZCODh3QkhjbE9fSVAzbElfZUZkTGRLWVB4X3NLOUJmWUNvUkFO?oc=5",
           "date": "2026-12-21 22:17 UTC"
-        },
-        {
-          "title": "Globe Life Extends Nine-Day Slide to $138.40 as Health Margin Pressure Weighs on Valuation",
-          "source": "JournalArta",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ1VCWnBqNHlISUF5X0R0X1gwVmY1QWFoaGpGZ2otXzFNbzg0M0JlYnlPd2w4RVhsRVgxLTg3VFh2YmdZcGY0VU9iWm56eUdKYlAyRUQ3V25Nem1qVFE0NmVEY2hKakdteUdRaFhMZElHMmEtcVkxNzFUSkRlalY1X1dHMERKVlNfWk52c2lRVHBBVFc3ak1CNmpkV2lBb2lHb3RDbTRJZ3F6bnlENm4zdU5QR1ZaWjRkem96ZFJzbmZmRzdQSEhn?oc=5",
-          "date": "2026-12-20 09:18 UTC"
         }
       ],
       "filings_7d": [
@@ -2535,10 +2742,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-03",
-      "days_to_earnings": 31,
+      "days_to_earnings": 30,
       "earnings_within_5d": false,
-      "stop": 134.5286,
-      "stop_pct": -0.043,
+      "stop": 135.805,
+      "stop_pct": -0.0422,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -16%)",
         "3-month return -8% vs QQQ"
@@ -2556,13 +2763,13 @@
         "debt_to_equity": 0.2462,
         "fcf_ttm": 1334514000,
         "fcf_margin": 0.2127,
-        "pe": 9.3971,
-        "ps": 1.6901,
+        "pe": 9.4779,
+        "ps": 1.7047,
         "debt": 1629559000,
-        "mcap": 10605318225,
+        "mcap": 10696599661,
         "stale": false,
         "quality_score": 51.5,
-        "beta": 0.4786,
+        "beta": 0.4811,
         "summary": "Revenue +5% y/y, margins flat, low debt, P/E 9"
       },
       "insider_30d": [],
@@ -2570,41 +2777,41 @@
       "history_events": []
     },
     {
-      "rank": 10,
+      "rank": 12,
       "ticker": "LYB",
       "name": "LyondellBasell",
       "sector": "Materials",
-      "price": 47.29,
-      "final_score": 23.6322,
-      "price_score": 15.5518,
-      "news_score": 55.4649,
+      "price": 46.8,
+      "final_score": 23.5526,
+      "price_score": 15.3876,
+      "news_score": 55.8292,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 32.7,
       "components": {
         "trend": 0.0,
         "momentum": 0.0744,
-        "relative_strength": 0.0978,
+        "relative_strength": 0.09,
         "volatility": 1.0,
         "liquidity": 0.3542
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -27.1%, 3m -27.6%, 6m -24.2% (beats 7% of stocks)",
-        "3-month return vs QQQ: -11.8%",
+        "3-month return vs QQQ: -13.7%",
         "Volatility 36%/yr (normal)",
-        "Trades $321M/day"
+        "Trades $317M/day"
       ],
       "headline_count_3d": 6,
       "sentiment": 0.2429,
-      "attention_vs_normal": 0.75,
+      "attention_vs_normal": 0.8,
       "news_flags": [],
       "top_headlines": [
         {
           "title": "Morgan Stanley Keeps Their Buy Rating on LyondellBasell (LYB)",
           "source": "The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcjNVY25hZjBob3J6emhTQ3B6eHItVHVQZHcwSHg3V2NsMTJYUExmUy11bXdwbGMtSWFPVFhhMThGdW9UelpjOWt5cDJDSzlVZTlVRjhVVk4xUFF3Q2IxVGNpYXlDdHNpUGNTQWJlTDJLVnpSWlFRMml3M05tMFFTckEya0VLa09sYnlfY0xuUUhrVDQ3c0RWMUJLSnM3MURpNWpOMUpHRHBaRnVQbVZhWkx4Q0pBdnptQnNOczJMYjJvTHdWT3lhYmJ2eUFQckNNNXF5Um9WQ05SMkRSd0E?oc=5",
-          "date": "2026-12-22 18:46 UTC"
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQVhyZ3B4RHlaelhuQ1BYTzdPWWFGS3A3bXhzZjZPeHl3bm56R0l2S0RXZ3NFU3JLMVhnNU5KWm9KVHYxaXg0bmRDNmd3X2d4TWNuWmlRQ1pGVy1Ha0pscEROMTVOb3BSUW52ZXlQODlYVWJwQ1E0T1hjUmFMOEhka0ZQeC1QZW5hV2JDMXVLOERMN3NmejlIVWVPOTZaakhJU0JockdybGlrR1dOekhValJibTRKTmRYM3l5NFNVR3d4aHFyR1ZjT1RkWU02OU14eGd1R01raGFsWHM?oc=5",
+          "date": "2026-12-23 00:03 UTC"
         },
         {
           "title": "LyondellBasell Industries (NYSE:LYB) Stock Price",
@@ -2630,13 +2837,13 @@
       },
       "events": [],
       "earnings_date": "2027-01-29",
-      "days_to_earnings": 28,
+      "days_to_earnings": 27,
       "earnings_within_5d": false,
-      "stop": 44.7695,
-      "stop_pct": -0.0533,
+      "stop": 44.2334,
+      "stop_pct": -0.0548,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -24%)",
-        "3-month return -12% vs QQQ"
+        "3-month return -14% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -2651,15 +2858,15 @@
         "debt_to_equity": 0.513,
         "fcf_ttm": 2414000000,
         "fcf_margin": 0.0755,
-        "pe": 11.9419,
-        "ps": 0.4782,
+        "pe": 11.8182,
+        "ps": 0.4733,
         "ebitda_ttm": 4205000000,
-        "ev_ebitda": 4.2405,
+        "ev_ebitda": 4.2028,
         "debt": 5772000000,
-        "mcap": 15286137932,
+        "mcap": 15127748566,
         "stale": false,
         "quality_score": 32.7,
-        "beta": 0.7069,
+        "beta": 0.7061,
         "summary": "Revenue +10% y/y, margins rising, moderate debt, P/E 12"
       },
       "insider_30d": [],
@@ -2667,322 +2874,21 @@
       "history_events": []
     },
     {
-      "rank": 11,
-      "ticker": "FSLR",
-      "name": "First Solar",
-      "sector": "Information Technology",
-      "price": 152.35,
-      "final_score": 23.7375,
-      "price_score": 15.6529,
-      "news_score": 50.5465,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 51.5,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.0489,
-        "relative_strength": 0.0939,
-        "volatility": 0.91,
-        "liquidity": 0.4325
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -19.4%, 3m -27.7%, 6m -47.7% (beats 5% of stocks)",
-        "3-month return vs QQQ: -12.3%",
-        "Volatility 52%/yr (unusually high/low)",
-        "Trades $367M/day"
-      ],
-      "headline_count_3d": 5,
-      "sentiment": 0.0336,
-      "attention_vs_normal": 0.5422,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "First Solar, Inc. Market Cap \u2013 NASDAQ:FSLR",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05d1J6SWlwMHV0SEZyU1BIOHNrQVp0bDN6TVVzR2NQaVZhMksyNWhMUjVFbWZwTnBWWGNDQmV6bmdNM181MHpLSGd0M2xaSWFyMkhSbDdHdXVaQXVxSXE3Ykp3U3o2ZUhtUFEwdlBMSjVsWGQ2Rjc2STh3?oc=5",
-          "date": "2026-12-22 18:21 UTC"
-        },
-        {
-          "title": "S&P 500 Stock in Focus: First Solar (NASDAQ:FSLR) Puts Power Demand in the Spotlight",
-          "source": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOW5PblJBMm1XcDBEY3lRYUc0ZlM0ZWJic2F3UnRTa1RBczdnOTI2WE9YbERnaFRlQWZaSVdzWUZRanl3Zm1rRGd1NE83ckg0Z2gwRjUzMExsbHkxa2I5OG9ybjJ6QUI0TWktc0FnVGYxS2JnNEhWN245NVJFOXR5UHNoM1FCclpQS3FKWnBFRlpTZWlEQ0E2V0hHSkJzdEU4c0lrLWxfdFNuNzVzUkIwRDRNVFNpRGltclV5QUFn?oc=5",
-          "date": "2026-12-22 06:55 UTC"
-        },
-        {
-          "title": "First Solar Is Down 53% From Its June High. Goldman Sachs Still Sees 61% Upside",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEhfZmlMT3ZicUVydElUdDNqNU83QWEwUlRRY0F1cHREeW5rMEJUX09WV2FQNHVRdVM2a3lGMkhDUGNkUGlRT21PN2xDRWFEQXNJMEozdUxXeDFscFJMcVRrdkdOakdwZnRZNWU2U1k4dFV1M19jWlczVVYtME9NNnA1eXVWMVRoT0wybXB2Q2lMbnVxQjB2UE5aN2QzQzI2V1Fwag?oc=5",
-          "date": "2026-12-21 01:19 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-02-23",
-      "days_to_earnings": 45,
-      "earnings_within_5d": false,
-      "stop": 142.7286,
-      "stop_pct": -0.0632,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -48%)",
-        "3-month return -12% vs QQQ"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-10-29",
-        "rev_yoy": -0.2282,
-        "rev_ttm": 5014151000,
-        "rev_ttm_yoy": -0.0072,
-        "eps_yoy": 0.25,
-        "eps_ttm": 17.28,
-        "gross_margin": 0.4925,
-        "gross_margin_trend": "rising",
-        "op_margin": 0.3769,
-        "op_margin_trend": "rising",
-        "debt_to_equity": 0.0403,
-        "fcf_ttm": 232790000,
-        "fcf_margin": 0.0464,
-        "pe": 8.8166,
-        "ps": 3.2657,
-        "ebitda_ttm": 2481668000,
-        "ev_ebitda": 6.1397,
-        "debt": 438000000,
-        "mcap": 16374754011,
-        "stale": false,
-        "quality_score": 51.5,
-        "beta": 1.1556,
-        "summary": "Revenue -23% y/y, margins rising, low debt, P/E 9"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
-      "rank": 12,
-      "ticker": "ADM",
-      "name": "Archer Daniels Midland",
-      "sector": "Consumer Staples",
-      "price": 61.63,
-      "final_score": 23.8261,
-      "price_score": 15.2282,
-      "news_score": 55.4257,
-      "history_score": 50.0,
-      "insider_score": 50.0,
-      "quality_score": 45.5,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.1272,
-        "relative_strength": 0.0744,
-        "volatility": 1.0,
-        "liquidity": 0.272
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -15.6%, 3m -27.6%, 6m -20.7% (beats 13% of stocks)",
-        "3-month return vs QQQ: -16.4%",
-        "Volatility 26%/yr (normal)",
-        "Trades $265M/day"
-      ],
-      "headline_count_3d": 5,
-      "sentiment": 0.2309,
-      "attention_vs_normal": 0.7831,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Archer-Daniels-Midland Company Market Cap \u2013 BIVA:ADM",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kcWhRdlh5a19TWDVfSWNwQlR6T1lyVGVtY0VTcWp0T1RfYTJZTVEwSUNPaE04bTFGdlJZZjJqaURXWVRMREpzZ3NlX2JLUWlIamtCeDQ3QTFTWFF6VlJ4UUR1bUx6el9PeDlRamt4bFRxZlVsSXc?oc=5",
-          "date": "2026-12-22 13:05 UTC"
-        },
-        {
-          "title": "Admiral Share News (ADM)",
-          "source": "London South East",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUE1ZkEyZXZVRVVMRFluVDNfV1BuMG96WFh1SzdCdG8tNTJTYjlRZ21DbkhiSWhCR3lfMnVUZmJqNG1EZ0hSNEFZbkFTQ2lCbTdpNXBCMEVSYVVaTEgxRnVRS2FGdVYyS1ZWT1U1Wm9MWTJjV1J0SE9PSzcya2lfWWk2ZjBDTkNUeEJ4dWh3a0RpOGhNQ1lhMzctc1BiMDVHanV6YmlDRGthT01fcGxlWXlNQk1md191dERQeg?oc=5",
-          "date": "2026-12-20 21:37 UTC"
-        },
-        {
-          "title": "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM)",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkItOTd4V3NJNkl2OFJSWlpybEtPMFV4UXpmckpuRGh0RWFqMTRpb2xGRWVQdjlmSldFN1A3bVNtcm9NdjhNMjgyUWptQUJOTlBMdlFBbWFvNzNGNWhkLVZ6MnoxYjgtTi05a3lQZ3BwSlhxZmlYdEp2bzFSLXFDSHhRVHpBNzcwSk5EbVdCOXlrbXVsbzF2cGNRMXg1VTgydjlLdHpSc2NPNVdsNTJr?oc=5",
-          "date": "2026-12-20 17:15 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 0.0
-      },
-      "events": [],
-      "earnings_date": "2027-02-02",
-      "days_to_earnings": 30,
-      "earnings_within_5d": false,
-      "stop": 59.5932,
-      "stop_pct": -0.033,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -21%)",
-        "3-month return -16% vs QQQ"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-11-03",
-        "rev_yoy": 0.0964,
-        "rev_ttm": 84062000000,
-        "rev_ttm_yoy": 0.0102,
-        "eps_yoy": 6.7273,
-        "eps_ttm": 5.13,
-        "gross_margin": 0.0744,
-        "gross_margin_trend": "rising",
-        "debt_to_equity": 0.3191,
-        "fcf_ttm": 346000000,
-        "fcf_margin": 0.0041,
-        "pe": 12.0136,
-        "ps": 0.3489,
-        "debt": 7612000000,
-        "mcap": 29330900311,
-        "stale": false,
-        "quality_score": 45.5,
-        "beta": 0.4072,
-        "summary": "Revenue +10% y/y, margins rising, low debt, P/E 12"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": []
-    },
-    {
       "rank": 13,
-      "ticker": "Q",
-      "name": "Qnity Electronics",
-      "sector": "Information Technology",
-      "price": 109.35,
-      "final_score": 23.8966,
-      "price_score": 15.7215,
-      "news_score": 52.8595,
-      "history_score": 44.8691,
-      "insider_score": 50.0,
-      "quality_score": 50.3,
-      "components": {
-        "trend": 0.0,
-        "momentum": 0.1872,
-        "relative_strength": 0.1703,
-        "volatility": 0.6458,
-        "liquidity": 0.1781
-      },
-      "price_reasons": [
-        "Trend: below 50-day, below 200-day",
-        "Momentum (to last week): 1m -13.2%, 3m -10.5%, 6m -32.4% (beats 19% of stocks)",
-        "3-month return vs QQQ: -2.8%",
-        "Volatility 61%/yr (unusually high/low)",
-        "Trades $211M/day"
-      ],
-      "headline_count_3d": 3,
-      "sentiment": 0.1906,
-      "attention_vs_normal": 0.4286,
-      "news_flags": [],
-      "top_headlines": [
-        {
-          "title": "Qnity Electronics retreats 5% as technology stocks pull back (Q)",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTgwUklRVzZodHg3WkZzOWk1NlVzQnZGbzFCRzcxWnRDSkVnd1BaQ2FrQUVPYkp4dFlVdEkxakxFVXo1MDhaMk0xUmlqWFVZeWo4VGtlSmFaVDliWVdmTzhfN3Z2R1EyX3JEN3hOOU9uMkxkb25qT0RDSHVxa3hXQ2dQWmpSaU1GcXdvRlI5UmxEa3Y1Q045NnlTTnVZcDRfVTJwSVE3M20?oc=5",
-          "date": "2026-12-22 18:26 UTC"
-        },
-        {
-          "title": "Qnity Electronics, Inc. Market Cap \u2013 NYSE:Q",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMXYtSThNN3R3MmItV21JVHZxUFdYOG1WLXp4MHJESTJLeGxjd0Ftck94QTFjQzNrVVlZRmdLR2dnc3c5Q2xBaWNZZTRrSVUyWUIwZV8xdFN2M2EycXdFVlJtdDcxcmVoRGtOc2NwREpKb2c?oc=5",
-          "date": "2026-12-22 14:16 UTC"
-        },
-        {
-          "title": "Qnity Electronics (Q) Stock Looks Above Fair Value On Cash Flow",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRUZYd0hEelJBTjFkRHVrWVVpQk1hbE94TkF2YlFyUXkxUHh4aWRleEVFSlEyRG9HUnMyeWZ2cXROeFRYUUo1ZE1KQ2FTT2I4SHE5dzFaUlpwQ05HUExfTEJmSV9mOUdrTG9ncEFKaUozNjVBanRwbF8tcGFXLXFHLUMzdUJkeUFNVXZ2ck51SmE5NW50STBWZ2ktNFd6OFhXWXFZNVF0Zi1ib255TURnaWd3a3pPako2WmJnbXVqaXlyclpnTVJaXzhtaktVanNEazBj0gHYAUFVX3lxTE42eU1DLWJlck1RbUJ3UUk2OEw0amtjOWtkSEtBZlJaTzkyTUMwYXVwcmw3a0pGZlFxd2lwV01pdWQ3SkJGM3kyN2o5dkp1U2JSaWNmdVZ5YzRyYlNTbXRzbHBZcjJTMlpRU1l0MjlueDQ5VzZOUlVPeDRwZ3NVeEVHVGxMUENhbEJwVjg1MFdhWHRyTmtUQ1cyYk82WkxXdjNTbUNFMVBhUWZVRjdheWlBQlJHUjZNbUs4OHpnMmNmcXl5REtOZHpDN3NjY2JfclUxOENqa0RiMg?oc=5",
-          "date": "2026-12-22 04:22 UTC"
-        }
-      ],
-      "filings_7d": [],
-      "sec_checked": true,
-      "insider_7d": {
-        "buys": 0,
-        "sells": 0,
-        "planned_sells": 0,
-        "buy_value": 0.0,
-        "sell_value": 0.0
-      },
-      "events": [
-        "gapped down -3.9%"
-      ],
-      "earnings_date": "2027-02-25",
-      "days_to_earnings": 47,
-      "earnings_within_5d": false,
-      "stop": 101.4793,
-      "stop_pct": -0.072,
-      "cold_reasons": [
-        "Falling trend: below its 50- and 200-day (6-month -32%)",
-        "3-month return -3% vs QQQ",
-        "Gapped down -3.9%"
-      ],
-      "fundamentals": {
-        "period_end": "2026-09-30",
-        "filed": "2026-11-04",
-        "rev_yoy": 0.2194,
-        "rev_ttm": 5490000000,
-        "rev_ttm_yoy": 0.1768,
-        "eps_yoy": -0.1386,
-        "eps_ttm": 2.65,
-        "gross_margin": 0.4692,
-        "gross_margin_trend": "rising",
-        "debt_to_equity": 0.5401,
-        "fcf_ttm": 1138000000,
-        "fcf_margin": 0.2073,
-        "pe": 41.2642,
-        "ps": 4.1637,
-        "debt": 4100000000,
-        "mcap": 22858890550,
-        "stale": false,
-        "quality_score": 50.3,
-        "beta": 1.5069,
-        "summary": "Revenue +22% y/y, margins rising, moderate debt, P/E 41"
-      },
-      "insider_30d": [],
-      "insider_badges": "",
-      "history_events": [
-        {
-          "event": "gap_down",
-          "name": "Gap down over 3%",
-          "name_he": "\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e0\u05e4\u05d9\u05dc\u05d4 \u05e9\u05dc 3%+",
-          "n": 10310,
-          "beat": 0.4487,
-          "median": -0.0095
-        }
-      ]
-    },
-    {
-      "rank": 14,
       "ticker": "DVA",
       "name": "DaVita",
       "sector": "Health Care",
-      "price": 161.22,
-      "final_score": 24.4813,
-      "price_score": 14.8684,
-      "news_score": 62.5106,
+      "price": 163.18,
+      "final_score": 24.5211,
+      "price_score": 14.9095,
+      "news_score": 62.5748,
       "history_score": 50.0,
       "insider_score": 50.0,
       "quality_score": 46.2,
       "components": {
         "trend": 0.0,
         "momentum": 0.1944,
-        "relative_strength": 0.1722,
+        "relative_strength": 0.1742,
         "volatility": 1.0,
         "liquidity": 0.0215
       },
@@ -2993,28 +2899,28 @@
         "Volatility 40%/yr (normal)",
         "Trades $98M/day"
       ],
-      "headline_count_3d": 3,
-      "sentiment": 0.4491,
-      "attention_vs_normal": 0.9286,
+      "headline_count_3d": 6,
+      "sentiment": 0.2245,
+      "attention_vs_normal": 1.8667,
       "news_flags": [],
       "top_headlines": [
         {
+          "title": "Is DaVita Stock Outperforming the Nasdaq?",
+          "source": "Barchart",
+          "link": "https://www.barchart.com/story/news/9409840/is-davita-stock-outperforming-the-nasdaq",
+          "date": "2026-12-23 12:05 UTC"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights RadNet, LifeStance , Addus, DaVita and Quest",
+          "source": "Zacks",
+          "link": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-radnet-072500847.html",
+          "date": "2026-12-23 07:25 UTC"
+        },
+        {
           "title": "DaVita Welcomes K-LEAD, Calls for Continued Progress in Improving Kidney Care Outcomes and Affordability",
-          "source": "www.marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQR25tZHhaOURNd1hrU3pQRkloT04tMjE2WEVUR1hlcy12aWNielVRNm4tbV9HS1RlWDFEak44aWZjY1BHcUlvVXZ1VHdHNzdjTzd6bkRPUnNhU1I4dEhXU0xXUjNLRGNTaEdtcjBTeEZfWGpoREtlLWRuVkhYaHFiZ2JvWnpHeTV3Q2hrLVpncUVEQjhRNVRzT2pUb1U0R2pYT3AzSGZVS0N4SUVhTFVDU004ZkNDcU5TejR5Yldaa0Q5VDF1ZHIzcDlhN1J0N1pWcUdpc1p4TllJM0xtaW10MUdYZ0NZOGU0WmNMX3BJVE9yZlZwZ2xqWE9ZQmxiN0d5a2NqWVFJaTB2YTZXVEYtVURVNXQ1RGhfNHZDQzBRZGhTbUNpSEJBalo5dVhoX3N0ZzdINTg0VTVya1dkNVVrZ1RYQ0wydGpkVzhYUzZoY2dqZw?oc=5",
-          "date": "2026-12-22 20:56 UTC"
-        },
-        {
-          "title": "DaVita Backs K-LEAD Kidney Care Model Due in 2028",
-          "source": "StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzRDUnNncGR6eTd3cnJwcmQwbEJ5dG1YRTRRTVFGTkY2U3NhS0l2SGdqekNpTkNZOU5iLXVHSWhicTRXSDBiZ01VUFRqd0xpZFh6VHphVnBqMnE4MlpNSW8xZEpCSEluMU54WmlsMWpHOVpGTld0alRnenVJWk45eEhHcjFPUXpBUDNURk1UdHVuZ1ZrUHNrVHJ5cERWSzVvd1JoUDBEYzRXWjh4ZU85N1pnYlROLTVmYTlZ?oc=5",
-          "date": "2026-12-22 20:54 UTC"
-        },
-        {
-          "title": "DaVita Inc. Market Cap \u2013 NYSE:DVA",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbndBbk0teHZzbnAycGlfOWlreGJ2SHhWNFR0dVZ6aHo2UW5UZ0NsZlJ4X1liSUR5bTgxLS1nUWNaemlMUmdEalZJX2liTEc0cGhNaXEzN0JmTE5rbTRIWTA2ZHdITG5kTjRVVHc1eEt6QmZscEE?oc=5",
-          "date": "2026-12-22 12:43 UTC"
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTN2dlRCN21DWS1QX3BpbG4wa2FtNC1yNWZXZmtFSUxiRjk2bWV2cTAwTWNsT0U1dFVwRlBxME93b3NJNmZ6dzNZcXBHLXBGZHZyYnZBZEYwSGtHTUVVd2lsUE9Ya3gxTWlHRlJBWjhQaEJSMXBQSUh2N2wtNDMzcUl6eWRVOUdPczVfbThySWlLa2NURjZBS1MxanQ2YTYzN1NjS2hsTHpPdDh1elhiWFZhalk?oc=5",
+          "date": "2026-12-22 21:00 UTC"
         }
       ],
       "filings_7d": [],
@@ -3028,10 +2934,10 @@
       },
       "events": [],
       "earnings_date": "2027-02-01",
-      "days_to_earnings": 29,
+      "days_to_earnings": 28,
       "earnings_within_5d": false,
-      "stop": 154.8541,
-      "stop_pct": -0.0395,
+      "stop": 156.9036,
+      "stop_pct": -0.0385,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -25%)",
         "3-month return -3% vs QQQ"
@@ -3048,15 +2954,15 @@
         "op_margin_trend": "flat",
         "fcf_ttm": 1293703000,
         "fcf_margin": 0.0913,
-        "pe": 11.9334,
-        "ps": 0.7158,
+        "pe": 12.0785,
+        "ps": 0.7245,
         "ebitda_ttm": 2811650000,
-        "ev_ebitda": 6.4548,
+        "ev_ebitda": 6.4986,
         "debt": 8503434000,
-        "mcap": 10140738077,
+        "mcap": 10264021539,
         "stale": false,
         "quality_score": 46.2,
-        "beta": 0.2295,
+        "beta": 0.2304,
         "summary": "Revenue +5% y/y, margins flat, high debt, P/E 12"
       },
       "insider_30d": [],
@@ -3064,36 +2970,42 @@
       "history_events": []
     },
     {
-      "rank": 15,
+      "rank": 14,
       "ticker": "TPL",
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
-      "price": 276.49,
-      "final_score": 24.799,
-      "price_score": 14.0605,
-      "news_score": 55.9203,
+      "price": 275.78,
+      "final_score": 24.8279,
+      "price_score": 13.8316,
+      "news_score": 57.5192,
       "history_score": 50.0,
       "insider_score": 65.0,
       "quality_score": 80.0,
       "components": {
         "trend": 0.0,
         "momentum": 0.1416,
-        "relative_strength": 0.1115,
+        "relative_strength": 0.1057,
         "volatility": 1.0,
-        "liquidity": 0.1389
+        "liquidity": 0.1331
       },
       "price_reasons": [
         "Trend: below 50-day, below 200-day",
         "Momentum (to last week): 1m -11.9%, 3m -26.2%, 6m -27.7% (beats 14% of stocks)",
-        "3-month return vs QQQ: -8.7%",
+        "3-month return vs QQQ: -10.1%",
         "Volatility 45%/yr (normal)",
-        "Trades $190M/day"
+        "Trades $187M/day"
       ],
       "headline_count_3d": 8,
-      "sentiment": 0.037,
-      "attention_vs_normal": 0.8291,
+      "sentiment": 0.1008,
+      "attention_vs_normal": 0.8329,
       "news_flags": [],
       "top_headlines": [
+        {
+          "title": "Learn Why The Bull Case For Texas Pacific Land Stock Could Change Following Draft Water Permit",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbm9lcnB0aEQ4T3RVYWVBNS1LdjhFenF3R2pkWHBZVktYMllNa3hySGZaOC1vX2k2d09ScHdBeW9RcXlzX0o5VGhGVU4ySV9qQkk0MGVLMHFWMV9HNU1zcUV3SXJ5VHFGR09WNXZKR3lXODFDZGljQ3p5UkU3djBpZVhaZWF5ajU5d0JhX2tYSk1QTWNoTnBjbTV5bVlTLUlPWUJPVEdEWElLWVBsa1lJNTN3WndJSVlJUXVsa2lzM29Xd0hPY1dISFlWVjE?oc=5",
+          "date": "2026-12-23 17:11 UTC"
+        },
         {
           "title": "Texas Pacific Land Director Gen. Donald G. Cook Dies",
           "source": "StockTitan",
@@ -3105,12 +3017,6 @@
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1MySUpySGcyR2phR2VvdERsekNLNkFfcGxtTHZSdlliTGF2bW1QekJFWmtOMGRldWZiMlZKQzNEazA1cG9xaDhHZWJRSHZOWldZaDR2TmJUYnN6djVtSXR1TFYzOVJsWE51VmtkeEFaOVZnQUswRG5ab2RoQkV0am5nc0RRZjRPSFhXcllfNWtia05heVNTQ29jX3JEczA1ZXRGRDA4Nk1kOWFlYjV2bzg1WVdLdm1sS2NfR1g0N0JhVVFRUjg3bw?oc=5",
           "date": "2026-12-22 21:05 UTC"
-        },
-        {
-          "title": "Texas Pacific Land Corporation Market Cap \u2013 BMV:TPL",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxdnVJOVFwX25LeThTVGZsRnF1N0NyODZiak00cy1vNnhwbjBuRWtGbklOek5Ydnd2TFFBWF9aajZhUlhoeVE4emF2QlIzTW10RTRMZ2pVUmUtUGhBOWlMQk9KRGZtTm5rS1dqX0lPTWtqVlRH?oc=5",
-          "date": "2026-12-22 16:09 UTC"
         }
       ],
       "filings_7d": [
@@ -3131,13 +3037,13 @@
       },
       "events": [],
       "earnings_date": "2027-02-17",
-      "days_to_earnings": 41,
+      "days_to_earnings": 40,
       "earnings_within_5d": false,
-      "stop": 259.1286,
-      "stop_pct": -0.0628,
+      "stop": 258.2471,
+      "stop_pct": -0.0636,
       "cold_reasons": [
         "Falling trend: below its 50- and 200-day (6-month -28%)",
-        "3-month return -9% vs QQQ"
+        "3-month return -10% vs QQQ"
       ],
       "fundamentals": {
         "period_end": "2026-09-30",
@@ -3151,15 +3057,15 @@
         "op_margin_trend": "rising",
         "fcf_ttm": 623733000,
         "fcf_margin": 0.6445,
-        "pe": 32.5282,
-        "ps": 19.7044,
+        "pe": 32.4447,
+        "ps": 19.6538,
         "ebitda_ttm": 806619000,
-        "ev_ebitda": 23.1847,
-        "mcap": 19070809429,
+        "ev_ebitda": 23.124,
+        "mcap": 19021837994,
         "stale": false,
         "quality_score": 80.0,
-        "beta": 0.6271,
-        "summary": "Revenue +35% y/y, margins rising, high debt, P/E 33"
+        "beta": 0.6281,
+        "summary": "Revenue +35% y/y, margins rising, high debt, P/E 32"
       },
       "insider_30d": [
         {
@@ -3179,118 +3085,288 @@
       ],
       "insider_badges": "\ud83d\udcc9",
       "history_events": []
+    },
+    {
+      "rank": 15,
+      "ticker": "Q",
+      "name": "Qnity Electronics",
+      "sector": "Information Technology",
+      "price": 109.25,
+      "final_score": 25.7394,
+      "price_score": 15.6335,
+      "news_score": 67.781,
+      "history_score": 44.8691,
+      "insider_score": 50.0,
+      "quality_score": 50.3,
+      "components": {
+        "trend": 0.0,
+        "momentum": 0.1872,
+        "relative_strength": 0.1644,
+        "volatility": 0.6458,
+        "liquidity": 0.18
+      },
+      "price_reasons": [
+        "Trend: below 50-day, below 200-day",
+        "Momentum (to last week): 1m -13.2%, 3m -10.5%, 6m -32.4% (beats 19% of stocks)",
+        "3-month return vs QQQ: -4.1%",
+        "Volatility 61%/yr (unusually high/low)",
+        "Trades $210M/day"
+      ],
+      "headline_count_3d": 8,
+      "sentiment": 0.2964,
+      "attention_vs_normal": 2.4,
+      "news_flags": [
+        "acquisition"
+      ],
+      "top_headlines": [
+        {
+          "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet...",
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1F6RTdyMktQWVFMdFNlS1c0M3ZGSGl4NTlaV3FUNDFDRVFFT3QxYU51eHlES0xXX3c5bmNVTXZyS1lfVnBYem5qcnlPeWVrSW1ENFp3T281aUd0WGRzWUtwUzlQSDJid19ZOTA0ZUtIX3Y5a0NKV2RfcTZCa0JqR083SlJIWEpFTVk2dWE1eHBxRXJrRmNFaVBxSGNLQ082ZVlXRGk4a2F1RWVPZE96Sg?oc=5",
+          "date": "2026-12-23 12:01 UTC"
+        },
+        {
+          "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
+          "source": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/technology/articles/qnity-enters-agreement-acquire-taiwan-114500469.html?.tsrc=rss",
+          "date": "2026-12-23 11:45 UTC"
+        },
+        {
+          "title": "Qnity (Q) Buys $38M Taiwan Hsinchu Site for Chip Expansion",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX214VHFOd3k3aTAtQzlFOHpfcVprNXVQWEhTQ1dQNTJzTGsyanlvcHd2Z0hFemNjRUhPdTdUUGZvRFkyLUhQZVk4WjRGM0c4OXhMMjRXQ2ZmS3hQOGc4OXk5Nlp3MG1fcXZPRDQ3S1hDMm1QUTc3LXpVeWtUMllvclJrdlBRY1lJR256dlNsVzFXeTdtX3FFdkRn?oc=5",
+          "date": "2026-12-23 12:46 UTC"
+        }
+      ],
+      "filings_7d": [],
+      "sec_checked": true,
+      "insider_7d": {
+        "buys": 0,
+        "sells": 0,
+        "planned_sells": 0,
+        "buy_value": 0.0,
+        "sell_value": 0.0
+      },
+      "events": [
+        "gapped down -5.2%"
+      ],
+      "earnings_date": "2027-02-25",
+      "days_to_earnings": 46,
+      "earnings_within_5d": false,
+      "stop": 101.3011,
+      "stop_pct": -0.0728,
+      "cold_reasons": [
+        "Falling trend: below its 50- and 200-day (6-month -32%)",
+        "3-month return -4% vs QQQ",
+        "Gapped down -5.2%"
+      ],
+      "fundamentals": {
+        "period_end": "2026-09-30",
+        "filed": "2026-11-04",
+        "rev_yoy": 0.2194,
+        "rev_ttm": 5490000000,
+        "rev_ttm_yoy": 0.1768,
+        "eps_yoy": -0.1386,
+        "eps_ttm": 2.65,
+        "gross_margin": 0.4692,
+        "gross_margin_trend": "rising",
+        "debt_to_equity": 0.5401,
+        "fcf_ttm": 1138000000,
+        "fcf_margin": 0.2073,
+        "pe": 41.2264,
+        "ps": 4.1599,
+        "debt": 4100000000,
+        "mcap": 22837986534,
+        "stale": false,
+        "quality_score": 50.3,
+        "beta": 1.4865,
+        "summary": "Revenue +22% y/y, margins rising, moderate debt, P/E 41"
+      },
+      "insider_30d": [],
+      "insider_badges": "",
+      "history_events": [
+        {
+          "event": "gap_down",
+          "name": "Gap down over 3%",
+          "name_he": "\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e0\u05e4\u05d9\u05dc\u05d4 \u05e9\u05dc 3%+",
+          "n": 10310,
+          "beat": 0.4487,
+          "median": -0.0095
+        }
+      ]
     }
   ],
   "market_events": {
     "counts": {
-      "high_52w": 2,
-      "low_52w": 0,
+      "high_52w": 5,
+      "low_52w": 1,
       "unusual_volume": 1,
-      "gap_up": 1,
-      "gap_down": 38
+      "gap_up": 9,
+      "gap_down": 45
     },
     "new_52w_highs": [
       {
+        "ticker": "DIS",
+        "name": "Walt Disney Company (The)",
+        "value": 0.0322
+      },
+      {
         "ticker": "WELL",
         "name": "Welltower",
-        "value": 0.0121
+        "value": 0.0284
       },
       {
         "ticker": "FTNT",
         "name": "Fortinet",
-        "value": 0.0082
+        "value": 0.0219
+      },
+      {
+        "ticker": "ANET",
+        "name": "Arista Networks",
+        "value": 0.005
+      },
+      {
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "value": -0.0031
       }
     ],
-    "new_52w_lows": [],
+    "new_52w_lows": [
+      {
+        "ticker": "NVR",
+        "name": "NVR, Inc.",
+        "value": -0.0013
+      }
+    ],
     "unusual_volume": [
       {
-        "ticker": "PAYX",
-        "name": "Paychex",
-        "value": 2.1907
+        "ticker": "PNW",
+        "name": "Pinnacle West Capital",
+        "value": 2.0461
       }
     ],
     "gaps_up": [
       {
+        "ticker": "MSTR",
+        "name": "MicroStrategy",
+        "value": 0.0519
+      },
+      {
+        "ticker": "EXE",
+        "name": "Expand Energy",
+        "value": 0.0459
+      },
+      {
+        "ticker": "GDDY",
+        "name": "GoDaddy",
+        "value": 0.0418
+      },
+      {
         "ticker": "GILD",
         "name": "Gilead Sciences",
-        "value": 0.0318
+        "value": 0.0407
+      },
+      {
+        "ticker": "EQT",
+        "name": "EQT Corporation",
+        "value": 0.0373
+      },
+      {
+        "ticker": "MKC",
+        "name": "McCormick & Company",
+        "value": 0.0325
+      },
+      {
+        "ticker": "COR",
+        "name": "Cencora",
+        "value": 0.0324
+      },
+      {
+        "ticker": "HCA",
+        "name": "HCA Healthcare",
+        "value": 0.0317
+      },
+      {
+        "ticker": "BR",
+        "name": "Broadridge Financial Solutions",
+        "value": 0.0305
       }
     ],
     "gaps_down": [
       {
+        "ticker": "CDNS",
+        "name": "Cadence Design Systems",
+        "value": -0.1455
+      },
+      {
         "ticker": "COHR",
         "name": "Coherent Corp.",
-        "value": -0.099
+        "value": -0.1453
       },
       {
-        "ticker": "SNDK",
-        "name": "Sandisk",
-        "value": -0.0718
-      },
-      {
-        "ticker": "ALAB",
-        "name": "Astera Labs",
-        "value": -0.0688
-      },
-      {
-        "ticker": "LRCX",
-        "name": "Lam Research",
-        "value": -0.0678
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum",
-        "value": -0.065
+        "ticker": "SNPS",
+        "name": "Synopsys",
+        "value": -0.1112
       },
       {
         "ticker": "TER",
         "name": "Teradyne",
-        "value": -0.0634
+        "value": -0.1029
       },
       {
-        "ticker": "AMAT",
-        "name": "Applied Materials",
-        "value": -0.0632
+        "ticker": "LITE",
+        "name": "Lumentum",
+        "value": -0.1012
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "value": -0.0594
+        "value": -0.0966
       },
       {
-        "ticker": "KLAC",
-        "name": "KLA Corporation",
-        "value": -0.0586
+        "ticker": "MPWR",
+        "name": "Monolithic Power Systems",
+        "value": -0.093
+      },
+      {
+        "ticker": "ALAB",
+        "name": "Astera Labs",
+        "value": -0.0902
       },
       {
         "ticker": "CIEN",
         "name": "Ciena",
-        "value": -0.0581
+        "value": -0.0832
       },
       {
-        "ticker": "ARM",
-        "name": "Arm Holdings",
-        "value": -0.0546
-      },
-      {
-        "ticker": "STX",
-        "name": "Seagate Technology",
-        "value": -0.0536
+        "ticker": "RKLB",
+        "name": "Rocket Lab",
+        "value": -0.0826
       },
       {
         "ticker": "VRT",
         "name": "Vertiv",
-        "value": -0.0535
+        "value": -0.0806
       },
       {
-        "ticker": "GLW",
-        "name": "Corning Inc.",
-        "value": -0.0535
+        "ticker": "SNDK",
+        "name": "Sandisk",
+        "value": -0.0763
       },
       {
-        "ticker": "MU",
-        "name": "Micron Technology",
-        "value": -0.0523
+        "ticker": "NBIS",
+        "name": "Nebius Group",
+        "value": -0.0762
+      },
+      {
+        "ticker": "KLAC",
+        "name": "KLA Corporation",
+        "value": -0.0751
+      },
+      {
+        "ticker": "LRCX",
+        "name": "Lam Research",
+        "value": -0.0739
       }
     ]
   },
@@ -3299,10 +3375,10 @@
     {
       "window": "All time",
       "horizon": "1 days",
-      "ideas": 240,
+      "ideas": 245,
       "scored": 235,
-      "hit_rate": 0.4553,
-      "avg_return": -0.0056,
+      "hit_rate": 0.4596,
+      "avg_return": -0.0054,
       "avg_excess": -0.0045,
       "beat_benchmark": 0.417,
       "stop_hit_rate": 0.0596
@@ -3310,10 +3386,10 @@
     {
       "window": "All time",
       "horizon": "5 days",
-      "ideas": 240,
+      "ideas": 245,
       "scored": 215,
       "hit_rate": 0.4093,
-      "avg_return": -0.0173,
+      "avg_return": -0.017,
       "avg_excess": -0.0068,
       "beat_benchmark": 0.4605,
       "stop_hit_rate": 0.3814
@@ -3321,18 +3397,18 @@
     {
       "window": "All time",
       "horizon": "20 days",
-      "ideas": 240,
+      "ideas": 245,
       "scored": 140,
       "hit_rate": 0.2429,
-      "avg_return": -0.0769,
-      "avg_excess": -0.0255,
-      "beat_benchmark": 0.3929,
+      "avg_return": -0.0767,
+      "avg_excess": -0.0258,
+      "beat_benchmark": 0.3857,
       "stop_hit_rate": 0.7857
     },
     {
       "window": "All time",
       "horizon": "60 days",
-      "ideas": 240,
+      "ideas": 245,
       "scored": 0,
       "hit_rate": null,
       "avg_return": null,
@@ -3344,21 +3420,21 @@
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1035,
-      "google_rss": 2326,
+      "yahoo_rss": 1045,
+      "google_rss": 2662,
       "stocks": 55,
-      "headlines": 585
+      "headlines": 703
     },
     "sec": {
       "ok": 55,
-      "requests": 128,
+      "requests": 127,
       "missing": 0
     },
     "smart_money": {
-      "requests": 131,
+      "requests": 133,
       "errors": {},
-      "filings_in_window": 2257,
-      "downloaded": 108,
+      "filings_in_window": 2343,
+      "downloaded": 107,
       "backlog": 0,
       "index_days_missing": 1
     }
@@ -3373,7 +3449,7 @@
   "disclaimer": "Rule-based analysis, not financial advice. Past patterns do not guarantee future results.",
   "smart_money": {
     "window_days": 30,
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "top_buys": [
       {
         "ticker": "ETN",
@@ -3599,22 +3675,22 @@
       "\ud83d\udc51 MCHP: CEO bought $1.98M"
     ],
     "sells": {
-      "count": 1941,
-      "value_usd": 2421108063.7317,
-      "planned": 1405,
-      "companies": 220
+      "count": 1968,
+      "value_usd": 7514763616.8402,
+      "planned": 1418,
+      "companies": 225
     },
     "buybacks": [
       {
         "ticker": "NWSA",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "source": "8-K",
-        "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000287/",
+        "link": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000288/",
         "amount_usd": 1000000000.0,
         "kind": "new",
         "snippet": "The company is authorized to acquire up to an aggregate of US$1 billion of the Company\u2019s Nasdaq-listed Class A common stock and Class B common stock under the 2025 Repurchase Program.",
-        "market_cap": 14209886003.0381,
-        "pct_of_cap": 0.0704,
+        "market_cap": 14279515599.9915,
+        "pct_of_cap": 0.07,
         "name": "News Corp (Class A)"
       },
       {
@@ -3625,8 +3701,8 @@
         "amount_usd": 1000000000.0,
         "kind": "new",
         "snippet": "FactSet's Board of Directors approved $1 billion in share repurchase authority superseding the existing share repurchase authorization. \"We are pleased with our strong start to fiscal 2027, highlighted by robust organic ASV growth, margin expansion, and continued progress against",
-        "market_cap": 10792109566.1597,
-        "pct_of_cap": 0.0927,
+        "market_cap": 10686695487.0532,
+        "pct_of_cap": 0.0936,
         "name": "FactSet"
       },
       {
@@ -3637,8 +3713,8 @@
         "amount_usd": 1500000000.0,
         "kind": "increased",
         "snippet": "EX-99.1 4 exh_991.htm PRESS RELEASE EdgarFiling EXHIBIT 99.1 AutoZone Authorizes Additional Stock Repurchase MEMPHIS, Tenn., Dec. 16, 2026 (GLOBE NEWSWIRE) -- AutoZone, Inc. (NYSE: AZO), today, announced its Board of Directors authorized the repurchase of an additional $1.5 billi",
-        "market_cap": 47163522759.7566,
-        "pct_of_cap": 0.0318,
+        "market_cap": 47337057036.7507,
+        "pct_of_cap": 0.0317,
         "name": "AutoZone"
       },
       {
@@ -3649,8 +3725,8 @@
         "amount_usd": 1700000000.0,
         "kind": "new",
         "snippet": "We are also putting transaction proceeds to their highest and best use for shareholders, starting with a new $1.7 billion share repurchase authorization, while continuing to invest in the business to accelerate growth,\u201d said Rob Painter, president and CEO of Trimble. \u201cT&L is a st",
-        "market_cap": 12991200446.9135,
-        "pct_of_cap": 0.1309,
+        "market_cap": 12933889696.6635,
+        "pct_of_cap": 0.1314,
         "name": "Trimble Inc."
       },
       {
@@ -3661,8 +3737,8 @@
         "amount_usd": 1300000000.0,
         "kind": "increased",
         "snippet": "Chipotle Mexican Grill, Inc. (\u201cChipotle\u201d) today announced that its Board of Directors, on December 11, 2026, had authorized an additional $1.3 billion for share repurchases.",
-        "market_cap": 46563731487.1788,
-        "pct_of_cap": 0.0279,
+        "market_cap": 46854675158.1192,
+        "pct_of_cap": 0.0277,
         "name": "Chipotle Mexican Grill"
       },
       {
@@ -3673,8 +3749,8 @@
         "amount_usd": 5000000000.0,
         "kind": "increased",
         "snippet": "Repurchase Program Updates On December 14, 2026, Strategy announced that its board of directors approved an increase in the aggregate purchase price authorized under its digital credit securities repurchase program from $4.0 billion to $5.0 billion (inclusive of any commissions, ",
-        "market_cap": 26795768060.5349,
-        "pct_of_cap": 0.1866,
+        "market_cap": 26752205452.9577,
+        "pct_of_cap": 0.1869,
         "name": "MicroStrategy"
       },
       {
@@ -3685,8 +3761,8 @@
         "amount_usd": 20000000000.0,
         "kind": "new",
         "snippet": "Share Repurchases The Board of Directors of Broadcom has authorized aggregate share repurchases of up to $20 billion of its common stock through December 31, 2027.",
-        "market_cap": 1860679754968.4497,
-        "pct_of_cap": 0.0107,
+        "market_cap": 1911916100294.876,
+        "pct_of_cap": 0.0105,
         "name": "Broadcom"
       },
       {
@@ -3697,8 +3773,8 @@
         "amount_usd": 500000000.0,
         "kind": "new",
         "snippet": "Refreshes and Extends Its $500 Million Common Stock Repurchase Program PASADENA, Calif. \u2014 December 7, 2026 \u2014 Alexandria Real Estate Equities, Inc. (\u201cAlexandria\u201d or the \u201cCompany\u201d) (NYSE: ARE) today announced that the Company\u2019s Board of Directors authorized a new common stock repur",
-        "market_cap": 6766140792.5019,
-        "pct_of_cap": 0.0739,
+        "market_cap": 6861929678.7481,
+        "pct_of_cap": 0.0729,
         "name": "Alexandria Real Estate Equities"
       },
       {
@@ -3709,8 +3785,8 @@
         "amount_usd": 2000000000.0,
         "kind": "new",
         "snippet": "The Board also authorized repurchase of the company\u2019s shares of common stock in an aggregate amount of up to $2 billion.",
-        "market_cap": 29284660279.3508,
-        "pct_of_cap": 0.0683,
+        "market_cap": 29382134602.2723,
+        "pct_of_cap": 0.0681,
         "name": "Raymond James Financial"
       },
       {
@@ -3721,8 +3797,8 @@
         "amount_usd": 3700000000.0,
         "kind": "increased",
         "snippet": "Other Events On December 2, 2026, the board of directors of Halliburton Company (\"Halliburton\" or the \u201cCompany\u201d) authorized the Company to repurchase an additional $3.7 billion of shares of its common stock under its existing share repurchase program.",
-        "market_cap": 25086741889.7553,
-        "pct_of_cap": 0.1475,
+        "market_cap": 25235624883.7342,
+        "pct_of_cap": 0.1466,
         "name": "Halliburton"
       },
       {
@@ -3733,7 +3809,7 @@
         "amount_usd": 2000000000.0,
         "kind": "new",
         "snippet": "Retail Media revenue grew 27% \u00b7 Approved a new $2 billion share repurchase authorization CINCINNATI, December 3, 2026 \u2013 The Kroger Co. (NYSE: KR) today reported results for its third quarter ended November 7, 2026.",
-        "market_cap": 39770969290.5818,
+        "market_cap": 39800111402.6975,
         "pct_of_cap": 0.0503,
         "name": "Kroger"
       },
@@ -3745,8 +3821,8 @@
         "amount_usd": 150000000.0,
         "kind": "new",
         "snippet": "Other Events On November 27, 2026, First Solar, Inc. (the \u201cCompany\u201d) entered into an accelerated share repurchase agreement (\u201cASR\u201d) to repurchase an aggregate of $150 million of the outstanding shares of the Company\u2019s common stock, $0.001 par value (the \u201cCommon Stock\u201d), as part o",
-        "market_cap": 16374754010.8629,
-        "pct_of_cap": 0.0092,
+        "market_cap": 16198484988.8242,
+        "pct_of_cap": 0.0093,
         "name": "First Solar"
       },
       {
@@ -3757,8 +3833,8 @@
         "amount_usd": 25000000000.0,
         "kind": "increased",
         "snippet": "The Company\u2019s Board of Directors has also approved the repurchase of an additional $25.0 billion of shares of the Company\u2019s Class C common stock under the stock repurchase program previously approved by the Board of Directors.",
-        "market_cap": 217438132806.5876,
-        "pct_of_cap": 0.115,
+        "market_cap": 224951687626.7112,
+        "pct_of_cap": 0.1111,
         "name": "Dell Technologies"
       },
       {
@@ -3769,8 +3845,8 @@
         "amount_usd": 5000000000.0,
         "kind": "increased",
         "snippet": "Share Repurchase Authorization Increase On November 23, 2026, HPE announced that its Board of Directors approved an increase of $5 billion in the amount authorized under HPE's share repurchase program.",
-        "market_cap": 63747882490.2426,
-        "pct_of_cap": 0.0784,
+        "market_cap": 65613164210.1296,
+        "pct_of_cap": 0.0762,
         "name": "Hewlett Packard Enterprise"
       },
       {
@@ -3781,8 +3857,8 @@
         "amount_usd": 500000000.0,
         "kind": "increased",
         "snippet": "In connection with the transaction, TPL\u2019s Board of Directors approved an increase in the company\u2019s share repurchase authorization to $500 million. \u2022 Identified Cost Savings and Commercial Upside .",
-        "market_cap": 19070809429.0891,
-        "pct_of_cap": 0.0262,
+        "market_cap": 19021837993.5424,
+        "pct_of_cap": 0.0263,
         "name": "Texas Pacific Land Corporation"
       }
     ],
@@ -4049,159 +4125,159 @@
       }
     ],
     "coverage": {
-      "filings_in_window": 2257,
-      "downloaded": 108,
+      "filings_in_window": 2343,
+      "downloaded": 107,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "history_check": {
     "analogs": {
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "n": 40,
       "stats": {
         "QQQ": {
           "5": {
             "n": 40,
-            "pct_up": 0.55,
-            "median": 0.0034,
-            "mean": 0.0083,
+            "pct_up": 0.575,
+            "median": 0.0052,
+            "mean": 0.0097,
             "best": 0.0832,
-            "worst": -0.1395
+            "worst": -0.061
           },
           "20": {
             "n": 40,
-            "pct_up": 0.65,
-            "median": 0.0415,
-            "mean": 0.0135,
+            "pct_up": 0.6,
+            "median": 0.0311,
+            "mean": 0.0107,
             "best": 0.1535,
             "worst": -0.2044
           },
           "60": {
             "n": 40,
-            "pct_up": 0.8,
-            "median": 0.0708,
-            "mean": 0.045,
-            "best": 0.2971,
-            "worst": -0.3936
+            "pct_up": 0.75,
+            "median": 0.056,
+            "mean": 0.05,
+            "best": 0.2701,
+            "worst": -0.3241
           }
         },
         "SPY": {
           "5": {
             "n": 40,
-            "pct_up": 0.6,
-            "median": 0.0053,
-            "mean": 0.0052,
-            "best": 0.0505,
-            "worst": -0.0397
+            "pct_up": 0.675,
+            "median": 0.0071,
+            "mean": 0.006,
+            "best": 0.045,
+            "worst": -0.0489
           },
           "20": {
             "n": 40,
-            "pct_up": 0.675,
-            "median": 0.0271,
-            "mean": 0.0128,
-            "best": 0.0869,
+            "pct_up": 0.65,
+            "median": 0.0188,
+            "mean": 0.009,
+            "best": 0.0798,
             "worst": -0.0924
           },
           "60": {
             "n": 40,
             "pct_up": 0.775,
-            "median": 0.051,
-            "mean": 0.0408,
-            "best": 0.2133,
-            "worst": -0.2521
+            "median": 0.0507,
+            "mean": 0.0398,
+            "best": 0.183,
+            "worst": -0.2274
           }
         },
         "TQQQ": {
           "5": {
             "n": 40,
-            "pct_up": 0.55,
-            "median": 0.0066,
-            "mean": 0.0248,
+            "pct_up": 0.575,
+            "median": 0.0118,
+            "mean": 0.0282,
             "best": 0.2639,
-            "worst": -0.3757
+            "worst": -0.1864
           },
           "20": {
             "n": 40,
-            "pct_up": 0.65,
-            "median": 0.1114,
-            "mean": 0.0432,
+            "pct_up": 0.6,
+            "median": 0.0894,
+            "mean": 0.0341,
             "best": 0.5154,
-            "worst": -0.5641
+            "worst": -0.5243
           },
           "60": {
             "n": 40,
-            "pct_up": 0.8,
-            "median": 0.2013,
-            "mean": 0.1605,
-            "best": 1.0823,
-            "worst": -0.8383
+            "pct_up": 0.75,
+            "median": 0.1594,
+            "mean": 0.1592,
+            "best": 0.9635,
+            "worst": -0.7816
           }
         }
       },
       "closest": [
         {
-          "date": "2018-11-28",
-          "distance": 2.4,
-          "label": "Q4 2018 rate scare",
-          "label_he": "\u05d9\u05e8\u05d9\u05d3\u05d5\u05ea \u05e1\u05d5\u05e3 2018"
-        },
-        {
-          "date": "2019-01-18",
-          "distance": 2.69,
-          "label": "Nasdaq below its 200-day, VIX 18",
-          "label_he": "\u05e0\u05d0\u05e1\u05d3\u05f4\u05e7 \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 200, VIX 18"
-        },
-        {
-          "date": "2005-05-16",
-          "distance": 2.74,
+          "date": "2006-08-15",
+          "distance": 2.68,
           "label": "2003-07 bull market",
           "label_he": "\u05d4\u05e9\u05d5\u05e7 \u05d4\u05e2\u05d5\u05dc\u05d4 2003-2007"
         },
         {
-          "date": "2006-08-15",
-          "distance": 2.78,
+          "date": "2005-05-16",
+          "distance": 2.72,
+          "label": "2003-07 bull market",
+          "label_he": "\u05d4\u05e9\u05d5\u05e7 \u05d4\u05e2\u05d5\u05dc\u05d4 2003-2007"
+        },
+        {
+          "date": "2018-11-28",
+          "distance": 2.77,
+          "label": "Q4 2018 rate scare",
+          "label_he": "\u05d9\u05e8\u05d9\u05d3\u05d5\u05ea \u05e1\u05d5\u05e3 2018"
+        },
+        {
+          "date": "2019-01-25",
+          "distance": 2.88,
+          "label": "Nasdaq below its 200-day, VIX 17",
+          "label_he": "\u05e0\u05d0\u05e1\u05d3\u05f4\u05e7 \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 200, VIX 17"
+        },
+        {
+          "date": "2004-09-07",
+          "distance": 3.0,
           "label": "2003-07 bull market",
           "label_he": "\u05d4\u05e9\u05d5\u05e7 \u05d4\u05e2\u05d5\u05dc\u05d4 2003-2007"
         },
         {
           "date": "2023-11-01",
-          "distance": 3.03,
+          "distance": 3.1,
           "label": "AI rally",
           "label_he": "\u05e8\u05d0\u05dc\u05d9 \u05d4\u05d1\u05d9\u05e0\u05d4 \u05d4\u05de\u05dc\u05d0\u05db\u05d5\u05ea\u05d9\u05ea"
         },
         {
-          "date": "2008-08-12",
-          "distance": 3.04,
+          "date": "2008-08-11",
+          "distance": 3.11,
           "label": "global financial crisis",
           "label_he": "\u05d4\u05de\u05e9\u05d1\u05e8 \u05d4\u05e4\u05d9\u05e0\u05e0\u05e1\u05d9 \u05d4\u05e2\u05d5\u05dc\u05de\u05d9"
         },
         {
-          "date": "2004-09-03",
-          "distance": 3.09,
-          "label": "2003-07 bull market",
-          "label_he": "\u05d4\u05e9\u05d5\u05e7 \u05d4\u05e2\u05d5\u05dc\u05d4 2003-2007"
+          "date": "1992-07-17",
+          "distance": 3.12,
+          "label": "Nasdaq below its 200-day, VIX 13",
+          "label_he": "\u05e0\u05d0\u05e1\u05d3\u05f4\u05e7 \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05de\u05d5\u05e6\u05e2 200, VIX 13"
         },
         {
-          "date": "2010-07-09",
-          "distance": 3.1,
-          "label": "recovery after 2008",
-          "label_he": "\u05d4\u05d4\u05ea\u05d0\u05d5\u05e9\u05e9\u05d5\u05ea \u05d0\u05d7\u05e8\u05d9 2008"
+          "date": "2011-10-31",
+          "distance": 3.25,
+          "label": "2011 euro / US debt scare",
+          "label_he": "\u05de\u05e9\u05d1\u05e8 \u05d4\u05d7\u05d5\u05d1 2011"
         },
         {
-          "date": "2015-09-23",
-          "distance": 3.13,
-          "label": "2015-16 China / oil slump",
-          "label_he": "\u05de\u05e9\u05d1\u05e8 \u05e1\u05d9\u05df \u05d5\u05d4\u05e0\u05e4\u05d8 2015-16"
-        },
-        {
-          "date": "2001-01-26",
-          "distance": 3.19,
-          "label": "dot-com bust",
-          "label_he": "\u05d4\u05ea\u05e4\u05d5\u05e6\u05e6\u05d5\u05ea \u05d4\u05d3\u05d5\u05d8-\u05e7\u05d5\u05dd"
+          "date": "1996-08-13",
+          "distance": 3.31,
+          "label": "Nasdaq above its 200-day, VIX 16",
+          "label_he": "\u05e0\u05d0\u05e1\u05d3\u05f4\u05e7 \u05de\u05e2\u05dc \u05de\u05de\u05d5\u05e6\u05e2 200, VIX 16"
         }
       ],
-      "sentence": "In 40 similar periods, QQQ rose after a month 65% of the time; median +4.1%, worst -20.4%.",
+      "sentence": "In 40 similar periods, QQQ rose after a month 60% of the time; median +3.1%, worst -20.4%.",
       "history_start": "1990-10-15"
     },
     "studies": {

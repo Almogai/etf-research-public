@@ -1,9 +1,17 @@
 # My activity
 
-Generated 2026-12-23T11:16:33Z. Every event in the app, newest first (809 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-23T11:56:27Z. Every event in the app, newest first (817 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-23 11:56 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you sold about 0.36 FLXSX at about $19.17 | 0.371 → 0.011 |
+| 2026-12-23 11:56 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you sold about 0.07 FXINX at about $11.26 | 1.766 → 1.7 |
+| 2026-12-23 11:56 | trade_detected | sync | FXLCX | Fidelity · Brokerage 1: Detected: you sold about 9.76 FXLCX at about $11.40 | 9.767 → 0.004 |
+| 2026-12-23 11:56 | trade_detected | sync | FXMCX | Fidelity · Brokerage 1: Detected: you sold about 0.05 FXMCX at about $11.44 | 0.086 → 0.04 |
+| 2026-12-23 11:56 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 1.292 shares, transactions give 2.714; Fidelity · Brokerage 1: FITFX: broker 0.002 shares, transactions give 4.185; Fidelity · Brokerage 1: FLAPX: broker 0.091 shares, transactions give 0.484; Fidelity · Brokerage 1: FLXSX: broker 0.011 shares, transactions give 0.371; Fidelity · Brokerage 1: FXINX: broker 1.7 shares, transactions give 1.766; Fidelity · Brokerage 1: FXLCX: broker 0.004 shares, transactions give 9.767; Fidelity · Brokerage 1: FXMCX: broker 0.04 shares, transactions give 0.086 | {'fidelity_brokerage': {'FDFIX': 2.714, 'FITFX': 4.185, 'FLAPX': 0.484, 'FLXSX': 0.371, 'FXINX': 1.766, 'FXLCX': 9.767, 'FXMCX': 0.086, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.292, 'FITFX': 0.002, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.7, 'FXLCX': 0.004, 'FXMCX': 0.04, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
+| 2026-12-23 11:56 | trade_detected | sync | FDFIX | Fidelity · Brokerage 1: Detected: you sold about 1.42 FDFIX at about $31.06 | 2.714 → 1.292 |
+| 2026-12-23 11:56 | trade_detected | sync | FITFX | Fidelity · Brokerage 1: Detected: you sold about 4.18 FITFX at about $17.42 | 4.185 → 0.002 |
+| 2026-12-23 11:56 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you sold about 0.39 FLAPX at about $24.43 | 0.484 → 0.091 |
 | 2026-12-23 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |
 | 2026-12-23 11:16 | doctor | workflow |  | doctor fixed: the analyst wrote no forecast this morning |  |
 | 2026-12-23 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |

@@ -1,9 +1,12 @@
 # My activity
 
-Generated 2026-12-24T14:46:14Z. Every event in the app, newest first (844 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-24T17:31:29Z. Every event in the app, newest first (853 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-24 17:31 | deposit_inferred | sync |  | inferred deposit of $278.17 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 278.17 |
+| 2026-12-24 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
+| 2026-12-24 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-24 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-24) |  |
 | 2026-12-24 12:16 | claude_report | workflow |  | morning report 2026-12-23: 7/7 parts |  |
 | 2026-12-24 12:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 1.272 shares, transactions give 1.292; Fidelity · Brokerage 1: FITFX: broker 0 shares, transactions give 0.002; Fidelity · Brokerage 1: FXINX: broker 1.674 shares, transactions give 1.7; Fidelity · Brokerage 1: FXMCX: broker 0.032 shares, transactions give 0.04 | {'fidelity_brokerage': {'FDFIX': 1.272, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.674, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.272, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.674, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
@@ -19,6 +22,12 @@ Generated 2026-12-24T14:46:14Z. Every event in the app, newest first (844 events
 | 2026-12-24 11:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 1.272 shares, transactions give 1.292; Fidelity · Brokerage 1: FITFX: broker 0 shares, transactions give 0.002; Fidelity · Brokerage 1: FXINX: broker 1.674 shares, transactions give 1.7; Fidelity · Brokerage 1: FXMCX: broker 0.032 shares, transactions give 0.04 | {'fidelity_brokerage': {'FDFIX': 1.292, 'FITFX': 0.002, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.7, 'FXLCX': 0.004, 'FXMCX': 0.04, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.272, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.674, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-23 19:07 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-23 17:45 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
+| 2026-12-23 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 276.11 FLGXX @ 1.00 ($-276.11) |  |
+| 2026-12-23 16:00 | deposit | sync |  | sync (Fidelity · Brokerage 1): deposit  ($30.00) |  |
+| 2026-12-23 16:00 | trade | sync | FDFIX | sync (Fidelity · Brokerage 1): sell 0.02 FDFIX @ 31.32 ($0.63) |  |
+| 2026-12-23 16:00 | trade | sync | FITFX | sync (Fidelity · Brokerage 1): sell 0.002 FITFX @ 17.53 ($0.04) |  |
+| 2026-12-23 16:00 | trade | sync | FXMCX | sync (Fidelity · Brokerage 1): sell 0.008 FXMCX @ 11.51 ($0.09) |  |
+| 2026-12-23 16:00 | trade | sync | FXINX | sync (Fidelity · Brokerage 1): sell 0.026 FXINX @ 11.34 ($0.29) |  |
 | 2026-12-23 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
 | 2026-12-23 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-23 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-23) |  |

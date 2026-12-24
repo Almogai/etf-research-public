@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-23T22:40:39Z",
-  "session_date": "2026-12-23",
+  "generated_utc": "2026-12-24T22:42:58Z",
+  "session_date": "2026-12-24",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 703,
-  "started_utc": "2026-12-23T22:32:36Z",
-  "duration_secs": 483.0,
+  "headlines_collected": 671,
+  "started_utc": "2026-12-24T22:32:40Z",
+  "duration_secs": 618.6,
   "status": "ok",
-  "last_success_utc": "2026-12-23T22:40:39Z",
+  "last_success_utc": "2026-12-24T22:42:58Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 51.9
+      "secs": 97.3
     },
     "data_quality": {
       "status": "ok",
-      "secs": 32.4
+      "secs": 31.9
     },
     "screener": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 1.4
     },
     "events": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "sectors": {
       "status": "ok",
@@ -35,27 +35,27 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 2.1
+      "secs": 6.2
     },
     "news": {
       "status": "ok",
-      "secs": 61.3
+      "secs": 65.0
     },
     "sec": {
       "status": "ok",
-      "secs": 16.1
+      "secs": 14.5
     },
     "smart_money": {
       "status": "ok",
-      "secs": 35.7
+      "secs": 31.5
     },
     "history": {
       "status": "ok",
-      "secs": 13.9
+      "secs": 25.9
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 142.6
+      "secs": 206.6
     },
     "news_score": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.7
+      "secs": 0.9
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.3
+      "secs": 0.4
     },
     "scorecard": {
       "status": "ok",
@@ -79,7 +79,7 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.3
+      "secs": 1.7
     },
     "learning": {
       "status": "skipped",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.2
     },
     "feed": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 97.0
+      "secs": 99.0
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 4.8
+      "secs": 4.2
     },
     "options": {
       "status": "ok",
-      "secs": 7.3
+      "secs": 11.6
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 0.5
+      "secs": 0.4
     },
     "macro": {
       "status": "ok",
-      "secs": 9.8
+      "secs": 13.0
     },
     "momtest": {
       "status": "ok",
-      "secs": 2.0
+      "secs": 2.4
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,23 +127,23 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 0.9
+      "secs": 2.7
     },
     "pro_review": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
     },
     "tqqq_virtual": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.9
     },
     "market": {
       "status": "ok",
-      "secs": 0.0
+      "secs": 0.1
     },
     "summary": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.3
     },
     "changes": {
       "status": "ok",
@@ -157,30 +157,30 @@
   "sources": {
     "headlines": {
       "yfinance": 550,
-      "yahoo_rss": 1045,
-      "google_rss": 2662,
+      "yahoo_rss": 1046,
+      "google_rss": 2583,
       "stocks": 55,
-      "headlines": 703
+      "headlines": 671
     },
     "sec": {
       "ok": 55,
-      "requests": 127,
+      "requests": 116,
       "missing": 0
     },
     "smart_money": {
-      "requests": 133,
+      "requests": 78,
       "errors": {},
-      "filings_in_window": 2343,
-      "downloaded": 107,
+      "filings_in_window": 2284,
+      "downloaded": 57,
       "backlog": 0,
       "index_days_missing": 1
     }
   },
   "hot_top5": [
-    "SHOP",
-    "REGN",
-    "DIS",
     "PANW",
+    "REGN",
+    "SHOP",
+    "DIS",
     "V"
   ]
 }

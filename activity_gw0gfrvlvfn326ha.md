@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-24T17:43:04Z. Every event in the app, newest first (854 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-24T17:57:55Z. Every event in the app, newest first (855 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-24 17:45 | doctor | workflow |  | doctor: The value moved -84% on 2026-12-23 without a deposit or withdrawal to explain it |  |
 | 2026-12-24 17:42 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
 | 2026-12-24 17:31 | deposit_inferred | sync |  | inferred deposit of $278.17 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 278.17 |
 | 2026-12-24 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |

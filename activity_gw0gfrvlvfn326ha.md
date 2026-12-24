@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-24T11:16:31Z. Every event in the app, newest first (840 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-24T11:56:15Z. Every event in the app, newest first (841 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-24 11:56 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FDFIX: broker 1.272 shares, transactions give 1.292; Fidelity · Brokerage 1: FITFX: broker 0 shares, transactions give 0.002; Fidelity · Brokerage 1: FXINX: broker 1.674 shares, transactions give 1.7; Fidelity · Brokerage 1: FXMCX: broker 0.032 shares, transactions give 0.04 | {'fidelity_brokerage': {'FDFIX': 1.272, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.674, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.272, 'FLAPX': 0.091, 'FLXSX': 0.011, 'FXINX': 1.674, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_3': {}, 'fidelity_brokerage_2': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-24 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |
 | 2026-12-24 11:16 | doctor | workflow |  | doctor fixed: the analyst wrote no forecast this morning |  |
 | 2026-12-24 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |

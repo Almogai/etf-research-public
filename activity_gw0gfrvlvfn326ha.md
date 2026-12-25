@@ -1,9 +1,10 @@
 # My activity
 
-Generated 2026-12-24T22:46:26Z. Every event in the app, newest first (858 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-25T01:19:25Z. Every event in the app, newest first (859 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-24 22:46 | doctor | workflow |  | doctor fixed: The value moved -84% on 2026-12-23 without a deposit or withdrawal to explain it |  |
 | 2026-12-24 21:15 | deposit_inferred | sync |  | inferred deposit of $278.17 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 278.17 |
 | 2026-12-24 18:56 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-24 18:41 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 278.17 → 0.0 |

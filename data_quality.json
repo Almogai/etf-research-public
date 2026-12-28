@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-24T22:34:49Z",
- "session_date": "2026-12-24",
+ "generated_utc": "2026-12-28T22:34:16Z",
+ "session_date": "2026-12-28",
  "status": "warn",
  "reasons": [
   "no data for 5+ sessions: AES, KVUE, TECH (3)"
@@ -10,164 +10,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 680.84,
-   "theirs": 680.84,
+   "ours": 678.67,
+   "theirs": 678.67,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 740.23,
-   "theirs": 740.23,
+   "ours": 738.58,
+   "theirs": 738.58,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 54.49,
-   "theirs": 54.49,
+   "ours": 54.01,
+   "theirs": 54.01,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "CRH",
-   "ours": 88.5,
-   "theirs": 88.5,
+   "ticker": "SNA",
+   "ours": 353.64,
+   "theirs": 353.64,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "RL",
-   "ours": 380.82,
-   "theirs": 380.82,
+   "ticker": "PRU",
+   "ours": 111.96,
+   "theirs": 111.96,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "WSM",
-   "ours": 177.08,
-   "theirs": 177.08,
+   "ticker": "CHD",
+   "ours": 108.43,
+   "theirs": 108.43,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "LDOS",
-   "ours": 139.63,
-   "theirs": 139.63,
+   "ticker": "WFC",
+   "ours": 79.61,
+   "theirs": 79.61,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "XYL",
+   "ours": 98.36,
+   "theirs": 98.36,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "WAB",
+   "ours": 290.06,
+   "theirs": 290.06,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "SPCX",
+   "ours": 154.47,
+   "theirs": 154.47,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "DIS",
+   "ours": 135.3,
+   "theirs": 135.3,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "DPZ",
+   "ours": 380.4,
+   "theirs": 380.4,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "IP",
+   "ours": 30.55,
+   "theirs": 30.55,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "HII",
+   "ours": 319.86,
+   "theirs": 319.86,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "SW",
+   "ours": 39.32,
+   "theirs": 39.32,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "GS",
+   "ours": 817.37,
+   "theirs": 817.37,
+   "diff": 0.0,
+   "status": "ok"
+  },
+  {
+   "ticker": "ATO",
+   "ours": 166.8,
+   "theirs": 166.8,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "AMP",
-   "ours": 484.98,
-   "theirs": 484.98,
+   "ours": 482.46,
+   "theirs": 482.46,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "MPWR",
-   "ours": 1435.27,
-   "theirs": 1435.27,
+   "ticker": "KIM",
+   "ours": 25.15,
+   "theirs": 25.15,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ETR",
-   "ours": 106.73,
-   "theirs": 106.73,
+   "ticker": "PLTR",
+   "ours": 206.82,
+   "theirs": 206.82,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ABNB",
-   "ours": 184.62,
-   "theirs": 184.62,
+   "ticker": "IDXX",
+   "ours": 730.1,
+   "theirs": 730.1,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "A",
-   "ours": 185.35,
-   "theirs": 185.35,
+   "ticker": "DAL",
+   "ours": 83.58,
+   "theirs": 83.58,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GILD",
-   "ours": 163.33,
-   "theirs": 163.33,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "CCEP",
-   "ours": 116.32,
-   "theirs": 116.32,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "HRL",
-   "ours": 18.73,
-   "theirs": 18.73,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MKC",
-   "ours": 48.09,
-   "theirs": 48.09,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MET",
-   "ours": 92.18,
-   "theirs": 92.18,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "ZBH",
-   "ours": 106.63,
-   "theirs": 106.63,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "GEN",
-   "ours": 32.82,
-   "theirs": 32.82,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "HSIC",
-   "ours": 86.53,
-   "theirs": 86.53,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "DELL",
-   "ours": 369.71,
-   "theirs": 369.71,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "TGT",
-   "ours": 157.95,
-   "theirs": 157.95,
-   "diff": 0.0,
-   "status": "ok"
-  },
-  {
-   "ticker": "MSTR",
-   "ours": 65.9,
-   "theirs": 65.9,
+   "ticker": "AMGN",
+   "ours": 474.83,
+   "theirs": 474.83,
    "diff": 0.0,
    "status": "ok"
   }

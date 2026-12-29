@@ -1,12 +1,23 @@
 # My activity
 
-Generated 2026-12-29T03:42:27Z. Every event in the app, newest first (884 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-29T11:16:35Z. Every event in the app, newest first (895 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |
+| 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: the analyst wrote no forecast this morning |  |
+| 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
+| 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: the midday question was not asked today |  |
+| 2026-12-29 11:16 | deposit_inferred | sync |  | the inferred deposit in Fidelity · Brokerage 1 arrived in the movement list - gap closed | 74.94 → 0.0 |
+| 2026-12-29 11:16 | reconcile | sync |  | sync reconcile: Fidelity · Brokerage 1: FLAPX: broker 0.142 shares, transactions give 0.167; Fidelity · Brokerage 1: FLXSX: broker 0.051 shares, transactions give 0.074; Fidelity · Brokerage 1: FXINX: broker 2.458 shares, transactions give 2.857; Fidelity · Brokerage 1: FXLCX: broker 0.004 shares, transactions give 0.812 | {'fidelity_brokerage': {'FDFIX': 1.866, 'FLAPX': 0.142, 'FLXSX': 0.051, 'FXINX': 2.458, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_2': {}, 'fidelity_brokerage_3': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} → {'fidelity_brokerage': {'FDFIX': 1.866, 'FLAPX': 0.142, 'FLXSX': 0.051, 'FXINX': 2.458, 'FXLCX': 0.004, 'FXMCX': 0.032, 'FXSCX': 0.137}, 'fidelity_brokerage_4': {'TQQQ': 0.243}, 'fidelity_brokerage_2': {}, 'fidelity_brokerage_3': {}, 'robinhood': {}, 'robinhood_crypto': {'XRP-USD': 6.506}, 'robinhood_ira': {}} |
 | 2026-12-28 22:45 | doctor | workflow |  | doctor fixed: The value moved +290% on 2026-12-24 without a deposit or withdrawal to explain it |  |
 | 2026-12-28 21:29 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-28 17:46 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
+| 2026-12-28 16:00 | trade | sync | FXINX | sync (Fidelity · Brokerage 1): buy 0.399 FXINX @ 11.34 ($-4.52) |  |
+| 2026-12-28 16:00 | trade | sync | FLAPX | sync (Fidelity · Brokerage 1): buy 0.025 FLAPX @ 24.69 ($-0.61) |  |
+| 2026-12-28 16:00 | trade | sync | FLXSX | sync (Fidelity · Brokerage 1): buy 0.023 FLXSX @ 19.25 ($-0.44) |  |
+| 2026-12-28 16:00 | trade | sync | FXLCX | sync (Fidelity · Brokerage 1): buy 0.808 FXLCX @ 11.56 ($-9.34) |  |
+| 2026-12-28 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): sell 29.67 FLGXX @ 1.00 ($29.67) |  |
 | 2026-12-28 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
 | 2026-12-28 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-28 11:56 | doctor | workflow |  | doctor: The value moved +290% on 2026-12-24 without a deposit or withdrawal to explain it |  |

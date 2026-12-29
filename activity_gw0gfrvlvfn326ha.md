@@ -1,9 +1,11 @@
 # My activity
 
-Generated 2026-12-29T11:56:22Z. Every event in the app, newest first (901 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-29T12:16:16Z. Every event in the app, newest first (903 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-29 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-29) |  |
+| 2026-12-29 12:16 | claude_report | workflow |  | morning report 2026-12-28: 6/6 parts |  |
 | 2026-12-29 11:56 | doctor | workflow |  | doctor: The value moved +19% on 2026-12-28 without a deposit or withdrawal to explain it |  |
 | 2026-12-29 11:56 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.03 FLAPX at about $25.20 | 0.142 → 0.167 |
 | 2026-12-29 11:56 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.02 FLXSX at about $20.43 | 0.051 → 0.074 |

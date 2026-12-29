@@ -1,9 +1,15 @@
 # My activity
 
-Generated 2026-12-29T11:16:35Z. Every event in the app, newest first (895 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-29T11:56:22Z. Every event in the app, newest first (901 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-29 11:56 | doctor | workflow |  | doctor: The value moved +19% on 2026-12-28 without a deposit or withdrawal to explain it |  |
+| 2026-12-29 11:56 | trade_detected | sync | FLAPX | Fidelity · Brokerage 1: Detected: you bought about 0.03 FLAPX at about $25.20 | 0.142 → 0.167 |
+| 2026-12-29 11:56 | trade_detected | sync | FLXSX | Fidelity · Brokerage 1: Detected: you bought about 0.02 FLXSX at about $20.43 | 0.051 → 0.074 |
+| 2026-12-29 11:56 | trade_detected | sync | FXINX | Fidelity · Brokerage 1: Detected: you bought about 0.40 FXINX at about $12.00 | 2.458 → 2.857 |
+| 2026-12-29 11:56 | trade_detected | sync | FXLCX | Fidelity · Brokerage 1: Detected: you bought about 0.81 FXLCX at about $11.93 | 0.004 → 0.812 |
+| 2026-12-29 11:56 | deposit_inferred | sync |  | inferred deposit of $30.51 in Fidelity · Brokerage 1 from the broker's cash (not in the movement list yet) | 0.0 → 30.51 |
 | 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |
 | 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: the analyst wrote no forecast this morning |  |
 | 2026-12-29 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |

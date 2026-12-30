@@ -1,6 +1,6 @@
 # My app — current state
 
-Generated 2026-12-30T12:16:22Z · market session 2026-12-29 · app version 241dd2 · 738 tests
+Generated 2026-12-30T14:46:07Z · market session 2026-12-29 · app version f80bea · 738 tests
 
 Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-public/main/APP_MAP.md and my full activity https://raw.githubusercontent.com/Almogai/etf-research-public/main/activity_gw0gfrvlvfn326ha.md.
 
@@ -28,18 +28,18 @@ Read with: the app map https://raw.githubusercontent.com/Almogai/etf-research-pu
 |---|---|---|---|---|---|---|---|
 | Fidelity · Brokerage 1 | FDFIX | 1.866 | 30.78 | 31.38 | $58.56 | +1.12 | sync |
 | Fidelity · Brokerage 1 | FLAPX | 0.167 | 24.67 | 24.61 | $4.11 | -0.01 | sync |
-| Fidelity · Brokerage 1 | FLXSX | 0.074 | 20.68 | 19.21 | $1.42 | -0.11 | sync |
+| Fidelity · Brokerage 1 | FLXSX | 0.074 | 20.68 | 19.19 | $1.42 | -0.11 | sync |
 | Fidelity · Brokerage 1 | FXINX | 2.857 | 11.96 | 11.33 | $32.37 | -1.81 | sync |
 | Fidelity · Brokerage 1 | FXLCX | 0.812 | 11.92 | 11.53 | $9.36 | -0.32 | sync |
-| Fidelity · Brokerage 1 | FXMCX | 0.032 | 11.56 | 11.54 | $0.37 | -0.00 | sync |
-| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.44 | $1.57 | -0.03 | sync |
+| Fidelity · Brokerage 1 | FXMCX | 0.032 | 11.56 | 11.56 | $0.37 | +0.00 | sync |
+| Fidelity · Brokerage 1 | FXSCX | 0.137 | 11.68 | 11.46 | $1.57 | -0.03 | sync |
 | Fidelity · Brokerage 1 | CASH |  |  |  | $0.69 |  | sync |
-| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 53.01 | $12.88 | -7.07 | sync |
+| Fidelity · Brokerage 4 | TQQQ | 0.243 | 82.10 | 53.00 | $12.88 | -7.07 | sync |
 | Fidelity · Brokerage 4 | CASH |  |  |  | $0.05 |  | sync |
 | Fidelity · Brokerage 2 | CASH |  |  |  | $0.00 |  | sync |
 | Fidelity · Brokerage 3 | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · Brokerage | CASH |  |  |  | $0.00 |  | sync |
-| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.76 | $4.91 | -4.46 | sync |
+| Robinhood · Crypto | XRP-USD | 6.506 | 1.44 | 0.75 | $4.91 | -4.46 | sync |
 | Robinhood · Crypto | CASH |  |  |  | $0.00 |  | sync |
 | Robinhood · IRA | CASH |  |  |  | $0.00 |  | sync |
 
@@ -113,17 +113,17 @@ Last 30 days:
 - [info] Fidelity · Brokerage 1: cash in the synced history dips by $248.50 around 2026-09-16 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
 - [info] Fidelity · Brokerage 4: cash in the synced history dips by $19.95 around 2026-10-05 — likely a transfer from another of your accounts or older history SnapTrade doesn't have — fix: nothing to do unless the account's holdings look wrong (screen: portfolio)
 - [info] Data check warn: no data for 5+ sessions: AES, KVUE, TECH (3) — fix: ⋯ עוד → 🔌 חיבורים (fail = don't act on the TQQQ signal until the next check) (screen: connections)
-- [warn] Claude portfolio decision: 5 failed run(s) in the last 3 days — the latest run failed — fix: GitHub → Actions: open the failed run (the evening alert names the step) (screen: connections)
+- [warn] Claude portfolio decision: 3 failed run(s) in the last 3 days — the latest run failed — fix: GitHub → Actions: open the failed run (the evening alert names the step) (screen: connections)
 
 ## 🤖 Claude portfolio (VIRTUAL money, paper trading)
 
-- -2.1% vs QQQ -10.2% after 56 trading days · 17 closed trades, 6 winners · 1 open
-- Started 2026-10-12 with $10,000 · value $9,793.28 · cash $9,165.79 · vs SPY -5.4% · QQQ -10.2% · max drawdown -2.9% · paused: False · blocked: -
+- -2.0% vs QQQ -9.9% after 57 trading days · 17 closed trades, 6 winners · 1 open
+- Started 2026-10-12 with $10,000 · value $9,796.29 · cash $9,165.79 · vs SPY -5.4% · QQQ -9.9% · max drawdown -2.9% · paused: False · blocked: -
 - ⚠️ Too early to judge: fewer than 20 closed trades.
 
 | Ticker | Shares | Entry | Last | P&L | Stop | Target | Since | Source | Thesis |
 |---|---|---|---|---|---|---|---|---|---|
-| MCK | 0.566926 | $1,058.34 | $1,106.82 | +4.6% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
+| MCK | 0.566926 | $1,058.34 | $1,112.14 | +5.1% | 1012.0 | 1130.0 | 2026-11-09 | morning_claude, app_top5 | מקסון: שדרוג והעלאת תחזית אחרי דוחות, תנודתיות נמוכה יחסית, כניסה בטווח הבוקר; ג |
 
 Closed: 17 · hit rate 35% · avg -1.9% · beat benchmark 47%
 By source: app_top5 n=17 hit 35% avg -1.9%; morning_claude n=13 hit 31% avg -2.0%
@@ -139,7 +139,7 @@ Hypotheses / rules: [rule, n=17] Stops tighter than about one week of implied vo
 
 ## ⚙️ Health
 - Research run 2026-12-29T22:43:15Z (ok), TQQQ run success, data check warn
-- Workflows: Collect Claude report: in_progress (2026-12-30T12:15); Daily signals: success (2026-12-30T02:52); Broker sync: success (2026-12-30T01:51); Analyst forecast (before the open): success (2026-12-29T22:49); Claude portfolio decision: failure (2026-12-29T22:26); Claude portfolio intraday check: success (2026-12-29T21:49)
+- Workflows: Claude portfolio decision: in_progress (2026-12-30T14:45); Analyst forecast (before the open): success (2026-12-30T13:45); Collect Claude report: success (2026-12-30T12:15); Daily signals: success (2026-12-30T02:52); Broker sync: success (2026-12-30T01:51); Claude portfolio intraday check: success (2026-12-29T21:49)
 - Pushes today: 0
 - Errors/warnings (3 days): no data for 5+ sessions: AES, KVUE, TECH (3)
 

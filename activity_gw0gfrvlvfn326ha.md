@@ -1,9 +1,11 @@
 # My activity
 
-Generated 2026-12-30T14:46:07Z. Every event in the app, newest first (916 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-30T17:31:26Z. Every event in the app, newest first (918 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-30 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
+| 2026-12-30 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-30 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-30) |  |
 | 2026-12-30 12:16 | claude_report | workflow |  | morning report 2026-12-29: 6/6 parts |  |
 | 2026-12-30 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |

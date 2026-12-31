@@ -1,11 +1,21 @@
 # My activity
 
-Generated 2026-12-31T01:43:14Z. Every event in the app, newest first (920 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
+Generated 2026-12-31T11:16:12Z. Every event in the app, newest first (930 events). source: manual = done by me in the app, import = from a broker file, workflow = automatic, migrated = reconstructed from older records.
 
 | When (UTC) | Type | Source | Ticker | What happened | Before → after |
 |---|---|---|---|---|---|
+| 2026-12-31 11:16 | doctor | workflow |  | doctor fixed: Claude's portfolio didn't decide today |  |
+| 2026-12-31 11:16 | doctor | workflow |  | doctor fixed: the analyst wrote no forecast this morning |  |
+| 2026-12-31 11:16 | doctor | workflow |  | doctor fixed: the daily questions were not answered this morning |  |
+| 2026-12-31 11:16 | doctor | workflow |  | doctor fixed: the midday question was not asked today |  |
 | 2026-12-30 19:27 | doctor | workflow |  | doctor: the midday question was not asked today |  |
 | 2026-12-30 17:45 | doctor | workflow |  | doctor: Claude's portfolio didn't decide today |  |
+| 2026-12-30 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 0.01 FLGXX @ 1.00 ($-0.01) |  |
+| 2026-12-30 16:00 | trade | sync | FLGXX | sync (Fidelity · Brokerage 1): buy 30 FLGXX @ 1.00 ($-30.00) |  |
+| 2026-12-30 16:00 | deposit | sync |  | sync (Fidelity · Brokerage 1): deposit  ($30.00) |  |
+| 2026-12-30 16:00 | dividend | sync | FXINX | sync (Fidelity · Brokerage 1): dividend FXINX ($0.01) |  |
+| 2026-12-30 16:00 | trade | sync | SPAXX | sync (Fidelity · Brokerage 4): buy 0.05 SPAXX @ 1.00 ($-0.05) |  |
+| 2026-12-30 16:00 | dividend | sync | TQQQ | sync (Fidelity · Brokerage 4): dividend TQQQ ($0.05) |  |
 | 2026-12-30 15:16 | doctor | workflow |  | doctor: the analyst wrote no forecast this morning |  |
 | 2026-12-30 15:16 | doctor | workflow |  | doctor: the daily questions were not answered this morning |  |
 | 2026-12-30 12:16 | claude_picks | workflow |  | Claude picks received (2026-12-30) |  |

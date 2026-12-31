@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-30T22:34:29Z",
- "session_date": "2026-12-30",
+ "generated_utc": "2026-12-31T22:33:54Z",
+ "session_date": "2026-12-31",
  "status": "warn",
  "reasons": [
   "no data for 5+ sessions: AES, KVUE, TECH (3)"
@@ -10,164 +10,164 @@
  "core": [
   {
    "ticker": "QQQ",
-   "ours": 669.63,
-   "theirs": 669.63,
+   "ours": 662.52,
+   "theirs": 662.52,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "SPY",
-   "ours": 729.61,
-   "theirs": 729.61,
+   "ours": 723.41,
+   "theirs": 723.41,
    "diff": 0.0,
    "status": "ok"
   },
   {
    "ticker": "TQQQ",
-   "ours": 51.82,
-   "theirs": 51.82,
+   "ours": 50.05,
+   "theirs": 50.05,
    "diff": 0.0,
    "status": "ok"
   }
  ],
  "sample": [
   {
-   "ticker": "FIX",
-   "ours": 1174.53,
-   "theirs": 1174.53,
+   "ticker": "KKR",
+   "ours": 90.0,
+   "theirs": 90.0,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "IQV",
-   "ours": 274.02,
-   "theirs": 274.02,
+   "ticker": "KMB",
+   "ours": 99.18,
+   "theirs": 99.18,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "EQT",
-   "ours": 47.06,
-   "theirs": 47.06,
+   "ticker": "ADSK",
+   "ours": 218.45,
+   "theirs": 218.45,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "UAL",
-   "ours": 109.94,
-   "theirs": 109.94,
+   "ticker": "TSCO",
+   "ours": 35.22,
+   "theirs": 35.22,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "FOX",
-   "ours": 66.27,
-   "theirs": 66.27,
+   "ticker": "JNJ",
+   "ours": 257.09,
+   "theirs": 257.09,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "COHR",
-   "ours": 244.52,
-   "theirs": 244.52,
+   "ticker": "BEN",
+   "ours": 30.27,
+   "theirs": 30.27,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "HON",
-   "ours": 233.21,
-   "theirs": 233.21,
+   "ticker": "MGM",
+   "ours": 31.79,
+   "theirs": 31.79,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NKE",
-   "ours": 32.47,
-   "theirs": 32.47,
+   "ticker": "FITB",
+   "ours": 45.76,
+   "theirs": 45.76,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "ORLY",
-   "ours": 89.78,
-   "theirs": 89.78,
+   "ticker": "DDOG",
+   "ours": 200.73,
+   "theirs": 200.73,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "KDP",
-   "ours": 33.09,
-   "theirs": 33.09,
+   "ticker": "CVNA",
+   "ours": 77.39,
+   "theirs": 77.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "NDSN",
-   "ours": 322.94,
-   "theirs": 322.94,
+   "ticker": "AFL",
+   "ours": 116.69,
+   "theirs": 116.69,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "T",
-   "ours": 24.21,
-   "theirs": 24.21,
+   "ticker": "JKHY",
+   "ours": 154.92,
+   "theirs": 154.92,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "LRCX",
-   "ours": 175.84,
-   "theirs": 175.84,
+   "ticker": "PFE",
+   "ours": 26.41,
+   "theirs": 26.41,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "VEEV",
-   "ours": 277.95,
-   "theirs": 277.95,
+   "ticker": "ZTS",
+   "ours": 82.14,
+   "theirs": 82.14,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "SYK",
-   "ours": 292.42,
-   "theirs": 292.42,
+   "ticker": "ILMN",
+   "ours": 232.515,
+   "theirs": 232.515,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "O",
-   "ours": 58.91,
-   "theirs": 58.91,
+   "ticker": "MS",
+   "ours": 163.47,
+   "theirs": 163.47,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "PCG",
-   "ours": 14.62,
-   "theirs": 14.62,
+   "ticker": "CSCO",
+   "ours": 134.31,
+   "theirs": 134.31,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "GPN",
-   "ours": 87.23,
-   "theirs": 87.23,
+   "ticker": "DOW",
+   "ours": 26.39,
+   "theirs": 26.39,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "AMCR",
-   "ours": 40.72,
-   "theirs": 40.72,
+   "ticker": "BDX",
+   "ours": 211.2,
+   "theirs": 211.2,
    "diff": 0.0,
    "status": "ok"
   },
   {
-   "ticker": "APH",
-   "ours": 77.75,
-   "theirs": 77.75,
+   "ticker": "WSM",
+   "ours": 169.42,
+   "theirs": 169.42,
    "diff": 0.0,
    "status": "ok"
   }

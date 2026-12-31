@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-30T22:42:07Z",
-  "session_date": "2026-12-30",
+  "generated_utc": "2026-12-31T22:40:18Z",
+  "session_date": "2026-12-31",
   "tqqq_run": "success",
   "tickers_requested": 518,
   "tickers_screened": 518,
   "tickers_failed": 0,
   "data_quality": "warn",
   "eligible": 511,
-  "headlines_collected": 656,
-  "started_utc": "2026-12-30T22:32:23Z",
-  "duration_secs": 584.1,
+  "headlines_collected": 675,
+  "started_utc": "2026-12-31T22:32:01Z",
+  "duration_secs": 496.6,
   "status": "ok",
-  "last_success_utc": "2026-12-30T22:42:07Z",
+  "last_success_utc": "2026-12-31T22:40:18Z",
   "steps": {
     "prices": {
       "status": "ok",
-      "secs": 93.9
+      "secs": 80.7
     },
     "data_quality": {
       "status": "ok",
-      "secs": 31.6
+      "secs": 32.5
     },
     "screener": {
       "status": "ok",
-      "secs": 1.1
+      "secs": 0.9
     },
     "events": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.1
     },
     "sectors": {
       "status": "ok",
@@ -35,31 +35,31 @@
     },
     "earnings": {
       "status": "ok",
-      "secs": 4.5
+      "secs": 4.9
     },
     "news": {
       "status": "ok",
-      "secs": 65.3
+      "secs": 65.9
     },
     "sec": {
       "status": "ok",
-      "secs": 8.5
+      "secs": 7.5
     },
     "smart_money": {
       "status": "ok",
-      "secs": 50.5
+      "secs": 35.2
     },
     "history": {
       "status": "ok",
-      "secs": 17.6
+      "secs": 17.3
     },
     "fundamentals": {
       "status": "ok",
-      "secs": 173.9
+      "secs": 119.2
     },
     "news_score": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
     },
     "hot_cold": {
       "status": "ok",
@@ -67,11 +67,11 @@
     },
     "ideas": {
       "status": "ok",
-      "secs": 0.9
+      "secs": 0.5
     },
     "backtest": {
       "status": "ok",
-      "secs": 0.4
+      "secs": 0.2
     },
     "scorecard": {
       "status": "ok",
@@ -79,7 +79,7 @@
     },
     "track": {
       "status": "ok",
-      "secs": 1.5
+      "secs": 1.1
     },
     "learning": {
       "status": "skipped",
@@ -91,7 +91,7 @@
     },
     "learning_notes": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.1
     },
     "feed": {
       "status": "ok",
@@ -99,27 +99,27 @@
     },
     "analyst": {
       "status": "ok",
-      "secs": 95.5
+      "secs": 96.9
     },
     "extra_sources": {
       "status": "ok",
-      "secs": 4.4
+      "secs": 3.8
     },
     "options": {
       "status": "ok",
-      "secs": 11.3
+      "secs": 10.2
     },
     "lookthrough": {
       "status": "ok",
-      "secs": 1.0
+      "secs": 0.2
     },
     "macro": {
       "status": "ok",
-      "secs": 16.2
+      "secs": 14.4
     },
     "momtest": {
       "status": "ok",
-      "secs": 1.8
+      "secs": 1.7
     },
     "momtest_steady": {
       "status": "ok",
@@ -127,7 +127,7 @@
     },
     "longlist": {
       "status": "ok",
-      "secs": 2.5
+      "secs": 2.0
     },
     "pro_review": {
       "status": "ok",
@@ -139,11 +139,11 @@
     },
     "market": {
       "status": "ok",
-      "secs": 0.1
+      "secs": 0.0
     },
     "summary": {
       "status": "ok",
-      "secs": 0.2
+      "secs": 0.3
     },
     "changes": {
       "status": "ok",
@@ -156,31 +156,31 @@
   },
   "sources": {
     "headlines": {
-      "yfinance": 550,
-      "yahoo_rss": 1033,
-      "google_rss": 2368,
+      "yfinance": 540,
+      "yahoo_rss": 1044,
+      "google_rss": 2498,
       "stocks": 55,
-      "headlines": 656
+      "headlines": 675
     },
     "sec": {
       "ok": 55,
-      "requests": 67,
+      "requests": 59,
       "missing": 0
     },
     "smart_money": {
-      "requests": 29,
+      "requests": 90,
       "errors": {},
-      "filings_in_window": 2029,
-      "downloaded": 0,
+      "filings_in_window": 2000,
+      "downloaded": 63,
       "backlog": 0,
-      "index_days_missing": 3
+      "index_days_missing": 1
     }
   },
   "hot_top5": [
     "CSCO",
     "PANW",
     "REGN",
-    "SHOP",
+    "DIS",
     "MRNA"
   ]
 }
